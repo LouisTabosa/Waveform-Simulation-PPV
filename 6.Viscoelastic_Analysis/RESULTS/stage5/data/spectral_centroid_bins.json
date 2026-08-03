@@ -1,0 +1,85 @@
+{
+  "_comment": "Median spectral centroid per logarithmic distance bin, with the attenuation modelled rather than estimated; same bins and same pairs as the printed figure.",
+  "bins": [
+    {
+      "dist_m": 48.2,
+      "campo": 14.21,
+      "um": 13.26,
+      "um_futt": 12.85,
+      "visco": 13.01,
+      "l25": 10.15,
+      "l25v": 9.71
+    },
+    {
+      "dist_m": 70.1,
+      "campo": 12.72,
+      "um": 12.9,
+      "um_futt": 12.66,
+      "visco": 14.32,
+      "l25": 9.83,
+      "l25v": 9.91
+    },
+    {
+      "dist_m": 102.0,
+      "campo": 13.44,
+      "um": 12.34,
+      "um_futt": 11.75,
+      "visco": 13.16,
+      "l25": 9.54,
+      "l25v": 9.66
+    },
+    {
+      "dist_m": 148.3,
+      "campo": 11.76,
+      "um": 14.51,
+      "um_futt": 13.21,
+      "visco": 12.36,
+      "l25": 9.41,
+      "l25v": 9.51
+    },
+    {
+      "dist_m": 215.7,
+      "campo": 10.41,
+      "um": 13.41,
+      "um_futt": 12.86,
+      "visco": 11.86,
+      "l25": 9.8,
+      "l25v": 9.35
+    },
+    {
+      "dist_m": 313.7,
+      "campo": 12.95,
+      "um": 13.78,
+      "um_futt": 12.46,
+      "visco": 13.21,
+      "l25": 8.96,
+      "l25v": 9.23
+    },
+    {
+      "dist_m": 456.2,
+      "campo": 12.82,
+      "um": 13.86,
+      "um_futt": 12.65,
+      "visco": 14.6,
+      "l25": 9.06,
+      "l25v": 9.56
+    },
+    {
+      "dist_m": 663.4,
+      "campo": 7.21,
+      "um": 14.85,
+      "um_futt": 13.43,
+      "visco": 11.21,
+      "l25": 10.93,
+      "l25v": 9.79
+    }
+  ],
+  "medianas_globais": {
+    "campo": 12.35,
+    "um": 13.66,
+    "um_futt": 12.66,
+    "visco": 12.8,
+    "l25": 9.48,
+    "l25v": 9.57
+  }
+}

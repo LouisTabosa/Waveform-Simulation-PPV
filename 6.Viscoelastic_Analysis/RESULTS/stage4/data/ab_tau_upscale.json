@@ -1,0 +1,48 @@
+{
+  "_comment": "A=tau por id-majoritario (paridade 1 m); B=tau voxelwise Qs=alfa*Vs_grosso; celula F8 L25dx25; corr sem lag (mesma grade).",
+  "qs_voxel": {
+    "qs_min": 11.46,
+    "qs_med": 11.75,
+    "qs_max": 13.38
+  },
+  "estacoes": [
+    {
+      "idx": 0,
+      "dist_m": 46.8,
+      "corr_BA": 1.0,
+      "ppv_ratio_BA": 0.9999
+    },
+    {
+      "idx": 1,
+      "dist_m": 109.8,
+      "corr_BA": 1.0,
+      "ppv_ratio_BA": 1.0008
+    },
+    {
+      "idx": 2,
+      "dist_m": 175.1,
+      "corr_BA": 1.0,
+      "ppv_ratio_BA": 1.0001
+    },
+    {
+      "idx": 3,
+      "dist_m": 247.9,
+      "corr_BA": 1.0,
+      "ppv_ratio_BA": 1.0013
+    },
+    {
+      "idx": 4,
+      "dist_m": 363.9,
+      "corr_BA": 1.0,
+      "ppv_ratio_BA": 1.0002
+    },
+    {
+      "idx": 5,
+      "dist_m": 545.4,
+      "corr_BA": 1.0,
+      "ppv_ratio_BA": 0.9995
+    }
+  ],
+  "corr_BA_min": 1.0,
+  "ppv_ratio_BA_med": 1.0002
+}

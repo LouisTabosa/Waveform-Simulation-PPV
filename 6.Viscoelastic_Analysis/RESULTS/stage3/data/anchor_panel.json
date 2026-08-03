@@ -1,0 +1,169 @@
+{
+  "1911_F06": {
+    "estacoes": [
+      {
+        "estacao": "UM10457",
+        "dist3d_m": 101.01,
+        "corr_artigo": 0.308,
+        "razao_ppv_v1v0": 0.916,
+        "corr_elast": 0.308,
+        "fc_elast": 12.45,
+        "corr_visco_v1": 0.231,
+        "fc_visco_v1": 14.02,
+        "fc_field": 12.6
+      },
+      {
+        "estacao": "UM10456",
+        "dist3d_m": 164.38,
+        "corr_artigo": 0.127,
+        "razao_ppv_v1v0": 0.783,
+        "corr_elast": 0.127,
+        "fc_elast": 11.24,
+        "corr_visco_v1": 0.213,
+        "fc_visco_v1": 13.38,
+        "fc_field": 12.64
+      },
+      {
+        "estacao": "UM10460",
+        "dist3d_m": 231.65,
+        "corr_artigo": 0.109,
+        "razao_ppv_v1v0": 1.228,
+        "corr_elast": 0.115,
+        "fc_elast": 13.05,
+        "corr_visco_v1": 0.137,
+        "fc_visco_v1": 15.24,
+        "fc_field": 9.87
+      },
+      {
+        "estacao": "UM10459",
+        "dist3d_m": 297.51,
+        "corr_artigo": 0.222,
+        "razao_ppv_v1v0": 0.785,
+        "corr_elast": 0.222,
+        "fc_elast": 14.29,
+        "corr_visco_v1": 0.308,
+        "fc_visco_v1": 13.92,
+        "fc_field": 13.1
+      },
+      {
+        "estacao": "UM10458",
+        "dist3d_m": 366.23,
+        "corr_artigo": 0.28,
+        "razao_ppv_v1v0": 1.086,
+        "corr_elast": 0.28,
+        "fc_elast": 13.29,
+        "corr_visco_v1": 0.354,
+        "fc_visco_v1": 13.44,
+        "fc_field": 13.41
+      },
+      {
+        "estacao": "UM10381",
+        "dist3d_m": 434.56,
+        "corr_artigo": 0.316,
+        "razao_ppv_v1v0": 0.764,
+        "corr_elast": 0.316,
+        "fc_elast": 13.32,
+        "corr_visco_v1": 0.521,
+        "fc_visco_v1": 14.9,
+        "fc_field": 11.03
+      },
+      {
+        "estacao": "UM10382",
+        "dist3d_m": 504.48,
+        "corr_artigo": 0.463,
+        "razao_ppv_v1v0": 1.118,
+        "corr_elast": 0.475,
+        "fc_elast": 14.14,
+        "corr_visco_v1": 0.428,
+        "fc_visco_v1": 15.12,
+        "fc_field": 12.99
+      },
+      {
+        "estacao": "UM10389",
+        "dist3d_m": 572.31,
+        "corr_artigo": null,
+        "razao_ppv_v1v0": 0.313
+      }
+    ],
+    "n_campo": 7,
+    "corr_med_elast": 0.28,
+    "corr_med_visco_v1": 0.308,
+    "visco_ganha": 5,
+    "sanidade_med": 0.0
+  },
+  "2023_F5": {
+    "estacoes": [
+      {
+        "estacao": "BE20521",
+        "dist3d_m": 48.5,
+        "corr_artigo": 0.268,
+        "razao_ppv_v1v0": 0.715,
+        "corr_elast": 0.268,
+        "fc_elast": 13.46,
+        "corr_visco_v1": 0.334,
+        "fc_visco_v1": 12.98,
+        "fc_field": 9.48
+      },
+      {
+        "estacao": "UM10457",
+        "dist3d_m": 142.99,
+        "corr_artigo": 0.079,
+        "razao_ppv_v1v0": 1.758,
+        "corr_elast": 0.074,
+        "fc_elast": 14.58,
+        "corr_visco_v1": 0.187,
+        "fc_visco_v1": 10.36,
+        "fc_field": 9.6
+      },
+      {
+        "estacao": "UM10458",
+        "dist3d_m": 226.69,
+        "corr_artigo": 0.184,
+        "razao_ppv_v1v0": 1.331,
+        "corr_elast": 0.192,
+        "fc_elast": 14.99,
+        "corr_visco_v1": 0.521,
+        "fc_visco_v1": 11.34,
+        "fc_field": 10.21
+      },
+      {
+        "estacao": "UM10456",
+        "dist3d_m": 354.57,
+        "corr_artigo": 0.318,
+        "razao_ppv_v1v0": 0.887,
+        "corr_elast": 0.318,
+        "fc_elast": 12.86,
+        "corr_visco_v1": 0.494,
+        "fc_visco_v1": 10.26,
+        "fc_field": 10.41
+      },
+      {
+        "estacao": "UM10460",
+        "dist3d_m": 646.16,
+        "corr_artigo": 0.128,
+        "razao_ppv_v1v0": 0.315,
+        "corr_elast": 0.089,
+        "fc_elast": 15.23,
+        "corr_visco_v1": 0.273,
+        "fc_visco_v1": 11.78,
+        "fc_field": 5.29
+      },
+      {
+        "estacao": "UM10382",
+        "dist3d_m": 696.24,
+        "corr_artigo": 0.194,
+        "razao_ppv_v1v0": 0.2,
+        "corr_elast": 0.07,
+        "fc_elast": 15.29,
+        "corr_visco_v1": 0.468,
+        "fc_visco_v1": 10.84,
+        "fc_field": 8.25
+      }
+    ],
+    "n_campo": 6,
+    "corr_med_elast": 0.141,
+    "corr_med_visco_v1": 0.401,
+    "visco_ganha": 6,
+    "sanidade_med": 0.007
+  }
+}

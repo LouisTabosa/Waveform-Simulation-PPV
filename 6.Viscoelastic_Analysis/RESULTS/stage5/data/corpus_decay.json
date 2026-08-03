@@ -1,0 +1,73 @@
+{
+  "b1_decaimento_corpus": {
+    "decaimentos": {
+      "campo": {
+        "expoente": -1.07,
+        "se": 0.08,
+        "n_eventos": 13,
+        "n_pares": 76
+      },
+      "elast_1m": {
+        "expoente": -0.4,
+        "se": 0.08,
+        "n_eventos": 13,
+        "n_pares": 76
+      },
+      "visco_1m": {
+        "expoente": -0.74,
+        "se": 0.04,
+        "n_eventos": 13,
+        "n_pares": 76
+      }
+    },
+    "reconciliacao": {
+      "elast_1m": {
+        "previsto": -0.67,
+        "escala_fe": -0.86,
+        "se_fe": 0.15,
+        "residuo_identidade": 0.19,
+        "lei_publicada_agrupada": -0.86,
+        "residuo_agrupado": -0.0
+      },
+      "visco_1m": {
+        "previsto": -0.33,
+        "escala_fe": -0.44,
+        "se_fe": 0.11,
+        "residuo_identidade": 0.11,
+        "lei_publicada_agrupada": -0.34,
+        "residuo_agrupado": -0.1
+      }
+    }
+  },
+  "b2_vies_centroide": {
+    "elast": {
+      "mediana_das_diferencas": 1.38,
+      "diferenca_das_medianas": 1.31,
+      "mediana_sintetico": 13.66
+    },
+    "visco": {
+      "mediana_das_diferencas": 0.82,
+      "diferenca_das_medianas": 0.45,
+      "mediana_sintetico": 12.8
+    },
+    "mediana_campo": 12.35
+  },
+  "b3_stf_held_out": {
+    "E2_2106": {
+      "n_area": 7,
+      "n_held_out": 6
+    },
+    "W_1911": {
+      "n_area": 31,
+      "n_held_out": 30
+    },
+    "N_2023": {
+      "n_area": 27,
+      "n_held_out": 26
+    },
+    "S_2023": {
+      "n_area": 12,
+      "n_held_out": 11
+    }
+  }
+}

@@ -1,0 +1,3125 @@
+{
+  "2021-06-22": {
+    "rows": [
+      {
+        "row": 2,
+        "ID": "22.6.1",
+        "local": "Area_A_Test_4",
+        "rec": "UM10389",
+        "hora": "14:41:50",
+        "dist": 70.9,
+        "match": {
+          "file": "UM10389_20210622144142.csv",
+          "win": 0,
+          "nwin": 6,
+          "t_on": 0.31,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 3,
+        "ID": "22.6.2",
+        "local": "Area_A_Test_4",
+        "rec": "UM10382",
+        "hora": "14:41:40",
+        "dist": 119.9,
+        "match": {
+          "file": "UM10382_20210622144132.csv",
+          "win": 5,
+          "nwin": 6,
+          "t_on": 10.36,
+          "cost": 0.709
+        }
+      },
+      {
+        "row": 4,
+        "ID": "22.6.4",
+        "local": "Area_A_Test_4",
+        "rec": "UM10457",
+        "hora": "14:41:40",
+        "dist": 270.1,
+        "match": {
+          "file": "UM10457_20210622144132.csv",
+          "win": 5,
+          "nwin": 6,
+          "t_on": 10.06,
+          "cost": 0.182
+        }
+      },
+      {
+        "row": 5,
+        "ID": "22.6.5",
+        "local": "Area_A_Test_4",
+        "rec": "UM10458",
+        "hora": "14:41:39",
+        "dist": 369.8,
+        "match": {
+          "file": "UM10458_20210622144131.csv",
+          "win": 4,
+          "nwin": 5,
+          "t_on": 10.03,
+          "cost": 0.226
+        }
+      },
+      {
+        "row": 6,
+        "ID": "22.6.6",
+        "local": "Area_A_Test_4",
+        "rec": "UM10459",
+        "hora": "14:42:00",
+        "dist": 18.6,
+        "match": {
+          "file": "UM10459_20210622144152.csv",
+          "win": 0,
+          "nwin": 6,
+          "t_on": 0.32,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 7,
+        "ID": "22.6.7",
+        "local": "Area_A_Test_4",
+        "rec": "UM10460",
+        "hora": "14:41:39",
+        "dist": 42.5,
+        "match": {
+          "file": "UM10460_20210622144131.csv",
+          "win": 0,
+          "nwin": 6,
+          "t_on": 0.41,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 8,
+        "ID": "22.6.3",
+        "local": "Area_A_Test_4",
+        "rec": "UM10456",
+        "hora": "14:41:39",
+        "dist": 37.9,
+        "match": {
+          "file": "UM10456_20210622144131.csv",
+          "win": 0,
+          "nwin": 6,
+          "t_on": 0.3,
+          "cost": 0.002
+        }
+      },
+      {
+        "row": 9,
+        "ID": "22.6.1",
+        "local": "Area_A_Signature",
+        "rec": "UM10389",
+        "hora": "14:41:42",
+        "dist": 113.8,
+        "match": {
+          "file": "UM10389_20210622144142.csv",
+          "win": 4,
+          "nwin": 6,
+          "t_on": 9.11,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 10,
+        "ID": "22.6.2",
+        "local": "Area_A_Signature",
+        "rec": "UM10382",
+        "hora": "14:41:32",
+        "dist": 163.0,
+        "match": {
+          "file": "UM10382_20210622144132.csv",
+          "win": 4,
+          "nwin": 6,
+          "t_on": 9.08,
+          "cost": 0.006
+        }
+      },
+      {
+        "row": 11,
+        "ID": "22.6.3",
+        "local": "Area_A_Signature",
+        "rec": "UM10456",
+        "hora": "14:41:31",
+        "dist": 48.6,
+        "match": {
+          "file": "UM10456_20210622144131.csv",
+          "win": 4,
+          "nwin": 6,
+          "t_on": 9.1,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 12,
+        "ID": "22.6.4",
+        "local": "Area_A_Signature",
+        "rec": "UM10457",
+        "hora": "14:41:32",
+        "dist": 313.1,
+        "match": {
+          "file": "UM10457_20210622144132.csv",
+          "win": 4,
+          "nwin": 6,
+          "t_on": 8.85,
+          "cost": 0.08
+        }
+      },
+      {
+        "row": 13,
+        "ID": "22.6.5",
+        "local": "Area_A_Signature",
+        "rec": "UM10458",
+        "hora": "14:41:31",
+        "dist": 412.8,
+        "match": {
+          "file": "UM10458_20210622144131.csv",
+          "win": 3,
+          "nwin": 5,
+          "t_on": 8.77,
+          "cost": 0.019
+        }
+      },
+      {
+        "row": 14,
+        "ID": "22.6.6",
+        "local": "Area_A_Signature",
+        "rec": "UM10459",
+        "hora": "14:41:52",
+        "dist": 61.5,
+        "match": {
+          "file": "UM10459_20210622144152.csv",
+          "win": 4,
+          "nwin": 6,
+          "t_on": 9.09,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 15,
+        "ID": "22.6.7",
+        "local": "Area_A_Signature",
+        "rec": "UM10460",
+        "hora": "14:41:31",
+        "dist": 75.2,
+        "match": {
+          "file": "UM10460_20210622144131.csv",
+          "win": 4,
+          "nwin": 6,
+          "t_on": 9.09,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 16,
+        "ID": "22.6.1",
+        "local": "Area_A_Test_2",
+        "rec": "UM10389",
+        "hora": "14:41:44",
+        "dist": 107.7,
+        "match": {
+          "file": "UM10389_20210622144142.csv",
+          "win": 3,
+          "nwin": 6,
+          "t_on": 6.83,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 17,
+        "ID": "22.6.2",
+        "local": "Area_A_Test_2",
+        "rec": "UM10382",
+        "hora": "14:41:34",
+        "dist": 157.2,
+        "match": {
+          "file": "UM10382_20210622144132.csv",
+          "win": 3,
+          "nwin": 6,
+          "t_on": 6.73,
+          "cost": 0.003
+        }
+      },
+      {
+        "row": 18,
+        "ID": "22.6.3",
+        "local": "Area_A_Test_2",
+        "rec": "UM10456",
+        "hora": "14:41:33",
+        "dist": 41.0,
+        "match": {
+          "file": "UM10456_20210622144131.csv",
+          "win": 3,
+          "nwin": 6,
+          "t_on": 6.7,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 19,
+        "ID": "22.6.4",
+        "local": "Area_A_Test_2",
+        "rec": "UM10457",
+        "hora": "14:41:34",
+        "dist": 307.7,
+        "match": {
+          "file": "UM10457_20210622144132.csv",
+          "win": 3,
+          "nwin": 6,
+          "t_on": 6.69,
+          "cost": 0.043
+        }
+      },
+      {
+        "row": 20,
+        "ID": "22.6.5",
+        "local": "Area_A_Test_2",
+        "rec": "UM10458",
+        "hora": "14:41:33",
+        "dist": 407.5,
+        "match": {
+          "file": "UM10458_20210622144131.csv",
+          "win": 2,
+          "nwin": 5,
+          "t_on": 6.45,
+          "cost": 0.013
+        }
+      },
+      {
+        "row": 21,
+        "ID": "22.6.6",
+        "local": "Area_A_Test_2",
+        "rec": "UM10459",
+        "hora": "14:41:54",
+        "dist": 56.3,
+        "match": {
+          "file": "UM10459_20210622144152.csv",
+          "win": 3,
+          "nwin": 6,
+          "t_on": 6.69,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 22,
+        "ID": "22.6.7",
+        "local": "Area_A_Test_2",
+        "rec": "UM10460",
+        "hora": "14:41:33",
+        "dist": 67.6,
+        "match": {
+          "file": "UM10460_20210622144131.csv",
+          "win": 3,
+          "nwin": 6,
+          "t_on": 6.68,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 23,
+        "ID": "22.6.1",
+        "local": "Area_A_Test_3",
+        "rec": "UM10389",
+        "hora": "14:41:48",
+        "dist": 70.8,
+        "match": {
+          "file": "UM10389_20210622144142.csv",
+          "win": 1,
+          "nwin": 6,
+          "t_on": 2.41,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 24,
+        "ID": "22.6.2",
+        "local": "Area_A_Test_3",
+        "rec": "UM10382",
+        "hora": "14:41:38",
+        "dist": 119.7,
+        "match": {
+          "file": "UM10382_20210622144132.csv",
+          "win": 0,
+          "nwin": 6,
+          "t_on": 0.87,
+          "cost": 0.01
+        }
+      },
+      {
+        "row": 25,
+        "ID": "22.6.4",
+        "local": "Area_A_Test_3",
+        "rec": "UM10457",
+        "hora": "14:41:38",
+        "dist": 270.0,
+        "match": {
+          "file": "UM10457_20210622144132.csv",
+          "win": 1,
+          "nwin": 6,
+          "t_on": 2.39,
+          "cost": 0.084
+        }
+      },
+      {
+        "row": 26,
+        "ID": "22.6.5",
+        "local": "Area_A_Test_3",
+        "rec": "UM10458",
+        "hora": "14:41:37",
+        "dist": 369.8,
+        "match": {
+          "file": "UM10458_20210622144131.csv",
+          "win": 0,
+          "nwin": 5,
+          "t_on": 2.33,
+          "cost": 0.025
+        }
+      },
+      {
+        "row": 27,
+        "ID": "22.6.6",
+        "local": "Area_A_Test_3",
+        "rec": "UM10459",
+        "hora": "14:41:58",
+        "dist": 41.3,
+        "match": {
+          "file": "UM10459_20210622144152.csv",
+          "win": 1,
+          "nwin": 6,
+          "t_on": 2.37,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 28,
+        "ID": "22.6.7",
+        "local": "Area_A_Test_3",
+        "rec": "UM10460",
+        "hora": "14:41:37",
+        "dist": 18.1,
+        "match": {
+          "file": "UM10460_20210622144131.csv",
+          "win": 1,
+          "nwin": 6,
+          "t_on": 2.36,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 29,
+        "ID": "22.6.3",
+        "local": "Area_A_Test_3",
+        "rec": "UM10456",
+        "hora": "14:41:37",
+        "dist": 15.8,
+        "match": {
+          "file": "UM10456_20210622144131.csv",
+          "win": 1,
+          "nwin": 6,
+          "t_on": 2.38,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 30,
+        "ID": "22.6.1",
+        "local": "Area_A_Test_1",
+        "rec": "UM10389",
+        "hora": "14:41:46",
+        "dist": 108.1,
+        "match": {
+          "file": "UM10389_20210622144142.csv",
+          "win": 2,
+          "nwin": 6,
+          "t_on": 4.55,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 31,
+        "ID": "22.6.2",
+        "local": "Area_A_Test_1",
+        "rec": "UM10382",
+        "hora": "14:41:36",
+        "dist": 157.5,
+        "match": {
+          "file": "UM10382_20210622144132.csv",
+          "win": 2,
+          "nwin": 6,
+          "t_on": 4.56,
+          "cost": 0.007
+        }
+      },
+      {
+        "row": 32,
+        "ID": "22.6.3",
+        "local": "Area_A_Test_1",
+        "rec": "UM10456",
+        "hora": "14:41:35",
+        "dist": 17.3,
+        "match": {
+          "file": "UM10456_20210622144131.csv",
+          "win": 2,
+          "nwin": 6,
+          "t_on": 4.4,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 33,
+        "ID": "22.6.4",
+        "local": "Area_A_Test_1",
+        "rec": "UM10457",
+        "hora": "14:41:36",
+        "dist": 308.1,
+        "match": {
+          "file": "UM10457_20210622144132.csv",
+          "win": 2,
+          "nwin": 6,
+          "t_on": 4.59,
+          "cost": 0.073
+        }
+      },
+      {
+        "row": 34,
+        "ID": "22.6.5",
+        "local": "Area_A_Test_1",
+        "rec": "UM10458",
+        "hora": "14:41:35",
+        "dist": 407.9,
+        "match": {
+          "file": "UM10458_20210622144131.csv",
+          "win": 1,
+          "nwin": 5,
+          "t_on": 4.46,
+          "cost": 0.015
+        }
+      },
+      {
+        "row": 35,
+        "ID": "22.6.6",
+        "local": "Area_A_Test_1",
+        "rec": "UM10459",
+        "hora": "14:41:56",
+        "dist": 67.6,
+        "match": {
+          "file": "UM10459_20210622144152.csv",
+          "win": 2,
+          "nwin": 6,
+          "t_on": 4.52,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 36,
+        "ID": "22.6.7",
+        "local": "Area_A_Test_1",
+        "rec": "UM10460",
+        "hora": "14:41:35",
+        "dist": 56.0,
+        "match": {
+          "file": "UM10460_20210622144131.csv",
+          "win": 2,
+          "nwin": 6,
+          "t_on": 4.51,
+          "cost": 0.0
+        }
+      }
+    ],
+    "verdicts": {
+      "UM10382_20210622144132.csv": "PERMUTADO: janelas [4, 3, 0, 2]",
+      "UM10389_20210622144142.csv": "PERMUTADO: janelas [0, 4, 3, 1, 2]",
+      "UM10456_20210622144131.csv": "PERMUTADO: janelas [0, 4, 3, 1, 2]",
+      "UM10457_20210622144132.csv": "PERMUTADO: janelas [4, 3, 1, 2]",
+      "UM10458_20210622144131.csv": "PERMUTADO: janelas [3, 2, 0, 1]",
+      "UM10459_20210622144152.csv": "PERMUTADO: janelas [0, 4, 3, 1, 2]",
+      "UM10460_20210622144131.csv": "PERMUTADO: janelas [0, 4, 3, 1, 2]"
+    },
+    "n_ok": 32,
+    "n_high_cost": 3,
+    "n_no_file": 0
+  },
+  "2021-10-29": {
+    "rows": [
+      {
+        "row": 126,
+        "ID": "29.10.1",
+        "local": "Area_A_Test2_Hole_10",
+        "rec": "UM10457",
+        "hora": "18:27:39",
+        "dist": 68.0,
+        "match": {
+          "file": "UM10457_20211029180939.csv",
+          "win": 8,
+          "nwin": 9,
+          "t_on": 18.3,
+          "cost": 0.478
+        }
+      },
+      {
+        "row": 127,
+        "ID": "29.10.2",
+        "local": "Area_A_Test2_Hole_10",
+        "rec": "UM10456",
+        "hora": "18:27:55",
+        "dist": 136.0,
+        "match": {
+          "file": "UM10456_20211029180955.csv",
+          "win": 7,
+          "nwin": 8,
+          "t_on": 18.36,
+          "cost": 0.663
+        }
+      },
+      {
+        "row": 128,
+        "ID": "29.10.3",
+        "local": "Area_A_Test2_Hole_10",
+        "rec": "UM10460",
+        "hora": "18:27:39",
+        "dist": 204.0,
+        "match": {
+          "file": "UM10460_20211029180939.csv",
+          "win": 6,
+          "nwin": 7,
+          "t_on": 18.78,
+          "cost": 0.378
+        }
+      },
+      {
+        "row": 129,
+        "ID": "29.10.4",
+        "local": "Area_A_Test2_Hole_10",
+        "rec": "UM10459",
+        "hora": "18:26:42",
+        "dist": 272.0,
+        "match": {
+          "file": "UM10459_20211029180842.csv",
+          "win": 1,
+          "nwin": 5,
+          "t_on": 8.72,
+          "cost": 0.207
+        }
+      },
+      {
+        "row": 130,
+        "ID": "29.10.5",
+        "local": "Area_A_Test2_Hole_10",
+        "rec": "UM10458",
+        "hora": "18:27:39",
+        "dist": 340.0,
+        "match": {
+          "file": "UM10458_20211029180939.csv",
+          "win": 2,
+          "nwin": 5,
+          "t_on": 12.52,
+          "cost": 0.286
+        }
+      },
+      {
+        "row": 131,
+        "ID": "29.10.6",
+        "local": "Area_A_Test2_Hole_10",
+        "rec": "UM10381",
+        "hora": "18:26:46",
+        "dist": 408.0,
+        "match": null
+      },
+      {
+        "row": 132,
+        "ID": "29.10.7",
+        "local": "Area_A_Test2_Hole_10",
+        "rec": "UM10382",
+        "hora": "18:27:41",
+        "dist": 476.0,
+        "match": {
+          "file": "UM10382_20211029181850.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 6.86,
+          "cost": 0.438
+        }
+      },
+      {
+        "row": 133,
+        "ID": "29.10.8",
+        "local": "Area_A_Test2_Hole_10",
+        "rec": "UM10389",
+        "hora": "18:26:42",
+        "dist": 544.0,
+        "match": {
+          "file": "UM10389_20211029180842.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 0.27,
+          "cost": 0.411
+        }
+      },
+      {
+        "row": 134,
+        "ID": "29.10.1",
+        "local": "Area_A_Test2_Hole_9",
+        "rec": "UM10457",
+        "hora": "18:25:39",
+        "dist": 72.0,
+        "match": {
+          "file": "UM10457_20211029180939.csv",
+          "win": 7,
+          "nwin": 9,
+          "t_on": 16.27,
+          "cost": 0.782
+        }
+      },
+      {
+        "row": 135,
+        "ID": "29.10.2",
+        "local": "Area_A_Test2_Hole_9",
+        "rec": "UM10456",
+        "hora": "18:25:55",
+        "dist": 140.0,
+        "match": {
+          "file": "UM10456_20211029180955.csv",
+          "win": 0,
+          "nwin": 8,
+          "t_on": 0.3,
+          "cost": 0.09
+        }
+      },
+      {
+        "row": 136,
+        "ID": "29.10.3",
+        "local": "Area_A_Test2_Hole_9",
+        "rec": "UM10460",
+        "hora": "18:25:39",
+        "dist": 208.0,
+        "match": {
+          "file": "UM10460_20211029180939.csv",
+          "win": 5,
+          "nwin": 7,
+          "t_on": 16.56,
+          "cost": 0.248
+        }
+      },
+      {
+        "row": 137,
+        "ID": "29.10.4",
+        "local": "Area_A_Test2_Hole_9",
+        "rec": "UM10459",
+        "hora": "18:24:42",
+        "dist": 276.0,
+        "match": {
+          "file": "UM10459_20211029180842.csv",
+          "win": 0,
+          "nwin": 5,
+          "t_on": 0.71,
+          "cost": 0.985
+        }
+      },
+      {
+        "row": 138,
+        "ID": "29.10.5",
+        "local": "Area_A_Test2_Hole_9",
+        "rec": "UM10458",
+        "hora": "18:25:39",
+        "dist": 344.0,
+        "match": {
+          "file": "UM10458_20211029181848.csv",
+          "win": 2,
+          "nwin": 4,
+          "t_on": 3.79,
+          "cost": 0.692
+        }
+      },
+      {
+        "row": 139,
+        "ID": "29.10.6",
+        "local": "Area_A_Test2_Hole_9",
+        "rec": "UM10381",
+        "hora": "18:24:46",
+        "dist": 412.0,
+        "match": {
+          "file": "UM10381_20211029181756.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 3.85,
+          "cost": 1.399
+        }
+      },
+      {
+        "row": 140,
+        "ID": "29.10.7",
+        "local": "Area_A_Test2_Hole_9",
+        "rec": "UM10382",
+        "hora": "18:25:41",
+        "dist": 480.0,
+        "match": {
+          "file": "UM10382_20211029181850.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 6.86,
+          "cost": 0.278
+        }
+      },
+      {
+        "row": 141,
+        "ID": "29.10.8",
+        "local": "Area_A_Test2_Hole_9",
+        "rec": "UM10389",
+        "hora": "18:24:42",
+        "dist": 548.0,
+        "match": {
+          "file": "UM10389_20211029181750.csv",
+          "win": 3,
+          "nwin": 4,
+          "t_on": 7.96,
+          "cost": 0.503
+        }
+      },
+      {
+        "row": 142,
+        "ID": "29.10.1",
+        "local": "Area_A_Test2_Hole_8",
+        "rec": "UM10457",
+        "hora": "18:23:39",
+        "dist": 76.0,
+        "match": {
+          "file": "UM10457_20211029180939.csv",
+          "win": 6,
+          "nwin": 9,
+          "t_on": 14.28,
+          "cost": 0.776
+        }
+      },
+      {
+        "row": 143,
+        "ID": "29.10.2",
+        "local": "Area_A_Test2_Hole_8",
+        "rec": "UM10456",
+        "hora": "18:23:55",
+        "dist": 144.0,
+        "match": {
+          "file": "UM10456_20211029180955.csv",
+          "win": 4,
+          "nwin": 8,
+          "t_on": 12.28,
+          "cost": 0.809
+        }
+      },
+      {
+        "row": 144,
+        "ID": "29.10.3",
+        "local": "Area_A_Test2_Hole_8",
+        "rec": "UM10460",
+        "hora": "18:23:39",
+        "dist": 212.0,
+        "match": {
+          "file": "UM10460_20211029180939.csv",
+          "win": 1,
+          "nwin": 7,
+          "t_on": 8.46,
+          "cost": 0.151
+        }
+      },
+      {
+        "row": 145,
+        "ID": "29.10.4",
+        "local": "Area_A_Test2_Hole_8",
+        "rec": "UM10459",
+        "hora": "18:22:42",
+        "dist": 280.0,
+        "match": {
+          "file": "UM10459_20211029180842.csv",
+          "win": 1,
+          "nwin": 5,
+          "t_on": 8.72,
+          "cost": 0.999
+        }
+      },
+      {
+        "row": 146,
+        "ID": "29.10.5",
+        "local": "Area_A_Test2_Hole_8",
+        "rec": "UM10458",
+        "hora": "18:23:39",
+        "dist": 348.0,
+        "match": {
+          "file": "UM10458_20211029180939.csv",
+          "win": 0,
+          "nwin": 5,
+          "t_on": 0.49,
+          "cost": 0.221
+        }
+      },
+      {
+        "row": 147,
+        "ID": "29.10.6",
+        "local": "Area_A_Test2_Hole_8",
+        "rec": "UM10381",
+        "hora": "18:22:46",
+        "dist": 416.0,
+        "match": {
+          "file": "UM10381_20211029180846.csv",
+          "win": 0,
+          "nwin": 4,
+          "t_on": 0.55,
+          "cost": 1.334
+        }
+      },
+      {
+        "row": 148,
+        "ID": "29.10.7",
+        "local": "Area_A_Test2_Hole_8",
+        "rec": "UM10382",
+        "hora": "18:23:41",
+        "dist": 484.0,
+        "match": {
+          "file": "UM10382_20211029181850.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 6.86,
+          "cost": 0.366
+        }
+      },
+      {
+        "row": 149,
+        "ID": "29.10.8",
+        "local": "Area_A_Test2_Hole_8",
+        "rec": "UM10389",
+        "hora": "18:22:42",
+        "dist": 552.0,
+        "match": {
+          "file": "UM10389_20211029180842.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 0.27,
+          "cost": 0.935
+        }
+      },
+      {
+        "row": 150,
+        "ID": "29.10.1",
+        "local": "Area_A_Test2_Hole_7",
+        "rec": "UM10457",
+        "hora": "18:21:39",
+        "dist": 80.0,
+        "match": {
+          "file": "UM10457_20211029180939.csv",
+          "win": 5,
+          "nwin": 9,
+          "t_on": 12.28,
+          "cost": 0.796
+        }
+      },
+      {
+        "row": 151,
+        "ID": "29.10.2",
+        "local": "Area_A_Test2_Hole_7",
+        "rec": "UM10456",
+        "hora": "18:21:55",
+        "dist": 148.0,
+        "match": {
+          "file": "UM10456_20211029180955.csv",
+          "win": 4,
+          "nwin": 8,
+          "t_on": 12.28,
+          "cost": 0.73
+        }
+      },
+      {
+        "row": 152,
+        "ID": "29.10.3",
+        "local": "Area_A_Test2_Hole_7",
+        "rec": "UM10460",
+        "hora": "18:21:39",
+        "dist": 216.0,
+        "match": {
+          "file": "UM10460_20211029180939.csv",
+          "win": 6,
+          "nwin": 7,
+          "t_on": 18.78,
+          "cost": 0.278
+        }
+      },
+      {
+        "row": 153,
+        "ID": "29.10.4",
+        "local": "Area_A_Test2_Hole_7",
+        "rec": "UM10459",
+        "hora": "18:20:42",
+        "dist": 284.0,
+        "match": {
+          "file": "UM10459_20211029180842.csv",
+          "win": 2,
+          "nwin": 5,
+          "t_on": 12.72,
+          "cost": 1.395
+        }
+      },
+      {
+        "row": 154,
+        "ID": "29.10.5",
+        "local": "Area_A_Test2_Hole_7",
+        "rec": "UM10458",
+        "hora": "18:21:39",
+        "dist": 352.0,
+        "match": {
+          "file": "UM10458_20211029180939.csv",
+          "win": 0,
+          "nwin": 5,
+          "t_on": 0.49,
+          "cost": 0.204
+        }
+      },
+      {
+        "row": 155,
+        "ID": "29.10.6",
+        "local": "Area_A_Test2_Hole_7",
+        "rec": "UM10381",
+        "hora": "18:20:46",
+        "dist": 420.0,
+        "match": {
+          "file": "UM10381_20211029180846.csv",
+          "win": 1,
+          "nwin": 4,
+          "t_on": 12.6,
+          "cost": 1.649
+        }
+      },
+      {
+        "row": 156,
+        "ID": "29.10.7",
+        "local": "Area_A_Test2_Hole_7",
+        "rec": "UM10382",
+        "hora": "18:21:41",
+        "dist": 488.0,
+        "match": {
+          "file": "UM10382_20211029181850.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 6.86,
+          "cost": 0.502
+        }
+      },
+      {
+        "row": 157,
+        "ID": "29.10.8",
+        "local": "Area_A_Test2_Hole_7",
+        "rec": "UM10389",
+        "hora": "18:20:42",
+        "dist": 556.0,
+        "match": {
+          "file": "UM10389_20211029180842.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 0.27,
+          "cost": 0.8
+        }
+      },
+      {
+        "row": 158,
+        "ID": "29.10.1",
+        "local": "Area_A_Test2_Hole_6",
+        "rec": "UM10457",
+        "hora": "18:19:39",
+        "dist": 84.0,
+        "match": {
+          "file": "UM10457_20211029180939.csv",
+          "win": 4,
+          "nwin": 9,
+          "t_on": 10.28,
+          "cost": 0.662
+        }
+      },
+      {
+        "row": 159,
+        "ID": "29.10.2",
+        "local": "Area_A_Test2_Hole_6",
+        "rec": "UM10456",
+        "hora": "18:19:55",
+        "dist": 152.0,
+        "match": {
+          "file": "UM10456_20211029180955.csv",
+          "win": 0,
+          "nwin": 8,
+          "t_on": 0.3,
+          "cost": 0.715
+        }
+      },
+      {
+        "row": 160,
+        "ID": "29.10.3",
+        "local": "Area_A_Test2_Hole_6",
+        "rec": "UM10460",
+        "hora": "18:19:39",
+        "dist": 220.0,
+        "match": {
+          "file": "UM10460_20211029181848.csv",
+          "win": 0,
+          "nwin": 2,
+          "t_on": 2.14,
+          "cost": 0.42
+        }
+      },
+      {
+        "row": 161,
+        "ID": "29.10.4",
+        "local": "Area_A_Test2_Hole_6",
+        "rec": "UM10459",
+        "hora": "18:18:42",
+        "dist": 288.0,
+        "match": {
+          "file": "UM10459_20211029180842.csv",
+          "win": 0,
+          "nwin": 5,
+          "t_on": 0.71,
+          "cost": 1.805
+        }
+      },
+      {
+        "row": 162,
+        "ID": "29.10.5",
+        "local": "Area_A_Test2_Hole_6",
+        "rec": "UM10458",
+        "hora": "18:19:39",
+        "dist": 356.0,
+        "match": {
+          "file": "UM10458_20211029181848.csv",
+          "win": 2,
+          "nwin": 4,
+          "t_on": 3.79,
+          "cost": 0.139
+        }
+      },
+      {
+        "row": 163,
+        "ID": "29.10.6",
+        "local": "Area_A_Test2_Hole_6",
+        "rec": "UM10381",
+        "hora": "18:18:46",
+        "dist": 424.0,
+        "match": {
+          "file": "UM10381_20211029181756.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 3.85,
+          "cost": 2.228
+        }
+      },
+      {
+        "row": 164,
+        "ID": "29.10.7",
+        "local": "Area_A_Test2_Hole_6",
+        "rec": "UM10382",
+        "hora": "18:19:41",
+        "dist": 492.0,
+        "match": {
+          "file": "UM10382_20211029181850.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 6.86,
+          "cost": 0.623
+        }
+      },
+      {
+        "row": 165,
+        "ID": "29.10.8",
+        "local": "Area_A_Test2_Hole_6",
+        "rec": "UM10389",
+        "hora": "18:18:42",
+        "dist": 560.0,
+        "match": {
+          "file": "UM10389_20211029181750.csv",
+          "win": 3,
+          "nwin": 4,
+          "t_on": 7.96,
+          "cost": 0.673
+        }
+      },
+      {
+        "row": 166,
+        "ID": "29.10.1",
+        "local": "Area_A_Test2_Hole_5",
+        "rec": "UM10457",
+        "hora": "18:17:39",
+        "dist": 88.0,
+        "match": {
+          "file": "UM10457_20211029180939.csv",
+          "win": 3,
+          "nwin": 9,
+          "t_on": 8.29,
+          "cost": 0.686
+        }
+      },
+      {
+        "row": 167,
+        "ID": "29.10.2",
+        "local": "Area_A_Test2_Hole_5",
+        "rec": "UM10456",
+        "hora": "18:17:55",
+        "dist": 156.0,
+        "match": {
+          "file": "UM10456_20211029180955.csv",
+          "win": 2,
+          "nwin": 8,
+          "t_on": 8.29,
+          "cost": 0.842
+        }
+      },
+      {
+        "row": 168,
+        "ID": "29.10.3",
+        "local": "Area_A_Test2_Hole_5",
+        "rec": "UM10460",
+        "hora": "18:17:39",
+        "dist": 224.0,
+        "match": {
+          "file": "UM10460_20211029180939.csv",
+          "win": 6,
+          "nwin": 7,
+          "t_on": 18.78,
+          "cost": 0.341
+        }
+      },
+      {
+        "row": 169,
+        "ID": "29.10.4",
+        "local": "Area_A_Test2_Hole_5",
+        "rec": "UM10459",
+        "hora": "18:16:42",
+        "dist": 292.0,
+        "match": {
+          "file": "UM10459_20211029180842.csv",
+          "win": 1,
+          "nwin": 5,
+          "t_on": 8.72,
+          "cost": 1.06
+        }
+      },
+      {
+        "row": 170,
+        "ID": "29.10.5",
+        "local": "Area_A_Test2_Hole_5",
+        "rec": "UM10458",
+        "hora": "18:17:39",
+        "dist": 360.0,
+        "match": {
+          "file": "UM10458_20211029180939.csv",
+          "win": 1,
+          "nwin": 5,
+          "t_on": 8.5,
+          "cost": 0.295
+        }
+      },
+      {
+        "row": 171,
+        "ID": "29.10.6",
+        "local": "Area_A_Test2_Hole_5",
+        "rec": "UM10381",
+        "hora": "18:16:46",
+        "dist": 428.0,
+        "match": {
+          "file": "UM10381_20211029180846.csv",
+          "win": 0,
+          "nwin": 4,
+          "t_on": 0.55,
+          "cost": 1.866
+        }
+      },
+      {
+        "row": 172,
+        "ID": "29.10.7",
+        "local": "Area_A_Test2_Hole_5",
+        "rec": "UM10382",
+        "hora": "18:17:41",
+        "dist": 496.0,
+        "match": {
+          "file": "UM10382_20211029181850.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 6.86,
+          "cost": 0.537
+        }
+      },
+      {
+        "row": 173,
+        "ID": "29.10.8",
+        "local": "Area_A_Test2_Hole_5",
+        "rec": "UM10389",
+        "hora": "18:16:42",
+        "dist": 564.0,
+        "match": {
+          "file": "UM10389_20211029180842.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 0.27,
+          "cost": 1.203
+        }
+      },
+      {
+        "row": 174,
+        "ID": "29.10.1",
+        "local": "Area_A_Test2_Hole_4",
+        "rec": "UM10457",
+        "hora": "18:15:39",
+        "dist": 92.0,
+        "match": {
+          "file": "UM10457_20211029180939.csv",
+          "win": 2,
+          "nwin": 9,
+          "t_on": 4.3,
+          "cost": 1.088
+        }
+      },
+      {
+        "row": 175,
+        "ID": "29.10.2",
+        "local": "Area_A_Test2_Hole_4",
+        "rec": "UM10456",
+        "hora": "18:15:55",
+        "dist": 160.0,
+        "match": {
+          "file": "UM10456_20211029180955.csv",
+          "win": 1,
+          "nwin": 8,
+          "t_on": 2.3,
+          "cost": 1.62
+        }
+      },
+      {
+        "row": 176,
+        "ID": "29.10.3",
+        "local": "Area_A_Test2_Hole_4",
+        "rec": "UM10460",
+        "hora": "18:15:39",
+        "dist": 228.0,
+        "match": {
+          "file": "UM10460_20211029181848.csv",
+          "win": 1,
+          "nwin": 2,
+          "t_on": 3.43,
+          "cost": 2.208
+        }
+      },
+      {
+        "row": 177,
+        "ID": "29.10.4",
+        "local": "Area_A_Test2_Hole_4",
+        "rec": "UM10459",
+        "hora": "18:14:42",
+        "dist": 296.0,
+        "match": {
+          "file": "UM10459_20211029180842.csv",
+          "win": 0,
+          "nwin": 5,
+          "t_on": 0.71,
+          "cost": 2.256
+        }
+      },
+      {
+        "row": 178,
+        "ID": "29.10.5",
+        "local": "Area_A_Test2_Hole_4",
+        "rec": "UM10458",
+        "hora": "18:15:39",
+        "dist": 364.0,
+        "match": {
+          "file": "UM10458_20211029181848.csv",
+          "win": 2,
+          "nwin": 4,
+          "t_on": 3.79,
+          "cost": 2.208
+        }
+      },
+      {
+        "row": 179,
+        "ID": "29.10.6",
+        "local": "Area_A_Test2_Hole_4",
+        "rec": "UM10381",
+        "hora": "18:14:46",
+        "dist": 432.0,
+        "match": {
+          "file": "UM10381_20211029113434.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 0.27,
+          "cost": 1.437
+        }
+      },
+      {
+        "row": 180,
+        "ID": "29.10.7",
+        "local": "Area_A_Test2_Hole_4",
+        "rec": "UM10382",
+        "hora": "18:15:41",
+        "dist": 500.0,
+        "match": {
+          "file": "UM10382_20211029181850.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 6.86,
+          "cost": 1.392
+        }
+      },
+      {
+        "row": 181,
+        "ID": "29.10.8",
+        "local": "Area_A_Test2_Hole_4",
+        "rec": "UM10389",
+        "hora": "18:14:42",
+        "dist": 568.0,
+        "match": {
+          "file": "UM10389_20211029181750.csv",
+          "win": 3,
+          "nwin": 4,
+          "t_on": 7.96,
+          "cost": 1.808
+        }
+      },
+      {
+        "row": 182,
+        "ID": "29.10.1",
+        "local": "Area_A_Test2_Hole_3",
+        "rec": "UM10457",
+        "hora": "18:13:39",
+        "dist": 96.0,
+        "match": {
+          "file": "UM10457_20211029180939.csv",
+          "win": 2,
+          "nwin": 9,
+          "t_on": 4.3,
+          "cost": 0.215
+        }
+      },
+      {
+        "row": 183,
+        "ID": "29.10.2",
+        "local": "Area_A_Test2_Hole_3",
+        "rec": "UM10456",
+        "hora": "18:13:55",
+        "dist": 164.0,
+        "match": {
+          "file": "UM10456_20211029180955.csv",
+          "win": 1,
+          "nwin": 8,
+          "t_on": 2.3,
+          "cost": 1.15
+        }
+      },
+      {
+        "row": 184,
+        "ID": "29.10.3",
+        "local": "Area_A_Test2_Hole_3",
+        "rec": "UM10460",
+        "hora": "18:13:39",
+        "dist": 232.0,
+        "match": {
+          "file": "UM10460_20211029181848.csv",
+          "win": 1,
+          "nwin": 2,
+          "t_on": 3.43,
+          "cost": 1.046
+        }
+      },
+      {
+        "row": 185,
+        "ID": "29.10.4",
+        "local": "Area_A_Test2_Hole_3",
+        "rec": "UM10459",
+        "hora": "18:12:42",
+        "dist": 300.0,
+        "match": {
+          "file": "UM10459_20211029180842.csv",
+          "win": 0,
+          "nwin": 5,
+          "t_on": 0.71,
+          "cost": 2.161
+        }
+      },
+      {
+        "row": 186,
+        "ID": "29.10.5",
+        "local": "Area_A_Test2_Hole_3",
+        "rec": "UM10458",
+        "hora": "18:13:39",
+        "dist": 368.0,
+        "match": {
+          "file": "UM10458_20211029181848.csv",
+          "win": 2,
+          "nwin": 4,
+          "t_on": 3.79,
+          "cost": 0.759
+        }
+      },
+      {
+        "row": 187,
+        "ID": "29.10.6",
+        "local": "Area_A_Test2_Hole_3",
+        "rec": "UM10381",
+        "hora": "18:12:46",
+        "dist": 436.0,
+        "match": {
+          "file": "UM10381_20211029181756.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 5.05,
+          "cost": 1.289
+        }
+      },
+      {
+        "row": 188,
+        "ID": "29.10.7",
+        "local": "Area_A_Test2_Hole_3",
+        "rec": "UM10382",
+        "hora": "18:13:41",
+        "dist": 504.0,
+        "match": {
+          "file": "UM10382_20211029181850.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 6.86,
+          "cost": 1.547
+        }
+      },
+      {
+        "row": 189,
+        "ID": "29.10.8",
+        "local": "Area_A_Test2_Hole_3",
+        "rec": "UM10389",
+        "hora": "18:12:42",
+        "dist": 572.0,
+        "match": {
+          "file": "UM10389_20211029181750.csv",
+          "win": 3,
+          "nwin": 4,
+          "t_on": 7.96,
+          "cost": 0.814
+        }
+      },
+      {
+        "row": 190,
+        "ID": "29.10.1",
+        "local": "Area_A_Test2_Hole_2",
+        "rec": "UM10457",
+        "hora": "18:11:39",
+        "dist": 100.0,
+        "match": {
+          "file": "UM10457_20211029180939.csv",
+          "win": 1,
+          "nwin": 9,
+          "t_on": 2.3,
+          "cost": 0.836
+        }
+      },
+      {
+        "row": 191,
+        "ID": "29.10.2",
+        "local": "Area_A_Test2_Hole_2",
+        "rec": "UM10456",
+        "hora": "18:11:55",
+        "dist": 168.0,
+        "match": {
+          "file": "UM10456_20211029180955.csv",
+          "win": 1,
+          "nwin": 8,
+          "t_on": 2.3,
+          "cost": 0.763
+        }
+      },
+      {
+        "row": 192,
+        "ID": "29.10.3",
+        "local": "Area_A_Test2_Hole_2",
+        "rec": "UM10460",
+        "hora": "18:11:39",
+        "dist": 236.0,
+        "match": {
+          "file": "UM10460_20211029181848.csv",
+          "win": 1,
+          "nwin": 2,
+          "t_on": 3.43,
+          "cost": 1.149
+        }
+      },
+      {
+        "row": 193,
+        "ID": "29.10.4",
+        "local": "Area_A_Test2_Hole_2",
+        "rec": "UM10459",
+        "hora": "18:10:42",
+        "dist": 304.0,
+        "match": {
+          "file": "UM10459_20211029180842.csv",
+          "win": 0,
+          "nwin": 5,
+          "t_on": 0.71,
+          "cost": 1.135
+        }
+      },
+      {
+        "row": 194,
+        "ID": "29.10.5",
+        "local": "Area_A_Test2_Hole_2",
+        "rec": "UM10458",
+        "hora": "18:11:39",
+        "dist": 372.0,
+        "match": {
+          "file": "UM10458_20211029181848.csv",
+          "win": 0,
+          "nwin": 4,
+          "t_on": 0.26,
+          "cost": 0.27
+        }
+      },
+      {
+        "row": 195,
+        "ID": "29.10.6",
+        "local": "Area_A_Test2_Hole_2",
+        "rec": "UM10381",
+        "hora": "18:10:46",
+        "dist": 440.0,
+        "match": {
+          "file": "UM10381_20211029181756.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 3.85,
+          "cost": 1.175
+        }
+      },
+      {
+        "row": 196,
+        "ID": "29.10.7",
+        "local": "Area_A_Test2_Hole_2",
+        "rec": "UM10382",
+        "hora": "18:11:41",
+        "dist": 508.0,
+        "match": {
+          "file": "UM10382_20211029181850.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 6.86,
+          "cost": 0.461
+        }
+      },
+      {
+        "row": 197,
+        "ID": "29.10.8",
+        "local": "Area_A_Test2_Hole_2",
+        "rec": "UM10389",
+        "hora": "18:10:42",
+        "dist": 576.0,
+        "match": {
+          "file": "UM10389_20211029181750.csv",
+          "win": 3,
+          "nwin": 4,
+          "t_on": 7.96,
+          "cost": 1.924
+        }
+      },
+      {
+        "row": 198,
+        "ID": "29.10.1",
+        "local": "Area_A_Test2_Hole_1",
+        "rec": "UM10457",
+        "hora": "18:09:39",
+        "dist": 104.0,
+        "match": {
+          "file": "UM10457_20211029180939.csv",
+          "win": 0,
+          "nwin": 9,
+          "t_on": 0.3,
+          "cost": 0.662
+        }
+      },
+      {
+        "row": 199,
+        "ID": "29.10.2",
+        "local": "Area_A_Test2_Hole_1",
+        "rec": "UM10456",
+        "hora": "18:09:55",
+        "dist": 172.0,
+        "match": {
+          "file": "UM10456_20211029180955.csv",
+          "win": 0,
+          "nwin": 8,
+          "t_on": 0.3,
+          "cost": 0.956
+        }
+      },
+      {
+        "row": 200,
+        "ID": "29.10.3",
+        "local": "Area_A_Test2_Hole_1",
+        "rec": "UM10460",
+        "hora": "18:09:39",
+        "dist": 240.0,
+        "match": {
+          "file": "UM10460_20211029181848.csv",
+          "win": 1,
+          "nwin": 2,
+          "t_on": 3.43,
+          "cost": 0.579
+        }
+      },
+      {
+        "row": 201,
+        "ID": "29.10.4",
+        "local": "Area_A_Test2_Hole_1",
+        "rec": "UM10459",
+        "hora": "18:08:42",
+        "dist": 308.0,
+        "match": {
+          "file": "UM10459_20211029180842.csv",
+          "win": 0,
+          "nwin": 5,
+          "t_on": 0.71,
+          "cost": 0.747
+        }
+      },
+      {
+        "row": 202,
+        "ID": "29.10.5",
+        "local": "Area_A_Test2_Hole_1",
+        "rec": "UM10458",
+        "hora": "18:09:39",
+        "dist": 376.0,
+        "match": {
+          "file": "UM10458_20211029181848.csv",
+          "win": 2,
+          "nwin": 4,
+          "t_on": 3.79,
+          "cost": 1.253
+        }
+      },
+      {
+        "row": 203,
+        "ID": "29.10.6",
+        "local": "Area_A_Test2_Hole_1",
+        "rec": "UM10381",
+        "hora": "18:08:46",
+        "dist": 444.0,
+        "match": {
+          "file": "UM10381_20211029180846.csv",
+          "win": 0,
+          "nwin": 4,
+          "t_on": 0.55,
+          "cost": 0.878
+        }
+      },
+      {
+        "row": 204,
+        "ID": "29.10.7",
+        "local": "Area_A_Test2_Hole_1",
+        "rec": "UM10382",
+        "hora": "18:09:41",
+        "dist": 512.0,
+        "match": {
+          "file": "UM10382_20211029181850.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 6.86,
+          "cost": 1.557
+        }
+      },
+      {
+        "row": 205,
+        "ID": "29.10.8",
+        "local": "Area_A_Test2_Hole_1",
+        "rec": "UM10389",
+        "hora": "18:08:42",
+        "dist": 580.0,
+        "match": null
+      }
+    ],
+    "verdicts": {},
+    "n_ok": 1,
+    "n_high_cost": 77,
+    "n_no_file": 2
+  },
+  "2021-11-19": {
+    "rows": [
+      {
+        "row": 79,
+        "ID": "1",
+        "local": "Area_B_Hole 10",
+        "rec": "UM10457",
+        "hora": "17:12:37",
+        "dist": 87.0,
+        "match": {
+          "file": "UM10457_20211119171237.csv",
+          "win": 5,
+          "nwin": 6,
+          "t_on": 10.26,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 80,
+        "ID": "2",
+        "local": "Area_B_Hole 10",
+        "rec": "UM10456",
+        "hora": "17:12:53",
+        "dist": 149.0,
+        "match": {
+          "file": "UM10456_20211119171253.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 10.02,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 81,
+        "ID": "3",
+        "local": "Area_B_Hole 10",
+        "rec": "UM10460",
+        "hora": "17:12:39",
+        "dist": 215.5,
+        "match": {
+          "file": "UM10460_20211119171239.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 8.67,
+          "cost": 0.035
+        }
+      },
+      {
+        "row": 82,
+        "ID": "4",
+        "local": "Area_B_Hole 10",
+        "rec": "UM10459",
+        "hora": "17:11:40",
+        "dist": 280.5,
+        "match": {
+          "file": "UM10459_20211119171140.csv",
+          "win": 4,
+          "nwin": 5,
+          "t_on": 10.08,
+          "cost": 0.005
+        }
+      },
+      {
+        "row": 83,
+        "ID": "5",
+        "local": "Area_B_Hole 10",
+        "rec": "UM10458",
+        "hora": "17:12:35",
+        "dist": 348.0,
+        "match": {
+          "file": "UM10458_20211119171235.csv",
+          "win": 4,
+          "nwin": 5,
+          "t_on": 11.92,
+          "cost": 0.004
+        }
+      },
+      {
+        "row": 84,
+        "ID": "6",
+        "local": "Area_B_Hole 10",
+        "rec": "UM10381",
+        "hora": "17:11:43",
+        "dist": 415.3,
+        "match": {
+          "file": "UM10381_20211119171143.csv",
+          "win": 4,
+          "nwin": 5,
+          "t_on": 10.25,
+          "cost": 0.004
+        }
+      },
+      {
+        "row": 85,
+        "ID": "7",
+        "local": "Area_B_Hole 10",
+        "rec": "UM10382",
+        "hora": "17:12:38",
+        "dist": 484.3,
+        "match": {
+          "file": "UM10382_20211119171238.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 10.36,
+          "cost": 0.008
+        }
+      },
+      {
+        "row": 86,
+        "ID": "8",
+        "local": "Area_B_Hole 10",
+        "rec": "UM10389",
+        "hora": "17:11:43",
+        "dist": 552.7,
+        "match": {
+          "file": "UM10389_20211119171143.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 4.74,
+          "cost": 1.05
+        }
+      },
+      {
+        "row": 87,
+        "ID": "1",
+        "local": "Area_B_Hole 9",
+        "rec": "UM10457",
+        "hora": "17:12:37",
+        "dist": 90.5,
+        "match": {
+          "file": "UM10457_20211119171237.csv",
+          "win": 4,
+          "nwin": 6,
+          "t_on": 8.26,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 88,
+        "ID": "2",
+        "local": "Area_B_Hole 9",
+        "rec": "UM10456",
+        "hora": "17:12:53",
+        "dist": 152.8,
+        "match": {
+          "file": "UM10456_20211119171253.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 2.24,
+          "cost": 0.621
+        }
+      },
+      {
+        "row": 89,
+        "ID": "3",
+        "local": "Area_B_Hole 9",
+        "rec": "UM10460",
+        "hora": "17:12:39",
+        "dist": 219.4,
+        "match": {
+          "file": "UM10460_20211119170918.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 0.56,
+          "cost": 0.12
+        }
+      },
+      {
+        "row": 90,
+        "ID": "4",
+        "local": "Area_B_Hole 9",
+        "rec": "UM10459",
+        "hora": "17:11:40",
+        "dist": 284.4,
+        "match": {
+          "file": "UM10459_20211119171140.csv",
+          "win": 3,
+          "nwin": 5,
+          "t_on": 8.1,
+          "cost": 0.009
+        }
+      },
+      {
+        "row": 91,
+        "ID": "5",
+        "local": "Area_B_Hole 9",
+        "rec": "UM10458",
+        "hora": "17:12:35",
+        "dist": 352.0,
+        "match": {
+          "file": "UM10458_20211119171235.csv",
+          "win": 3,
+          "nwin": 5,
+          "t_on": 9.91,
+          "cost": 0.008
+        }
+      },
+      {
+        "row": 92,
+        "ID": "6",
+        "local": "Area_B_Hole 9",
+        "rec": "UM10381",
+        "hora": "17:11:43",
+        "dist": 419.2,
+        "match": {
+          "file": "UM10381_20211119171143.csv",
+          "win": 3,
+          "nwin": 5,
+          "t_on": 8.24,
+          "cost": 0.05
+        }
+      },
+      {
+        "row": 93,
+        "ID": "7",
+        "local": "Area_B_Hole 9",
+        "rec": "UM10382",
+        "hora": "17:12:38",
+        "dist": 488.3,
+        "match": {
+          "file": "UM10382_20211119171238.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 2.27,
+          "cost": 0.442
+        }
+      },
+      {
+        "row": 94,
+        "ID": "8",
+        "local": "Area_B_Hole 9",
+        "rec": "UM10389",
+        "hora": "17:11:43",
+        "dist": 556.7,
+        "match": {
+          "file": "UM10389_20211119171143.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 4.74,
+          "cost": 0.119
+        }
+      },
+      {
+        "row": 95,
+        "ID": "1",
+        "local": "Area_B_Hole 8",
+        "rec": "UM10457",
+        "hora": "17:12:37",
+        "dist": 93.9,
+        "match": {
+          "file": "UM10457_20211119171237.csv",
+          "win": 3,
+          "nwin": 6,
+          "t_on": 6.26,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 96,
+        "ID": "2",
+        "local": "Area_B_Hole 8",
+        "rec": "UM10456",
+        "hora": "17:12:53",
+        "dist": 156.7,
+        "match": {
+          "file": "UM10456_20211119171253.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 6.23,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 97,
+        "ID": "3",
+        "local": "Area_B_Hole 8",
+        "rec": "UM10460",
+        "hora": "17:12:39",
+        "dist": 223.3,
+        "match": {
+          "file": "UM10460_20211119171239.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 4.4,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 98,
+        "ID": "4",
+        "local": "Area_B_Hole 8",
+        "rec": "UM10459",
+        "hora": "17:11:40",
+        "dist": 288.3,
+        "match": {
+          "file": "UM10459_20211119171140.csv",
+          "win": 2,
+          "nwin": 5,
+          "t_on": 6.08,
+          "cost": 0.005
+        }
+      },
+      {
+        "row": 99,
+        "ID": "5",
+        "local": "Area_B_Hole 8",
+        "rec": "UM10458",
+        "hora": "17:12:35",
+        "dist": 356.0,
+        "match": {
+          "file": "UM10458_20211119171235.csv",
+          "win": 2,
+          "nwin": 5,
+          "t_on": 7.92,
+          "cost": 0.004
+        }
+      },
+      {
+        "row": 100,
+        "ID": "6",
+        "local": "Area_B_Hole 8",
+        "rec": "UM10381",
+        "hora": "17:11:43",
+        "dist": 423.2,
+        "match": {
+          "file": "UM10381_20211119171143.csv",
+          "win": 2,
+          "nwin": 5,
+          "t_on": 6.25,
+          "cost": 0.003
+        }
+      },
+      {
+        "row": 101,
+        "ID": "7",
+        "local": "Area_B_Hole 8",
+        "rec": "UM10382",
+        "hora": "17:12:38",
+        "dist": 492.3,
+        "match": {
+          "file": "UM10382_20211119171238.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 6.51,
+          "cost": 0.008
+        }
+      },
+      {
+        "row": 102,
+        "ID": "8",
+        "local": "Area_B_Hole 8",
+        "rec": "UM10389",
+        "hora": "17:11:43",
+        "dist": 560.7,
+        "match": {
+          "file": "UM10389_20211119171143.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 4.74,
+          "cost": 0.515
+        }
+      },
+      {
+        "row": 103,
+        "ID": "1",
+        "local": "Area_B_Hole 7",
+        "rec": "UM10457",
+        "hora": "17:12:37",
+        "dist": 97.4,
+        "match": {
+          "file": "UM10457_20211119171237.csv",
+          "win": 2,
+          "nwin": 6,
+          "t_on": 4.27,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 104,
+        "ID": "2",
+        "local": "Area_B_Hole 7",
+        "rec": "UM10456",
+        "hora": "17:12:53",
+        "dist": 160.5,
+        "match": {
+          "file": "UM10456_20211119171253.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 2.24,
+          "cost": 0.708
+        }
+      },
+      {
+        "row": 105,
+        "ID": "3",
+        "local": "Area_B_Hole 7",
+        "rec": "UM10460",
+        "hora": "17:12:39",
+        "dist": 227.2,
+        "match": {
+          "file": "UM10460_20211119170918.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 0.56,
+          "cost": 0.381
+        }
+      },
+      {
+        "row": 106,
+        "ID": "4",
+        "local": "Area_B_Hole 7",
+        "rec": "UM10459",
+        "hora": "17:11:40",
+        "dist": 292.3,
+        "match": {
+          "file": "UM10459_20211119171140.csv",
+          "win": 1,
+          "nwin": 5,
+          "t_on": 4.14,
+          "cost": 0.01
+        }
+      },
+      {
+        "row": 107,
+        "ID": "5",
+        "local": "Area_B_Hole 7",
+        "rec": "UM10458",
+        "hora": "17:12:35",
+        "dist": 359.9,
+        "match": {
+          "file": "UM10458_20211119171235.csv",
+          "win": 1,
+          "nwin": 5,
+          "t_on": 5.92,
+          "cost": 0.008
+        }
+      },
+      {
+        "row": 108,
+        "ID": "6",
+        "local": "Area_B_Hole 7",
+        "rec": "UM10381",
+        "hora": "17:11:43",
+        "dist": 427.2,
+        "match": {
+          "file": "UM10381_20211119171143.csv",
+          "win": 1,
+          "nwin": 5,
+          "t_on": 4.25,
+          "cost": 0.007
+        }
+      },
+      {
+        "row": 109,
+        "ID": "7",
+        "local": "Area_B_Hole 7",
+        "rec": "UM10382",
+        "hora": "17:12:38",
+        "dist": 496.3,
+        "match": {
+          "file": "UM10382_20211119170928.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 0.26,
+          "cost": 0.581
+        }
+      },
+      {
+        "row": 110,
+        "ID": "8",
+        "local": "Area_B_Hole 7",
+        "rec": "UM10389",
+        "hora": "17:11:43",
+        "dist": 564.7,
+        "match": {
+          "file": "UM10389_20211119171143.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 4.74,
+          "cost": 0.01
+        }
+      },
+      {
+        "row": 111,
+        "ID": "1",
+        "local": "Area_B_Hole 6",
+        "rec": "UM10457",
+        "hora": "17:12:37",
+        "dist": 101.0,
+        "match": {
+          "file": "UM10457_20211119171237.csv",
+          "win": 1,
+          "nwin": 6,
+          "t_on": 2.27,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 112,
+        "ID": "2",
+        "local": "Area_B_Hole 6",
+        "rec": "UM10456",
+        "hora": "17:12:53",
+        "dist": 164.3,
+        "match": {
+          "file": "UM10456_20211119171253.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 2.24,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 113,
+        "ID": "3",
+        "local": "Area_B_Hole 6",
+        "rec": "UM10460",
+        "hora": "17:12:39",
+        "dist": 231.1,
+        "match": {
+          "file": "UM10460_20211119171239.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 0.65,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 114,
+        "ID": "4",
+        "local": "Area_B_Hole 6",
+        "rec": "UM10459",
+        "hora": "17:11:40",
+        "dist": 296.2,
+        "match": {
+          "file": "UM10459_20211119171140.csv",
+          "win": 0,
+          "nwin": 5,
+          "t_on": 2.11,
+          "cost": 0.006
+        }
+      },
+      {
+        "row": 115,
+        "ID": "5",
+        "local": "Area_B_Hole 6",
+        "rec": "UM10458",
+        "hora": "17:12:35",
+        "dist": 363.9,
+        "match": {
+          "file": "UM10458_20211119171235.csv",
+          "win": 0,
+          "nwin": 5,
+          "t_on": 3.93,
+          "cost": 0.004
+        }
+      },
+      {
+        "row": 116,
+        "ID": "6",
+        "local": "Area_B_Hole 6",
+        "rec": "UM10381",
+        "hora": "17:11:43",
+        "dist": 431.2,
+        "match": {
+          "file": "UM10381_20211119171143.csv",
+          "win": 0,
+          "nwin": 5,
+          "t_on": 2.25,
+          "cost": 0.004
+        }
+      },
+      {
+        "row": 117,
+        "ID": "7",
+        "local": "Area_B_Hole 6",
+        "rec": "UM10382",
+        "hora": "17:12:38",
+        "dist": 500.3,
+        "match": {
+          "file": "UM10382_20211119171238.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 2.27,
+          "cost": 0.009
+        }
+      },
+      {
+        "row": 118,
+        "ID": "8",
+        "local": "Area_B_Hole 6",
+        "rec": "UM10389",
+        "hora": "17:11:43",
+        "dist": 568.7,
+        "match": {
+          "file": "UM10389_20211119171143.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 4.74,
+          "cost": 0.721
+        }
+      },
+      {
+        "row": 119,
+        "ID": "1",
+        "local": "Area_B_Hole 5",
+        "rec": "UM10457",
+        "hora": "17:12:37",
+        "dist": 104.5,
+        "match": {
+          "file": "UM10457_20211119171237.csv",
+          "win": 0,
+          "nwin": 6,
+          "t_on": 0.27,
+          "cost": 0.002
+        }
+      },
+      {
+        "row": 120,
+        "ID": "2",
+        "local": "Area_B_Hole 5",
+        "rec": "UM10456",
+        "hora": "17:12:53",
+        "dist": 168.2,
+        "match": {
+          "file": "UM10456_20211119171253.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 2.24,
+          "cost": 1.238
+        }
+      },
+      {
+        "row": 121,
+        "ID": "4",
+        "local": "Area_B_Hole 5",
+        "rec": "UM10459",
+        "hora": "17:11:40",
+        "dist": 300.2,
+        "match": {
+          "file": "UM10459_20211119171140.csv",
+          "win": 1,
+          "nwin": 5,
+          "t_on": 4.14,
+          "cost": 0.43
+        }
+      },
+      {
+        "row": 122,
+        "ID": "5",
+        "local": "Area_B_Hole 5",
+        "rec": "UM10458",
+        "hora": "17:12:35",
+        "dist": 367.9,
+        "match": {
+          "file": "UM10458_20211119171235.csv",
+          "win": 1,
+          "nwin": 5,
+          "t_on": 5.92,
+          "cost": 0.424
+        }
+      },
+      {
+        "row": 123,
+        "ID": "6",
+        "local": "Area_B_Hole 5",
+        "rec": "UM10381",
+        "hora": "17:11:43",
+        "dist": 435.1,
+        "match": {
+          "file": "UM10381_20211119170834.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 0.28,
+          "cost": 0.332
+        }
+      },
+      {
+        "row": 124,
+        "ID": "7",
+        "local": "Area_B_Hole 5",
+        "rec": "UM10382",
+        "hora": "17:12:38",
+        "dist": 504.3,
+        "match": {
+          "file": "UM10382_20211119170928.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 0.26,
+          "cost": 0.457
+        }
+      },
+      {
+        "row": 125,
+        "ID": "8",
+        "local": "Area_B_Hole 5",
+        "rec": "UM10389",
+        "hora": "17:11:43",
+        "dist": 572.7,
+        "match": {
+          "file": "UM10389_20211119171143.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 4.74,
+          "cost": 0.18
+        }
+      }
+    ],
+    "verdicts": {
+      "UM10381_20211119171143.csv": "ESPELHADO (ordem invertida)",
+      "UM10382_20211119171238.csv": "ESPELHADO (ordem invertida)",
+      "UM10456_20211119171253.csv": "ESPELHADO (ordem invertida)",
+      "UM10457_20211119171237.csv": "ESPELHADO (ordem invertida)",
+      "UM10458_20211119171235.csv": "ESPELHADO (ordem invertida)",
+      "UM10459_20211119171140.csv": "ESPELHADO (ordem invertida)",
+      "UM10460_20211119171239.csv": "ESPELHADO (ordem invertida)"
+    },
+    "n_ok": 31,
+    "n_high_cost": 16,
+    "n_no_file": 0
+  },
+  "2023-03-26": {
+    "rows": [
+      {
+        "row": 37,
+        "ID": "26.03_1",
+        "local": "Area_CD_F1",
+        "rec": "BE20521",
+        "hora": "None",
+        "dist": 42.8,
+        "match": {
+          "file": "BE20521_20230326151558.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 0.3,
+          "cost": 0.003
+        }
+      },
+      {
+        "row": 38,
+        "ID": "26.03_2",
+        "local": "Area_CD_F1",
+        "rec": "UM10457",
+        "hora": "None",
+        "dist": 111.4,
+        "match": {
+          "file": "UM10457_20230326152019.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 0.45,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 39,
+        "ID": "26.03_3",
+        "local": "Area_CD_F1",
+        "rec": "UM10458",
+        "hora": "None",
+        "dist": 206.8,
+        "match": {
+          "file": "UM10458_20230326152013.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 0.64,
+          "cost": 0.003
+        }
+      },
+      {
+        "row": 40,
+        "ID": "26.03_4",
+        "local": "Area_CD_F1",
+        "rec": "UM10456",
+        "hora": "None",
+        "dist": 301.6,
+        "match": {
+          "file": "UM10456_20230326152036.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 0.74,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 41,
+        "ID": "26.03_5",
+        "local": "Area_CD_F1",
+        "rec": "UM10460",
+        "hora": "None",
+        "dist": 511.9,
+        "match": {
+          "file": "UM10460_20230326152019.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 0.78,
+          "cost": 0.003
+        }
+      },
+      {
+        "row": 42,
+        "ID": "26.03_6",
+        "local": "Area_CD_F1",
+        "rec": "UM10382",
+        "hora": "None",
+        "dist": 716.0,
+        "match": {
+          "file": "UM10382_20230326152022.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 0.86,
+          "cost": 0.005
+        }
+      },
+      {
+        "row": 43,
+        "ID": "26.03_1",
+        "local": "Area_CD_F2",
+        "rec": "BE20521",
+        "hora": "None",
+        "dist": 70.3,
+        "match": {
+          "file": "BE20521_20230326151558.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 2.32,
+          "cost": 0.006
+        }
+      },
+      {
+        "row": 44,
+        "ID": "26.03_2",
+        "local": "Area_CD_F2",
+        "rec": "UM10457",
+        "hora": "None",
+        "dist": 131.7,
+        "match": {
+          "file": "UM10457_20230326152019.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 2.5,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 45,
+        "ID": "26.03_3",
+        "local": "Area_CD_F2",
+        "rec": "UM10458",
+        "hora": "None",
+        "dist": 230.2,
+        "match": {
+          "file": "UM10458_20230326152013.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 2.67,
+          "cost": 0.003
+        }
+      },
+      {
+        "row": 46,
+        "ID": "26.03_4",
+        "local": "Area_CD_F2",
+        "rec": "UM10456",
+        "hora": "None",
+        "dist": 323.7,
+        "match": {
+          "file": "UM10456_20230326152036.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 2.83,
+          "cost": 0.022
+        }
+      },
+      {
+        "row": 47,
+        "ID": "26.03_5",
+        "local": "Area_CD_F2",
+        "rec": "UM10460",
+        "hora": "None",
+        "dist": 533.0,
+        "match": {
+          "file": "UM10460_20230326152019.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 2.74,
+          "cost": 0.003
+        }
+      },
+      {
+        "row": 48,
+        "ID": "26.03_6",
+        "local": "Area_CD_F2",
+        "rec": "UM10382",
+        "hora": "None",
+        "dist": 738.1,
+        "match": {
+          "file": "UM10382_20230326152022.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 3.05,
+          "cost": 0.026
+        }
+      },
+      {
+        "row": 61,
+        "ID": "26.03_1",
+        "local": "Area_CD_F3",
+        "rec": "BE20521",
+        "hora": "None",
+        "dist": 123.2,
+        "match": {
+          "file": "BE20521_20230326151558.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 4.47,
+          "cost": 0.013
+        }
+      },
+      {
+        "row": 62,
+        "ID": "26.03_2",
+        "local": "Area_CD_F3",
+        "rec": "UM10457",
+        "hora": "None",
+        "dist": 177.6,
+        "match": {
+          "file": "UM10457_20230326152019.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 4.58,
+          "cost": 0.002
+        }
+      },
+      {
+        "row": 63,
+        "ID": "26.03_3",
+        "local": "Area_CD_F3",
+        "rec": "UM10458",
+        "hora": "None",
+        "dist": 275.2,
+        "match": {
+          "file": "UM10458_20230326152013.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 4.66,
+          "cost": 0.004
+        }
+      },
+      {
+        "row": 64,
+        "ID": "26.03_4",
+        "local": "Area_CD_F3",
+        "rec": "UM10456",
+        "hora": "None",
+        "dist": 366.3,
+        "match": {
+          "file": "UM10456_20230326152036.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 4.81,
+          "cost": 0.002
+        }
+      },
+      {
+        "row": 65,
+        "ID": "26.03_5",
+        "local": "Area_CD_F3",
+        "rec": "UM10460",
+        "hora": "None",
+        "dist": 573.2,
+        "match": {
+          "file": "UM10460_20230326152019.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 4.75,
+          "cost": 0.017
+        }
+      },
+      {
+        "row": 66,
+        "ID": "26.03_6",
+        "local": "Area_CD_F3",
+        "rec": "UM10382",
+        "hora": "None",
+        "dist": 778.5,
+        "match": {
+          "file": "UM10382_20230326152022.csv",
+          "win": 2,
+          "nwin": 3,
+          "t_on": 4.94,
+          "cost": 0.007
+        }
+      },
+      {
+        "row": 67,
+        "ID": "26.03_7",
+        "local": "Area_CD_F5",
+        "rec": "BE20521",
+        "hora": "None",
+        "dist": 48.5,
+        "match": {
+          "file": "BE20521_20230326162833.csv",
+          "win": 0,
+          "nwin": 2,
+          "t_on": 0.3,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 68,
+        "ID": "26.03_8",
+        "local": "Area_CD_F5",
+        "rec": "UM10457",
+        "hora": "None",
+        "dist": 142.3,
+        "match": {
+          "file": "UM10457_20230326163253.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 0.56,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 69,
+        "ID": "26.03_9",
+        "local": "Area_CD_F5",
+        "rec": "UM10458",
+        "hora": "None",
+        "dist": 224.5,
+        "match": {
+          "file": "UM10458_20230326163248.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 0.71,
+          "cost": 0.066
+        }
+      },
+      {
+        "row": 70,
+        "ID": "26.03_10",
+        "local": "Area_CD_F5",
+        "rec": "UM10456",
+        "hora": "None",
+        "dist": 349.9,
+        "match": {
+          "file": "UM10456_20230326163310.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 0.85,
+          "cost": 0.002
+        }
+      },
+      {
+        "row": 71,
+        "ID": "26.03_11",
+        "local": "Area_CD_F5",
+        "rec": "UM10460",
+        "hora": "None",
+        "dist": 645.2,
+        "match": {
+          "file": "UM10460_20230326163254.csv",
+          "win": 0,
+          "nwin": 2,
+          "t_on": 0.69,
+          "cost": 0.007
+        }
+      },
+      {
+        "row": 72,
+        "ID": "26.03_12",
+        "local": "Area_CD_F5",
+        "rec": "UM10382",
+        "hora": "None",
+        "dist": 694.8,
+        "match": {
+          "file": "UM10382_20230326163257.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 0.34,
+          "cost": 0.027
+        }
+      },
+      {
+        "row": 73,
+        "ID": "26.03_7",
+        "local": "Area_CD_F6",
+        "rec": "BE20521",
+        "hora": "None",
+        "dist": 42.3,
+        "match": {
+          "file": "BE20521_20230326162833.csv",
+          "win": 1,
+          "nwin": 2,
+          "t_on": 2.31,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 74,
+        "ID": "26.03_8",
+        "local": "Area_CD_F6",
+        "rec": "UM10457",
+        "hora": "None",
+        "dist": 144.6,
+        "match": {
+          "file": "UM10457_20230326163253.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 2.3,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 75,
+        "ID": "26.03_9",
+        "local": "Area_CD_F6",
+        "rec": "UM10458",
+        "hora": "None",
+        "dist": 236.4,
+        "match": {
+          "file": "UM10458_20230326163248.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 2.63,
+          "cost": 0.002
+        }
+      },
+      {
+        "row": 76,
+        "ID": "26.03_10",
+        "local": "Area_CD_F6",
+        "rec": "UM10456",
+        "hora": "None",
+        "dist": 369.1,
+        "match": {
+          "file": "UM10456_20230326163310.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 2.84,
+          "cost": 0.002
+        }
+      },
+      {
+        "row": 77,
+        "ID": "26.03_11",
+        "local": "Area_CD_F6",
+        "rec": "UM10460",
+        "hora": "None",
+        "dist": 663.0,
+        "match": {
+          "file": "UM10460_20230326163254.csv",
+          "win": 1,
+          "nwin": 2,
+          "t_on": 2.68,
+          "cost": 0.008
+        }
+      },
+      {
+        "row": 78,
+        "ID": "26.03_12",
+        "local": "Area_CD_F6",
+        "rec": "UM10382",
+        "hora": "None",
+        "dist": 713.5,
+        "match": {
+          "file": "UM10382_20230326163257.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 2.57,
+          "cost": 0.025
+        }
+      }
+    ],
+    "verdicts": {
+      "BE20521_20230326151558.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "BE20521_20230326162833.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10382_20230326152022.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10382_20230326163257.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10456_20230326152036.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10456_20230326163310.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10457_20230326152019.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10457_20230326163253.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10458_20230326152013.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10458_20230326163248.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10460_20230326152019.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10460_20230326163254.csv": "IDENTIDADE (ordem da planilha = ordem no registro)"
+    },
+    "n_ok": 30,
+    "n_high_cost": 0,
+    "n_no_file": 0
+  },
+  "2023-03-29": {
+    "rows": [
+      {
+        "row": 49,
+        "ID": "29.03_1",
+        "local": "Area_CD_F4",
+        "rec": "BE20521",
+        "hora": "12:05:32",
+        "dist": 42.1,
+        "match": {
+          "file": "BE20521_20230329120532.csv",
+          "win": 0,
+          "nwin": 1,
+          "t_on": 0.3,
+          "cost": 0.003
+        }
+      },
+      {
+        "row": 50,
+        "ID": "29.03_2",
+        "local": "Area_CD_F4",
+        "rec": "UM10457",
+        "hora": "None",
+        "dist": 100.2,
+        "match": {
+          "file": "UM10457_20230329121005.csv",
+          "win": 0,
+          "nwin": 5,
+          "t_on": 0.42,
+          "cost": 0.002
+        }
+      },
+      {
+        "row": 51,
+        "ID": "29.03_3",
+        "local": "Area_CD_F4",
+        "rec": "UM10460",
+        "hora": "None",
+        "dist": 162.6,
+        "match": {
+          "file": "UM10460_20230329121004.csv",
+          "win": 0,
+          "nwin": 4,
+          "t_on": 0.52,
+          "cost": 0.002
+        }
+      },
+      {
+        "row": 52,
+        "ID": "29.03_4",
+        "local": "Area_CD_F4",
+        "rec": "UM10458",
+        "hora": "None",
+        "dist": 235.6,
+        "match": {
+          "file": "UM10458_20230329120959.csv",
+          "win": 0,
+          "nwin": 3,
+          "t_on": 0.51,
+          "cost": 0.006
+        }
+      },
+      {
+        "row": 53,
+        "ID": "29.03_5",
+        "local": "Area_CD_F4",
+        "rec": "UM10456",
+        "hora": "None",
+        "dist": 348.9,
+        "match": {
+          "file": "UM10456_20230329121021.csv",
+          "win": 0,
+          "nwin": 4,
+          "t_on": 0.76,
+          "cost": 0.005
+        }
+      },
+      {
+        "row": 54,
+        "ID": "29.03_6",
+        "local": "Area_CD_F4",
+        "rec": "UM10382",
+        "hora": "None",
+        "dist": 531.7,
+        "match": {
+          "file": "UM10382_20230329121008.csv",
+          "win": 0,
+          "nwin": 4,
+          "t_on": 0.47,
+          "cost": 0.002
+        }
+      },
+      {
+        "row": 55,
+        "ID": "29.03_1",
+        "local": "Area_CD_F8",
+        "rec": "BE20521",
+        "hora": "12:05:37",
+        "dist": 46.6,
+        "match": {
+          "file": "BE20521_20230329120537.csv",
+          "win": 0,
+          "nwin": 2,
+          "t_on": 0.3,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 56,
+        "ID": "29.03_2",
+        "local": "Area_CD_F8",
+        "rec": "UM10457",
+        "hora": "12:10:05",
+        "dist": 109.7,
+        "match": {
+          "file": "UM10457_20230329121005.csv",
+          "win": 1,
+          "nwin": 5,
+          "t_on": 4.6,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 57,
+        "ID": "29.03_3",
+        "local": "Area_CD_F8",
+        "rec": "UM10460",
+        "hora": "12:10:04",
+        "dist": 173.9,
+        "match": {
+          "file": "UM10460_20230329121004.csv",
+          "win": 1,
+          "nwin": 4,
+          "t_on": 4.74,
+          "cost": 0.0
+        }
+      },
+      {
+        "row": 58,
+        "ID": "29.03_4",
+        "local": "Area_CD_F8",
+        "rec": "UM10458",
+        "hora": "12:09:59",
+        "dist": 247.1,
+        "match": {
+          "file": "UM10458_20230329120959.csv",
+          "win": 1,
+          "nwin": 3,
+          "t_on": 4.68,
+          "cost": 0.002
+        }
+      },
+      {
+        "row": 59,
+        "ID": "29.03_5",
+        "local": "Area_CD_F8",
+        "rec": "UM10456",
+        "hora": "12:10:21",
+        "dist": 361.1,
+        "match": {
+          "file": "UM10456_20230329121021.csv",
+          "win": 1,
+          "nwin": 4,
+          "t_on": 4.58,
+          "cost": 0.001
+        }
+      },
+      {
+        "row": 60,
+        "ID": "29.03_6",
+        "local": "Area_CD_F8",
+        "rec": "UM10382",
+        "hora": "12:10:08",
+        "dist": 545.0,
+        "match": {
+          "file": "UM10382_20230329121008.csv",
+          "win": 1,
+          "nwin": 4,
+          "t_on": 4.63,
+          "cost": 0.0
+        }
+      }
+    ],
+    "verdicts": {
+      "UM10382_20230329121008.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10456_20230329121021.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10457_20230329121005.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10458_20230329120959.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
+      "UM10460_20230329121004.csv": "IDENTIDADE (ordem da planilha = ordem no registro)"
+    },
+    "n_ok": 12,
+    "n_high_cost": 0,
+    "n_no_file": 0
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "variantes": {
+    "none": {
+      "n": 77,
+      "lei_sitio": {
+        "a": 12.841,
+        "b": -0.856,
+        "c": 0.691
+      },
+      "usbm": {
+        "near": {
+          "med": 0.251,
+          "factor": 1.78,
+          "n": 11,
+          "med_signed": -0.199,
+          "frac_over": 0.45
+        },
+        "far": {
+          "med": 0.242,
+          "factor": 1.75,
+          "n": 59,
+          "med_signed": 0.025,
+          "frac_over": 0.54
+        }
+      },
+      "fisica": {
+        "near": {
+          "med": 0.407,
+          "factor": 2.55,
+          "n": 11,
+          "med_signed": -0.407,
+          "frac_over": 0.09
+        },
+        "far": {
+          "med": 0.68,
+          "factor": 4.79,
+          "n": 59,
+          "med_signed": -0.68,
+          "frac_over": 0.03
+        }
+      },
+      "fisica_pooled_bd_factor": 4.69
+    },
+    "global": {
+      "n": 77,
+      "lei_sitio": {
+        "a": 11.501,
+        "b": -0.49,
+        "c": 0.67
+      },
+      "usbm": {
+        "near": {
+          "med": 0.251,
+          "factor": 1.78,
+          "n": 11,
+          "med_signed": -0.198,
+          "frac_over": 0.45
+        },
+        "far": {
+          "med": 0.244,
+          "factor": 1.75,
+          "n": 59,
+          "med_signed": 0.025,
+          "frac_over": 0.54
+        }
+      },
+      "fisica": {
+        "near": {
+          "med": 0.46,
+          "factor": 2.89,
+          "n": 11,
+          "med_signed": -0.46,
+          "frac_over": 0.0
+        },
+        "far": {
+          "med": 0.723,
+          "factor": 5.29,
+          "n": 59,
+          "med_signed": -0.723,
+          "frac_over": 0.02
+        }
+      },
+      "fisica_pooled_bd_factor": 5.09
+    },
+    "area": {
+      "n": 77,
+      "lei_sitio": {
+        "a": 13.186,
+        "b": -0.571,
+        "c": 0.403
+      },
+      "usbm": {
+        "near": {
+          "med": 0.252,
+          "factor": 1.79,
+          "n": 11,
+          "med_signed": -0.183,
+          "frac_over": 0.45
+        },
+        "far": {
+          "med": 0.26,
+          "factor": 1.82,
+          "n": 59,
+          "med_signed": 0.011,
+          "frac_over": 0.53
+        }
+      },
+      "fisica": {
+        "near": {
+          "med": 0.489,
+          "factor": 3.08,
+          "n": 11,
+          "med_signed": -0.489,
+          "frac_over": 0.09
+        },
+        "far": {
+          "med": 0.589,
+          "factor": 3.88,
+          "n": 59,
+          "med_signed": -0.589,
+          "frac_over": 0.15
+        }
+      },
+      "fisica_pooled_bd_factor": 3.53
+    },
+    "slope": {
+      "n": 77,
+      "lei_sitio": {
+        "a": 11.417,
+        "b": -0.483,
+        "c": 0.667
+      },
+      "usbm": {
+        "near": {
+          "med": 0.251,
+          "factor": 1.78,
+          "n": 11,
+          "med_signed": -0.198,
+          "frac_over": 0.45
+        },
+        "far": {
+          "med": 0.244,
+          "factor": 1.75,
+          "n": 59,
+          "med_signed": 0.025,
+          "frac_over": 0.54
+        }
+      },
+      "fisica": {
+        "near": {
+          "med": 0.46,
+          "factor": 2.88,
+          "n": 11,
+          "med_signed": -0.46,
+          "frac_over": 0.0
+        },
+        "far": {
+          "med": 0.727,
+          "factor": 5.33,
+          "n": 59,
+          "med_signed": -0.727,
+          "frac_over": 0.02
+        }
+      },
+      "fisica_pooled_bd_factor": 5.02
+    }
+  },
+  "pareada_vs_none": {
+    "global": {
+      "near_sd": {
+        "med_dex": 0.034,
+        "factor": 1.08,
+        "n": 11,
+        "n_melhor": 2
+      },
+      "far_sd": {
+        "med_dex": -0.022,
+        "factor": 0.95,
+        "n": 59,
+        "n_melhor": 40
+      }
+    },
+    "area": {
+      "near_sd": {
+        "med_dex": 0.131,
+        "factor": 1.35,
+        "n": 11,
+        "n_melhor": 2
+      },
+      "far_sd": {
+        "med_dex": 0.019,
+        "factor": 1.05,
+        "n": 59,
+        "n_melhor": 28
+      }
+    },
+    "slope": {
+      "near_sd": {
+        "med_dex": 0.031,
+        "factor": 1.07,
+        "n": 11,
+        "n_melhor": 2
+      },
+      "far_sd": {
+        "med_dex": -0.023,
+        "factor": 0.95,
+        "n": 59,
+        "n_melhor": 42
+      }
+    }
+  },
+  "leis_usadas": {
+    "E2_2106": {
+      "kappa_s": -0.00566,
+      "dtstar_dd": 0.00011661127960855243,
+      "Q_ef": 3.4,
+      "n": 7
+    },
+    "W_1911": {
+      "kappa_s": -0.00868,
+      "dtstar_dd": 2.5664646336195357e-05,
+      "Q_ef": 15.6,
+      "n": 31
+    },
+    "N_2023": {
+      "kappa_s": 0.01305,
+      "dtstar_dd": 3.949031872793444e-05,
+      "Q_ef": 10.1,
+      "n": 27
+    },
+    "S_2023": {
+      "kappa_s": 0.00942,
+      "dtstar_dd": 5.891205373185332e-05,
+      "Q_ef": 6.8,
+      "n": 12
+    },
+    "GLOBAL": {
+      "kappa_s": 0.00148,
+      "dtstar_dd": 4.374873854177427e-05,
+      "Q_ef": 9.1,
+      "n": 77
+    }
+  }
+}

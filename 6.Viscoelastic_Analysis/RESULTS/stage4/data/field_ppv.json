@@ -1,0 +1,399 @@
+{
+  "_comment": "PPV_V e PVS 3C (banda 2-40 Hz) campo x modelo 1 m; picos = max do segmento; pooled com re-ancoragem 1 escalar/evento x tier x metrica (mediana campo/modelo).",
+  "eventos": {
+    "2": {
+      "n": 7,
+      "elast_local": true,
+      "estacoes": [
+        {
+          "estacao": "UM10382",
+          "idx": 1,
+          "dist3d_m": 164.04,
+          "ppv_v_campo": 2.1398,
+          "pvs_campo": 2.201,
+          "ppv_v_elast": 2.5917569748651593e-06,
+          "pvs_elast": 9.357090468240489e-06,
+          "ppv_v_visco": 4.961006968332147e-06,
+          "pvs_visco": 8.000439490036126e-06
+        },
+        {
+          "estacao": "UM10389",
+          "idx": 0,
+          "dist3d_m": 114.67,
+          "ppv_v_campo": 9.6458,
+          "pvs_campo": 12.8717,
+          "ppv_v_elast": 4.939506760619186e-06,
+          "pvs_elast": 8.085982072775242e-06,
+          "ppv_v_visco": 6.713914703956388e-06,
+          "pvs_visco": 1.1991603413327582e-05
+        },
+        {
+          "estacao": "UM10456",
+          "idx": 2,
+          "dist3d_m": 50.58,
+          "ppv_v_campo": 13.549,
+          "pvs_campo": 13.567,
+          "ppv_v_elast": 1.4004626472870565e-05,
+          "pvs_elast": 2.2769922455580093e-05,
+          "ppv_v_visco": 2.6133209573954506e-05,
+          "pvs_visco": 2.7872247442920002e-05
+        },
+        {
+          "estacao": "UM10457",
+          "idx": 3,
+          "dist3d_m": 314.0,
+          "ppv_v_campo": 1.1405,
+          "pvs_campo": 1.2188,
+          "ppv_v_elast": 3.231297446103024e-06,
+          "pvs_elast": 6.7748218162599945e-06,
+          "ppv_v_visco": 6.077096349575509e-06,
+          "pvs_visco": 6.163362335954552e-06
+        },
+        {
+          "estacao": "UM10458",
+          "idx": 4,
+          "dist3d_m": 412.86,
+          "ppv_v_campo": 0.5025,
+          "pvs_campo": 0.5865,
+          "ppv_v_elast": 2.9874452971532595e-06,
+          "pvs_elast": 3.3796595147745425e-06,
+          "ppv_v_visco": 3.1282210580861105e-06,
+          "pvs_visco": 3.3774253684716556e-06
+        },
+        {
+          "estacao": "UM10459",
+          "idx": 5,
+          "dist3d_m": 62.96,
+          "ppv_v_campo": 22.5277,
+          "pvs_campo": 27.4095,
+          "ppv_v_elast": 1.5670596250143765e-05,
+          "pvs_elast": 2.179536116991463e-05,
+          "ppv_v_visco": 1.8449047515464188e-05,
+          "pvs_visco": 2.2574344765188303e-05
+        },
+        {
+          "estacao": "UM10460",
+          "idx": 6,
+          "dist3d_m": 76.1,
+          "ppv_v_campo": 12.7525,
+          "pvs_campo": 12.7528,
+          "ppv_v_elast": 1.4601604143099017e-05,
+          "pvs_elast": 1.7066251938204876e-05,
+          "ppv_v_visco": 1.2756949656016466e-05,
+          "pvs_visco": 2.0877032608994742e-05
+        }
+      ],
+      "spearman_v_elast": 0.857,
+      "anchor_v_elast": 873362.9452642751,
+      "spearman_v_visco": 0.929,
+      "anchor_v_visco": 518459.08791484695,
+      "spearman_pvs_elast": 0.857,
+      "anchor_pvs_elast": 595829.8727835682,
+      "spearman_pvs_visco": 0.929,
+      "anchor_pvs_visco": 486756.58566048776
+    },
+    "1911_F06": {
+      "n": 7,
+      "elast_local": false,
+      "estacoes": [
+        {
+          "estacao": "UM10381",
+          "idx": 5,
+          "dist3d_m": 434.56,
+          "ppv_v_campo": 0.6728,
+          "pvs_campo": 0.9162,
+          "ppv_v_elast": 3.309001661710333e-06,
+          "pvs_elast": 5.365335965197204e-06,
+          "ppv_v_visco": 2.5269425636068185e-06,
+          "pvs_visco": 2.52919415893204e-06
+        },
+        {
+          "estacao": "UM10382",
+          "idx": 6,
+          "dist3d_m": 504.48,
+          "ppv_v_campo": 0.698,
+          "pvs_campo": 0.736,
+          "ppv_v_elast": 1.923751421634193e-06,
+          "pvs_elast": 3.179795462181138e-06,
+          "ppv_v_visco": 2.1515071282127705e-06,
+          "pvs_visco": 2.1609719061025872e-06
+        },
+        {
+          "estacao": "UM10456",
+          "idx": 1,
+          "dist3d_m": 164.38,
+          "ppv_v_campo": 0.9644,
+          "pvs_campo": 1.0929,
+          "ppv_v_elast": 4.364829891046754e-06,
+          "pvs_elast": 5.149184527907883e-06,
+          "ppv_v_visco": 3.4175334742993444e-06,
+          "pvs_visco": 6.547200084606865e-06
+        },
+        {
+          "estacao": "UM10457",
+          "idx": 0,
+          "dist3d_m": 101.01,
+          "ppv_v_campo": 2.0566,
+          "pvs_campo": 2.5086,
+          "ppv_v_elast": 4.674425405539805e-06,
+          "pvs_elast": 4.720265456370592e-06,
+          "ppv_v_visco": 4.283878219629739e-06,
+          "pvs_visco": 1.1658479957913966e-05
+        },
+        {
+          "estacao": "UM10458",
+          "idx": 4,
+          "dist3d_m": 366.23,
+          "ppv_v_campo": 1.965,
+          "pvs_campo": 2.0759,
+          "ppv_v_elast": 2.723288445490048e-06,
+          "pvs_elast": 5.704924045224549e-06,
+          "ppv_v_visco": 2.9565903146103694e-06,
+          "pvs_visco": 3.019171617495097e-06
+        },
+        {
+          "estacao": "UM10459",
+          "idx": 3,
+          "dist3d_m": 297.51,
+          "ppv_v_campo": 0.7654,
+          "pvs_campo": 1.0919,
+          "ppv_v_elast": 3.199142160373642e-06,
+          "pvs_elast": 6.864525767854441e-06,
+          "ppv_v_visco": 2.5122683534501014e-06,
+          "pvs_visco": 2.9581106327525406e-06
+        },
+        {
+          "estacao": "UM10460",
+          "idx": 2,
+          "dist3d_m": 231.65,
+          "ppv_v_campo": 0.9997,
+          "pvs_campo": 1.0744,
+          "ppv_v_elast": 2.8370182700496125e-06,
+          "pvs_elast": 7.898837082603269e-06,
+          "ppv_v_visco": 3.482638227302329e-06,
+          "pvs_visco": 3.757634674216095e-06
+        }
+      ],
+      "spearman_v_elast": 0.25,
+      "anchor_v_elast": 352377.0046015663,
+      "spearman_v_visco": 0.786,
+      "anchor_v_visco": 304664.90530315967,
+      "spearman_pvs_elast": 0.036,
+      "anchor_pvs_elast": 212247.20032397946,
+      "spearman_pvs_visco": 0.821,
+      "anchor_pvs_visco": 340587.4911753989
+    },
+    "2023_F5": {
+      "n": 6,
+      "elast_local": false,
+      "estacoes": [
+        {
+          "estacao": "BE20521",
+          "idx": 0,
+          "dist3d_m": 48.5,
+          "ppv_v_campo": 17.0588,
+          "pvs_campo": 26.3056,
+          "ppv_v_elast": 1.56158769789528e-05,
+          "pvs_elast": 2.2343169072302748e-05,
+          "ppv_v_visco": 1.1167024643621201e-05,
+          "pvs_visco": 2.5367265745006027e-05
+        },
+        {
+          "estacao": "UM10382",
+          "idx": 5,
+          "dist3d_m": 696.24,
+          "ppv_v_campo": 0.1309,
+          "pvs_campo": 0.192,
+          "ppv_v_elast": 5.9239617831195785e-06,
+          "pvs_elast": 6.858747916591734e-06,
+          "ppv_v_visco": 1.182056465418064e-06,
+          "pvs_visco": 1.3290873423302702e-06
+        },
+        {
+          "estacao": "UM10456",
+          "idx": 3,
+          "dist3d_m": 354.57,
+          "ppv_v_campo": 3.331,
+          "pvs_campo": 3.3737,
+          "ppv_v_elast": 2.025941174596219e-06,
+          "pvs_elast": 6.124495003946535e-06,
+          "ppv_v_visco": 1.7961513674559417e-06,
+          "pvs_visco": 1.806165538573993e-06
+        },
+        {
+          "estacao": "UM10457",
+          "idx": 1,
+          "dist3d_m": 142.99,
+          "ppv_v_campo": 1.9201,
+          "pvs_campo": 2.3182,
+          "ppv_v_elast": 2.701129437417686e-06,
+          "pvs_elast": 3.831544631594875e-06,
+          "ppv_v_visco": 4.749829403382604e-06,
+          "pvs_visco": 5.735977639391362e-06
+        },
+        {
+          "estacao": "UM10458",
+          "idx": 2,
+          "dist3d_m": 226.69,
+          "ppv_v_campo": 2.2283,
+          "pvs_campo": 2.3025,
+          "ppv_v_elast": 1.753301740090652e-06,
+          "pvs_elast": 4.464928649335404e-06,
+          "ppv_v_visco": 2.3328437547287656e-06,
+          "pvs_visco": 4.179645140851545e-06
+        },
+        {
+          "estacao": "UM10460",
+          "idx": 4,
+          "dist3d_m": 646.16,
+          "ppv_v_campo": 0.3304,
+          "pvs_campo": 0.375,
+          "ppv_v_elast": 3.775780112206359e-06,
+          "pvs_elast": 5.1499589135268996e-06,
+          "ppv_v_visco": 1.1877551349859353e-06,
+          "pvs_visco": 1.4206052519241806e-06
+        }
+      ],
+      "spearman_v_elast": -0.086,
+      "anchor_v_elast": 901625.9079427202,
+      "spearman_v_visco": 0.771,
+      "anchor_v_visco": 679716.1141728389,
+      "spearman_pvs_elast": 0.2,
+      "anchor_pvs_elast": 533269.6562406119,
+      "spearman_pvs_visco": 0.829,
+      "anchor_pvs_visco": 477517.4480173882
+    },
+    "2023_F8": {
+      "n": 6,
+      "elast_local": true,
+      "estacoes": [
+        {
+          "estacao": "BE20521",
+          "idx": 0,
+          "dist3d_m": 46.76,
+          "ppv_v_campo": 16.8596,
+          "pvs_campo": 53.7903,
+          "ppv_v_elast": 1.5181333895967257e-05,
+          "pvs_elast": 1.9274174258655708e-05,
+          "ppv_v_visco": 1.0628597637745662e-05,
+          "pvs_visco": 3.161059583220866e-05
+        },
+        {
+          "estacao": "UM10382",
+          "idx": 5,
+          "dist3d_m": 546.15,
+          "ppv_v_campo": 2.4054,
+          "pvs_campo": 2.5086,
+          "ppv_v_elast": 6.9893240675796995e-06,
+          "pvs_elast": 8.243288932425983e-06,
+          "ppv_v_visco": 2.06797360508187e-06,
+          "pvs_visco": 2.566725940010757e-06
+        },
+        {
+          "estacao": "UM10456",
+          "idx": 4,
+          "dist3d_m": 363.98,
+          "ppv_v_campo": 3.3679,
+          "pvs_campo": 3.6193,
+          "ppv_v_elast": 2.134712251176656e-06,
+          "pvs_elast": 4.078061061228116e-06,
+          "ppv_v_visco": 1.9218386145982196e-06,
+          "pvs_visco": 2.038209145835886e-06
+        },
+        {
+          "estacao": "UM10457",
+          "idx": 1,
+          "dist3d_m": 111.26,
+          "ppv_v_campo": 10.3534,
+          "pvs_campo": 10.9721,
+          "ppv_v_elast": 4.217064693279681e-06,
+          "pvs_elast": 5.229039554929343e-06,
+          "ppv_v_visco": 7.102535905417628e-06,
+          "pvs_visco": 8.830018276392981e-06
+        },
+        {
+          "estacao": "UM10458",
+          "idx": 3,
+          "dist3d_m": 251.1,
+          "ppv_v_campo": 3.0421,
+          "pvs_campo": 3.6821,
+          "ppv_v_elast": 4.856003502373424e-06,
+          "pvs_elast": 5.838967519618967e-06,
+          "ppv_v_visco": 3.7734488238501254e-06,
+          "pvs_visco": 4.4186774328891915e-06
+        },
+        {
+          "estacao": "UM10460",
+          "idx": 2,
+          "dist3d_m": 176.99,
+          "ppv_v_campo": 5.3366,
+          "pvs_campo": 5.5722,
+          "ppv_v_elast": 2.8866297464042987e-06,
+          "pvs_elast": 3.572880650815479e-06,
+          "ppv_v_visco": 5.5885249519267645e-06,
+          "pvs_visco": 6.343163515223176e-06
+        }
+      ],
+      "spearman_v_elast": 0.086,
+      "anchor_v_elast": 1344115.6808346333,
+      "spearman_v_visco": 0.829,
+      "anchor_v_visco": 1310436.177390479,
+      "spearman_pvs_elast": 0.143,
+      "anchor_pvs_elast": 1223543.5020896012,
+      "spearman_pvs_visco": 0.943,
+      "anchor_pvs_visco": 1109972.4562005396
+    }
+  },
+  "pooled": {
+    "v_elast": {
+      "n": 26,
+      "rms_dex": 0.454,
+      "pearson_log": 0.654,
+      "spearman": 0.685
+    },
+    "v_visco": {
+      "n": 26,
+      "rms_dex": 0.296,
+      "pearson_log": 0.864,
+      "spearman": 0.862
+    },
+    "pvs_elast": {
+      "n": 26,
+      "rms_dex": 0.414,
+      "pearson_log": 0.737,
+      "spearman": 0.759
+    },
+    "pvs_visco": {
+      "n": 26,
+      "rms_dex": 0.267,
+      "pearson_log": 0.902,
+      "spearman": 0.899
+    }
+  },
+  "pooled_bd": {
+    "v_elast": {
+      "n": 19,
+      "rms_dex": 0.488,
+      "pearson_log": 0.543,
+      "spearman": 0.595
+    },
+    "v_visco": {
+      "n": 19,
+      "rms_dex": 0.272,
+      "pearson_log": 0.863,
+      "spearman": 0.888
+    },
+    "pvs_elast": {
+      "n": 19,
+      "rms_dex": 0.426,
+      "pearson_log": 0.689,
+      "spearman": 0.696
+    },
+    "pvs_visco": {
+      "n": 19,
+      "rms_dex": 0.246,
+      "pearson_log": 0.906,
+      "spearman": 0.907
+    }
+  }
+}

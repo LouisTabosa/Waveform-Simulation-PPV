@@ -1,0 +1,9 @@
+{
+  "evento": "2023_F2__L50dx10",
+  "gate_nt": 3001,
+  "tracos": 15,
+  "corr_min": 0.9999999999999998,
+  "ppv_min": 1.0,
+  "ppv_max": 1.0,
+  "passa": true
+}

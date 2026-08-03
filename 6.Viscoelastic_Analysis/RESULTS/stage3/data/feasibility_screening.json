@@ -1,0 +1,202 @@
+{
+  "f8_ranking": {
+    "estacoes": [
+      "BE20521",
+      "UM10457",
+      "UM10460",
+      "UM10458",
+      "UM10456",
+      "UM10382"
+    ],
+    "dist_m": [
+      46.76,
+      111.26,
+      176.99,
+      251.1,
+      363.98,
+      546.15
+    ],
+    "ppv_campo_mmps": [
+      16.86,
+      10.353,
+      5.337,
+      3.042,
+      3.368,
+      2.405
+    ],
+    "campo": {
+      "b": -0.84,
+      "far_near": 0.1427
+    },
+    "elast_vm0": {
+      "spearman": 0.086,
+      "b": -0.42,
+      "far_near": 0.4604,
+      "dex_far_near_vs_campo": 0.509
+    },
+    "visco_vm0": {
+      "spearman": 0.714,
+      "b": -0.99,
+      "far_near": 0.1073,
+      "dex_far_near_vs_campo": -0.124
+    },
+    "elast_vm1": {
+      "spearman": 0.771,
+      "b": -0.33,
+      "far_near": 0.5587,
+      "dex_far_near_vs_campo": 0.593
+    },
+    "visco_vm1": {
+      "spearman": 0.829,
+      "b": -0.75,
+      "far_near": 0.1946,
+      "dex_far_near_vs_campo": 0.135
+    }
+  },
+  "corpus": {
+    "tabela": [
+      {
+        "evento": "2",
+        "crop": "Model3D",
+        "dims": "561x201x323",
+        "ram_visco_gb": 10.3,
+        "ram_elast_gb": 6.5,
+        "h_visco": 8.6,
+        "h_elast": 3.6,
+        "go": "GO"
+      },
+      {
+        "evento": "1911_F05",
+        "crop": "Model3D_1911",
+        "dims": "670x197x367",
+        "ram_visco_gb": 13.2,
+        "ram_elast_gb": 8.4,
+        "h_visco": 11.0,
+        "h_elast": 4.7,
+        "go": "GO"
+      },
+      {
+        "evento": "1911_F06",
+        "crop": "Model3D_1911",
+        "dims": "670x197x367",
+        "ram_visco_gb": 13.2,
+        "ram_elast_gb": 8.4,
+        "h_visco": 11.0,
+        "h_elast": 4.7,
+        "go": "GO"
+      },
+      {
+        "evento": "1911_F07",
+        "crop": "Model3D_1911",
+        "dims": "670x197x367",
+        "ram_visco_gb": 13.2,
+        "ram_elast_gb": 8.4,
+        "h_visco": 11.0,
+        "h_elast": 4.7,
+        "go": "GO"
+      },
+      {
+        "evento": "1911_F08",
+        "crop": "Model3D_1911",
+        "dims": "670x197x367",
+        "ram_visco_gb": 13.2,
+        "ram_elast_gb": 8.4,
+        "h_visco": 11.0,
+        "h_elast": 4.7,
+        "go": "GO"
+      },
+      {
+        "evento": "1911_F09",
+        "crop": "Model3D_1911",
+        "dims": "670x197x367",
+        "ram_visco_gb": 13.2,
+        "ram_elast_gb": 8.4,
+        "h_visco": 11.0,
+        "h_elast": 4.7,
+        "go": "GO"
+      },
+      {
+        "evento": "1911_F10",
+        "crop": "Model3D_1911",
+        "dims": "670x197x367",
+        "ram_visco_gb": 13.2,
+        "ram_elast_gb": 8.4,
+        "h_visco": 11.0,
+        "h_elast": 4.7,
+        "go": "GO"
+      },
+      {
+        "evento": "2023_F4",
+        "crop": "Model3D_F4",
+        "dims": "619x244x358",
+        "ram_visco_gb": 14.3,
+        "ram_elast_gb": 9.1,
+        "h_visco": 11.9,
+        "h_elast": 5.0,
+        "go": "GO"
+      },
+      {
+        "evento": "2023_F8",
+        "crop": "Model3D_F8",
+        "dims": "627x247x359",
+        "ram_visco_gb": 14.6,
+        "ram_elast_gb": 9.3,
+        "h_visco": 12.2,
+        "h_elast": 5.2,
+        "go": "GO"
+      },
+      {
+        "evento": "2023_F5",
+        "crop": "Model3D_F5",
+        "dims": "794x228x363",
+        "ram_visco_gb": 17.2,
+        "ram_elast_gb": 10.9,
+        "h_visco": 14.3,
+        "h_elast": 6.1,
+        "go": "GO"
+      },
+      {
+        "evento": "2023_F6",
+        "crop": "Model3D_F6",
+        "dims": "807x228x364",
+        "ram_visco_gb": 17.5,
+        "ram_elast_gb": 11.1,
+        "h_visco": 14.6,
+        "h_elast": 6.2,
+        "go": "GO"
+      },
+      {
+        "evento": "2023_F1",
+        "crop": "Model3D_F1",
+        "dims": "576x296x352",
+        "ram_visco_gb": 15.4,
+        "ram_elast_gb": 9.8,
+        "h_visco": 12.9,
+        "h_elast": 5.4,
+        "go": "GO"
+      },
+      {
+        "evento": "2023_F2",
+        "crop": "Model3D_F2",
+        "dims": "579x340x356",
+        "ram_visco_gb": 17.6,
+        "ram_elast_gb": 11.2,
+        "h_visco": 14.7,
+        "h_elast": 6.2,
+        "go": "GO"
+      },
+      {
+        "evento": "2023_F3",
+        "crop": "Model3D_F3",
+        "dims": "596x392x360",
+        "ram_visco_gb": 20.6,
+        "ram_elast_gb": 13.1,
+        "h_visco": 17.2,
+        "h_elast": 7.3,
+        "go": "NO-GO (RAM)"
+      }
+    ],
+    "total_h_visco_go": 146.6,
+    "total_h_par_go": 208.9
+  }
+}

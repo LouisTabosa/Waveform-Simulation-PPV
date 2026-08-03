@@ -1,0 +1,28 @@
+{
+  "b1_near_power": {
+    "wtf": {
+      "n": 11,
+      "ratio_med": 1.06,
+      "ci95": [
+        0.73,
+        1.53
+      ],
+      "bound": 1.5
+    },
+    "visco": {
+      "n": 11,
+      "ratio_med": 1.42,
+      "ci95": [
+        0.99,
+        3.35
+      ],
+      "bound": 3.3
+    }
+  },
+  "b2_tstar_lei": {
+    "d_max_m": 715.1,
+    "tstar_ms_dmax": 32.8,
+    "kappa_ms": 1.5,
+    "slope_s_per_m": 4.374873854177427e-05
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "_comment": "Exact geometry extracted from the Event01/02/03 SConstructs (source of truth of the 1-m baseline). Coordinates in metres. The receiver order is the SAME as each event baseline (the analysis matches by coordinate, not by index).",
+  "rec_depth_m": 2.0,
+  "events": {
+    "1": {
+      "source_xy_m": [590.0, 274.0],
+      "src_depth_m": 14.25,
+      "receivers_xy_m": [
+        [660.12, 263.87],
+        [709.78, 269.31],
+        [859.63, 287.40],
+        [958.91, 298.92],
+        [608.38, 277.00],
+        [612.11, 237.72],
+        [573.62, 234.39]
+      ]
+    },
+    "2": {
+      "source_xy_m": [546.88, 274.97],
+      "src_depth_m": 17.0,
+      "receivers_xy_m": [
+        [660.11, 263.87],
+        [709.78, 269.31],
+        [573.62, 234.39],
+        [859.63, 287.39],
+        [958.91, 298.92],
+        [608.38, 277.00],
+        [612.12, 237.72]
+      ]
+    },
+    "3": {
+      "source_xy_m": [552.58, 269.63],
+      "src_depth_m": 15.67,
+      "receivers_xy_m": [
+        [660.11, 263.87],
+        [709.78, 269.31],
+        [573.62, 234.39],
+        [859.63, 287.39],
+        [958.91, 298.92],
+        [608.38, 277.00],
+        [612.12, 237.72]
+      ]
+    }
+  }
+}

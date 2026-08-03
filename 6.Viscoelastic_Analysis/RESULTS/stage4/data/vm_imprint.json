@@ -1,0 +1,11 @@
+{
+  "n": 131,
+  "tstar_scheme_med_ms": -15.14,
+  "tstar_scheme_iqr_ms": [
+    -32.39,
+    -3.58
+  ],
+  "slope_ms_m": -0.0069,
+  "slope_campo_ms_m": 0.04374873854177427,
+  "fracao_da_lei": -0.158
+}

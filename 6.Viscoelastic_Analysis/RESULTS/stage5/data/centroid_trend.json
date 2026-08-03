@@ -1,0 +1,211 @@
+{
+  "_comment": "Trend diagnostics for the spectral centroid, on the same pairs as the centroid figure.",
+  "n_pares": 77,
+  "inclinacao_hz_por_decada": {
+    "field": {
+      "b": -2.38,
+      "ic95": [
+        -4.56,
+        0.22
+      ]
+    },
+    "1m": {
+      "b": 1.33,
+      "ic95": [
+        0.69,
+        2.0
+      ],
+      "delta_vs_campo": 3.7,
+      "delta_ic95": [
+        0.74,
+        6.17
+      ],
+      "p_mesmo_sinal_do_campo": 0.0
+    },
+    "1m+t*": {
+      "b": 0.43,
+      "ic95": [
+        -0.28,
+        1.14
+      ],
+      "delta_vs_campo": 2.8,
+      "delta_ic95": [
+        -0.22,
+        5.36
+      ],
+      "p_mesmo_sinal_do_campo": 0.12
+    },
+    "visco": {
+      "b": -0.3,
+      "ic95": [
+        -1.23,
+        0.68
+      ],
+      "delta_vs_campo": 2.07,
+      "delta_ic95": [
+        -0.33,
+        4.24
+      ],
+      "p_mesmo_sinal_do_campo": 0.73
+    },
+    "L25": {
+      "b": -0.32,
+      "ic95": [
+        -0.81,
+        0.17
+      ],
+      "delta_vs_campo": 2.06,
+      "delta_ic95": [
+        -0.7,
+        4.45
+      ],
+      "p_mesmo_sinal_do_campo": 0.9
+    }
+  },
+  "erro_por_par_hz": {
+    "1m": {
+      "mediana": 2.29,
+      "media": 3.2,
+      "rms": 4.18
+    },
+    "1m+t*": {
+      "mediana": 2.41,
+      "media": 2.98,
+      "rms": 3.85
+    },
+    "visco": {
+      "mediana": 1.73,
+      "media": 2.42,
+      "rms": 3.12
+    },
+    "L25": {
+      "mediana": 3.32,
+      "media": 3.36,
+      "rms": 3.92
+    }
+  },
+  "n_pares_mais_proximos_do_campo": {
+    "1m": 15,
+    "1m+t*": 16,
+    "visco": 27,
+    "L25": 19
+  },
+  "correlacao_com_campo": {
+    "1m": {
+      "pearson": -0.382,
+      "spearman": -0.4
+    },
+    "1m+t*": {
+      "pearson": -0.407,
+      "spearman": -0.398
+    },
+    "visco": {
+      "pearson": 0.344,
+      "spearman": 0.347
+    },
+    "L25": {
+      "pearson": -0.12,
+      "spearman": -0.075
+    }
+  },
+  "desvio_por_bin_hz": {
+    "1m": {
+      "media": 2.19,
+      "mediana": 1.07,
+      "bins_em_que_e_o_melhor": 1,
+      "n_bins": 8
+    },
+    "1m+t*": {
+      "media": 1.74,
+      "mediana": 1.41,
+      "bins_em_que_e_o_melhor": 2,
+      "n_bins": 8
+    },
+    "visco": {
+      "media": 1.4,
+      "mediana": 1.32,
+      "bins_em_que_e_o_melhor": 5,
+      "n_bins": 8
+    }
+  },
+  "bins": [
+    {
+      "dist_m": 48.2,
+      "n": 6,
+      "field": 14.21,
+      "1m": 13.26,
+      "1m+t*": 12.85,
+      "visco": 13.01,
+      "L25": 10.15
+    },
+    {
+      "dist_m": 70.1,
+      "n": 3,
+      "field": 12.72,
+      "1m": 12.9,
+      "1m+t*": 12.66,
+      "visco": 14.32,
+      "L25": 9.83
+    },
+    {
+      "dist_m": 102.0,
+      "n": 10,
+      "field": 13.44,
+      "1m": 12.34,
+      "1m+t*": 11.75,
+      "visco": 13.16,
+      "L25": 9.54
+    },
+    {
+      "dist_m": 148.3,
+      "n": 10,
+      "field": 11.76,
+      "1m": 14.51,
+      "1m+t*": 13.21,
+      "visco": 12.36,
+      "L25": 9.41
+    },
+    {
+      "dist_m": 215.7,
+      "n": 10,
+      "field": 10.41,
+      "1m": 13.41,
+      "1m+t*": 12.86,
+      "visco": 11.86,
+      "L25": 9.8
+    },
+    {
+      "dist_m": 313.7,
+      "n": 19,
+      "field": 12.95,
+      "1m": 13.78,
+      "1m+t*": 12.46,
+      "visco": 13.21,
+      "L25": 8.96
+    },
+    {
+      "dist_m": 456.2,
+      "n": 13,
+      "field": 12.82,
+      "1m": 13.86,
+      "1m+t*": 12.65,
+      "visco": 14.6,
+      "L25": 9.06
+    },
+    {
+      "dist_m": 663.4,
+      "n": 6,
+      "field": 7.21,
+      "1m": 14.85,
+      "1m+t*": 13.43,
+      "visco": 11.21,
+      "L25": 10.93
+    }
+  ],
+  "bin_378_550": {
+    "n": 13,
+    "mediana_erro_visco": 2.11,
+    "mediana_erro_futt": 1.1,
+    "filtrado_melhor_em": 7
+  }
+}

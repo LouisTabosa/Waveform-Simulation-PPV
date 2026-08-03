@@ -1,0 +1,94 @@
+{
+  "V4_25d": {
+    "ok": true,
+    "escala_global": 3472873.627604002,
+    "corr_V_mediana": 0.6045,
+    "casos": [
+      {
+        "estacao": "BE20521",
+        "r": 46.76,
+        "c_ef": 208.2,
+        "near_field": true,
+        "corr_V": 0.865,
+        "lag_V_s": 0.005,
+        "corr_R": 0.556,
+        "corr_envV": 0.914,
+        "escala_V": 6986477.9106,
+        "escala_R": 11981091.2742,
+        "residuo_V": 2.012,
+        "residuo_R": 3.45
+      },
+      {
+        "estacao": "UM10457",
+        "r": 111.26,
+        "c_ef": 247.2,
+        "near_field": true,
+        "corr_V": 0.424,
+        "lag_V_s": 0.007,
+        "corr_R": 0.543,
+        "corr_envV": 0.358,
+        "escala_V": 3313002.3604,
+        "escala_R": 3779287.0482,
+        "residuo_V": 0.954,
+        "residuo_R": 1.088
+      },
+      {
+        "estacao": "UM10460",
+        "r": 176.99,
+        "c_ef": 383.5,
+        "near_field": false,
+        "corr_V": 0.575,
+        "lag_V_s": 0.069,
+        "corr_R": 0.679,
+        "corr_envV": 0.677,
+        "escala_V": 3365729.9654,
+        "escala_R": 3580017.2898,
+        "residuo_V": 0.969,
+        "residuo_R": 1.031
+      },
+      {
+        "estacao": "UM10458",
+        "r": 251.1,
+        "c_ef": 493.7,
+        "near_field": false,
+        "corr_V": 0.58,
+        "lag_V_s": -0.002,
+        "corr_R": 0.339,
+        "corr_envV": 0.801,
+        "escala_V": 4726983.4036,
+        "escala_R": 6235421.5939,
+        "residuo_V": 1.361,
+        "residuo_R": 1.795
+      },
+      {
+        "estacao": "UM10456",
+        "r": 363.98,
+        "c_ef": 480.5,
+        "near_field": false,
+        "corr_V": 0.629,
+        "lag_V_s": -0.086,
+        "corr_R": 0.395,
+        "corr_envV": 0.607,
+        "escala_V": 1969690.1018,
+        "escala_R": 4396801.5285,
+        "residuo_V": 0.567,
+        "residuo_R": 1.266
+      },
+      {
+        "estacao": "UM10382",
+        "r": 546.15,
+        "c_ef": 760.7,
+        "near_field": false,
+        "corr_V": 0.779,
+        "lag_V_s": -0.011,
+        "corr_R": 0.818,
+        "corr_envV": 0.83,
+        "escala_V": 1252072.5513,
+        "escala_R": 1936545.5066,
+        "residuo_V": 0.361,
+        "residuo_R": 0.558
+      }
+    ]
+  },
+  "veredicto": "PASSA"
+}

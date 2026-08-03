@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "finito": true,
+  "crescimento_tardio": false,
+  "nt": 15001,
+  "dt": 0.0001,
+  "win_s": 0.25,
+  "max_por_janela": [
+    2.312e-07,
+    1.535e-07,
+    9.962e-08,
+    7.042e-08,
+    4.78e-08,
+    1.797e-08
+  ],
+  "janela_do_maximo": 0,
+  "n_janelas": 6
+}

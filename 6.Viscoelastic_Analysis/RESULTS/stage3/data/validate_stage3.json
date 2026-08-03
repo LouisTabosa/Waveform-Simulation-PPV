@@ -1,0 +1,37 @@
+{
+  "G1": {
+    "max_rel_diff": 0.0,
+    "passa": true
+  },
+  "G2": {
+    "max_abs_diff": 0.0,
+    "max_rel_diff": 0.0,
+    "passa": true
+  },
+  "G4": {
+    "corr_min": 0.9996,
+    "ppv_ratio_min": 1.0,
+    "ppv_ratio_max": 1.0,
+    "supressao_vm0_vz": [
+      0.466,
+      0.42,
+      0.324,
+      0.3,
+      0.125
+    ],
+    "passa": true
+  },
+  "G3": {
+    "qp": 8.0,
+    "qs": 6.0,
+    "fm_hz": 20.0,
+    "dtstar_P_ms": 3.404,
+    "teoria_P_ms": 3.628,
+    "err_P": -0.062,
+    "dtstar_S_ms": 8.556,
+    "teoria_S_ms": 9.159,
+    "err_S": -0.066,
+    "passa": true
+  },
+  "veredicto": "PASSA"
+}

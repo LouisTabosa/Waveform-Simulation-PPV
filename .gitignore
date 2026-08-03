@@ -1,0 +1,37 @@
+# python / scons scratch
+__pycache__/
+*.pyc
+.sconsign.dblite
+RSFDATA/
+run_scons.log
+
+# release assets (distributed via GitHub Release, not git)
+release/
+results_pack.tar.gz
+
+# generated models (rebuilt in ~2 min — see 2.Build_Models/)
+2.Build_Models/RESULTS/Model3D/
+2.Build_Models/RESULTS/Model3D_*/
+2.Build_Models/RESULTS/upscaled/
+
+# simulation run dirs and pack-delivered results (see unpack_results.sh)
+4.Simulations/batch_1m/runs/
+4.Simulations/batch_1m/results_1m.tar.gz
+4.Simulations/RESULTS/multires/
+4.Simulations/RESULTS/signature_variants/
+4.Simulations/RESULTS/calib_stf/runs/
+6.Viscoelastic_Analysis/bin/
+6.Viscoelastic_Analysis/RESULTS/stage3/runs/
+6.Viscoelastic_Analysis/RESULTS/stage2/section_F8/
+6.Viscoelastic_Analysis/RESULTS/stage2/section_F8_dx05/
+6.Viscoelastic_Analysis/RESULTS/stage1/slices/
+6.Viscoelastic_Analysis/RESULTS/stage1/rsf_valida*/
+6.Viscoelastic_Analysis/RESULTS/stage2/rsf_valida*/
+6.Viscoelastic_Analysis/RESULTS/stage3/rsf_valida*/
+
+# heavy wavefield snapshots
+wfl_*.rsf
+wfl_*.rsf@
+
+# regenerable figures
+**/RESULTS/figs/

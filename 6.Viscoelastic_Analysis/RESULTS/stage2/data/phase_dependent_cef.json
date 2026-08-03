@@ -1,0 +1,92 @@
+{
+  "casos": [
+    {
+      "estacao": "BE20521",
+      "r": 46.76,
+      "c_P": 3053.0,
+      "c_env": 208.0,
+      "t_split_s": 0.02,
+      "corr_unica": 0.865,
+      "corr_fases": 0.865,
+      "escala_unica": 6986477.9106,
+      "escala_fases": 6986815.4113,
+      "near_field": true,
+      "residuo_unica": 2.109,
+      "residuo_fases": 2.109
+    },
+    {
+      "estacao": "UM10457",
+      "r": 111.26,
+      "c_P": 3053.0,
+      "c_env": 247.0,
+      "t_split_s": 0.048,
+      "corr_unica": 0.424,
+      "corr_fases": 0.424,
+      "escala_unica": 3313002.3604,
+      "escala_fases": 3313002.8359,
+      "near_field": false,
+      "residuo_unica": 1.0,
+      "residuo_fases": 1.0
+    },
+    {
+      "estacao": "UM10460",
+      "r": 176.99,
+      "c_P": 3053.0,
+      "c_env": 384.0,
+      "t_split_s": 0.076,
+      "corr_unica": 0.575,
+      "corr_fases": 0.575,
+      "escala_unica": 3365729.9654,
+      "escala_fases": 3365731.3968,
+      "near_field": false,
+      "residuo_unica": 1.016,
+      "residuo_fases": 1.016
+    },
+    {
+      "estacao": "UM10458",
+      "r": 251.1,
+      "c_P": 3053.0,
+      "c_env": 494.0,
+      "t_split_s": 0.108,
+      "corr_unica": 0.58,
+      "corr_fases": 0.58,
+      "escala_unica": 4726983.4036,
+      "escala_fases": 4726983.8194,
+      "near_field": false,
+      "residuo_unica": 1.427,
+      "residuo_fases": 1.427
+    },
+    {
+      "estacao": "UM10456",
+      "r": 363.98,
+      "c_P": 3053.0,
+      "c_env": 481.0,
+      "t_split_s": 0.157,
+      "corr_unica": 0.629,
+      "corr_fases": 0.629,
+      "escala_unica": 1969690.1018,
+      "escala_fases": 1969690.0772,
+      "near_field": false,
+      "residuo_unica": 0.595,
+      "residuo_fases": 0.595
+    },
+    {
+      "estacao": "UM10382",
+      "r": 546.15,
+      "c_P": 3053.0,
+      "c_env": 761.0,
+      "t_split_s": 0.235,
+      "corr_unica": 0.779,
+      "corr_fases": 0.779,
+      "escala_unica": 1252072.5513,
+      "escala_fases": 1252072.6181,
+      "near_field": false,
+      "residuo_unica": 0.378,
+      "residuo_fases": 0.378
+    }
+  ],
+  "far_corr_med_unica": 0.58,
+  "far_corr_med_fases": 0.58,
+  "far_spread_res_unica": 3.78,
+  "far_spread_res_fases": 3.78
+}

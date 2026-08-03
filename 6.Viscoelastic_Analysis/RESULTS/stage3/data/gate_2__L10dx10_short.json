@@ -1,0 +1,9 @@
+{
+  "evento": "2__L10dx10",
+  "gate_nt": 3001,
+  "tracos": 21,
+  "corr_min": 0.9999999999999998,
+  "ppv_min": 1.0,
+  "ppv_max": 1.0,
+  "passa": true
+}

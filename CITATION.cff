@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: >-
+  If you use this repository, please cite the article below (preferred)
+  and/or this repository.
+type: software
+title: >-
+  Reproduction package: An experiment design for physics-based,
+  full-waveform modelling of blast-induced ground vibration in an
+  open-pit mine
+authors:
+  - family-names: Tabosa
+    given-names: Louis D. G.
+    email: louis.tabosa@unifesspa.edu.br
+  - family-names: de Figueiredo
+    given-names: José J.
+  - family-names: Torres
+    given-names: Vidal F. N.
+  - family-names: Martins
+    given-names: Saulo S.
+license: GPL-2.0-or-later
+preferred-citation:
+  type: article
+  title: >-
+    An experiment design for physics-based, full-waveform modelling of
+    blast-induced ground vibration in an open-pit mine
+  authors:
+    - family-names: Tabosa
+      given-names: Louis D. G.
+    - family-names: de Figueiredo
+      given-names: José J.
+    - family-names: Torres
+      given-names: Vidal F. N.
+    - family-names: Martins
+      given-names: Saulo S.
+  journal: Rock Mechanics and Rock Engineering
+  year: 2026
+  notes: submitted

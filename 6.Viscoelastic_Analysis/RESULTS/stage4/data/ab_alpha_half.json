@@ -1,0 +1,47 @@
+{
+  "fator_alfa": 0.5,
+  "estacoes": [
+    {
+      "dist_m": 46.8,
+      "corr_full": 0.53,
+      "corr_meio": 0.529
+    },
+    {
+      "dist_m": 109.8,
+      "corr_full": 0.122,
+      "corr_meio": 0.147
+    },
+    {
+      "dist_m": 175.1,
+      "corr_full": 0.491,
+      "corr_meio": 0.508
+    },
+    {
+      "dist_m": 247.9,
+      "corr_full": 0.186,
+      "corr_meio": 0.187
+    },
+    {
+      "dist_m": 363.9,
+      "corr_full": 0.389,
+      "corr_meio": 0.403
+    },
+    {
+      "dist_m": 545.4,
+      "corr_full": 0.419,
+      "corr_meio": 0.446
+    }
+  ],
+  "corr_campo_med": {
+    "full": 0.404,
+    "meio": 0.424
+  },
+  "spearman": {
+    "full": 0.943,
+    "meio": 0.943
+  },
+  "dex_far_near": {
+    "full": -0.466,
+    "meio": -0.679
+  }
+}

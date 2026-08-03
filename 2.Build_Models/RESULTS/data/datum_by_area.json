@@ -1,0 +1,42 @@
+{
+  "note": "datum = model surface height + surveyed elevation (the model z axis runs opposite to elevation), so a perfect surface leaves one constant; area A is read straight from the blast spreadsheet",
+  "por_area": {
+    "A": {
+      "n_bruto": 24,
+      "n_unico": 10,
+      "n_estacoes": 7,
+      "n_collars": 3,
+      "mediana": 870.0,
+      "espalhamento": 17.5,
+      "espalhamento_bruto": 17.5
+    },
+    "B": {
+      "n_bruto": 47,
+      "n_unico": 8,
+      "n_estacoes": 8,
+      "n_collars": 0,
+      "mediana": 866.4,
+      "espalhamento": 21.6,
+      "espalhamento_bruto": 21.6
+    },
+    "C": {
+      "n_bruto": 32,
+      "n_unico": 16,
+      "n_estacoes": 11,
+      "n_collars": 5,
+      "mediana": 872.7,
+      "espalhamento": 17.6,
+      "espalhamento_bruto": 17.6
+    },
+    "D": {
+      "n_bruto": 14,
+      "n_unico": 8,
+      "n_estacoes": 6,
+      "n_collars": 2,
+      "mediana": 854.9,
+      "espalhamento": 34.8,
+      "espalhamento_bruto": 34.8
+    }
+  },
+  "constante_global_mediana": 870.6
+}

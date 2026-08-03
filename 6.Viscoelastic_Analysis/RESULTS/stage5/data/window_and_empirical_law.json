@@ -1,0 +1,71 @@
+{
+  "b1_janela_grade_fixa": {
+    "elast": {
+      "n": 93,
+      "med_L10dx10": 0.377,
+      "med_L25dx10": 0.417,
+      "delta_med": 0.018,
+      "delta_iqr": [
+        -0.005,
+        0.056
+      ],
+      "wins_L25dx10": 63,
+      "p_sinal": 0.00081
+    },
+    "visco": {
+      "n": 93,
+      "med_L10dx10": 0.552,
+      "med_L25dx10": 0.541,
+      "delta_med": 0.009,
+      "delta_iqr": [
+        -0.011,
+        0.051
+      ],
+      "wins_L25dx10": 57,
+      "p_sinal": 0.0375
+    }
+  },
+  "b2_lei_empirica": {
+    "forma": "PPV = K * SD^(-beta), SD = d / sqrt(m)",
+    "n_parametros_livres": 2,
+    "n_pares": 77,
+    "K": 44.5,
+    "beta": -1.06,
+    "r2": 0.623,
+    "folds_loao": {
+      "A": {
+        "K": 31.7,
+        "beta": -0.96,
+        "n_treino": 70
+      },
+      "B": {
+        "K": 78.2,
+        "beta": -1.16,
+        "n_treino": 46
+      },
+      "C": {
+        "K": 40.0,
+        "beta": -1.06,
+        "n_treino": 50
+      },
+      "D": {
+        "K": 38.0,
+        "beta": -1.03,
+        "n_treino": 65
+      }
+    },
+    "beta_folds_min": -1.16,
+    "beta_folds_max": -0.96,
+    "K_folds_min": 31.7,
+    "K_folds_max": 78.2
+  },
+  "b3_superatenuacao_grossa": {
+    "fc_campo_hz": 12.35,
+    "fc_l25dx25_elast_hz": 9.48,
+    "dfc_hz": -2.87,
+    "tstar_app_l25dx25_ms": 101.1,
+    "tstar_real_dmax_ms": 32.8,
+    "d_max_m": 715.1,
+    "razao_readout_sobre_real": 3.1
+  }
+}

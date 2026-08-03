@@ -1,0 +1,59 @@
+{
+  "estacoes": [
+    {
+      "estacao": "BE20521",
+      "corr_elast_v1": 0.6331,
+      "ppv05_ppv1_elast_v1": 0.232,
+      "corr_visco_v1": 0.6421,
+      "ppv05_ppv1_visco_v1": 0.245,
+      "dex_razao": 0.024
+    },
+    {
+      "estacao": "UM10457",
+      "corr_elast_v1": 0.7888,
+      "ppv05_ppv1_elast_v1": 0.193,
+      "corr_visco_v1": 0.8572,
+      "ppv05_ppv1_visco_v1": 0.19,
+      "dex_razao": -0.007
+    },
+    {
+      "estacao": "UM10460",
+      "corr_elast_v1": 0.7688,
+      "ppv05_ppv1_elast_v1": 0.243,
+      "corr_visco_v1": 0.8754,
+      "ppv05_ppv1_visco_v1": 0.257,
+      "dex_razao": 0.024
+    },
+    {
+      "estacao": "UM10458",
+      "corr_elast_v1": 0.5253,
+      "ppv05_ppv1_elast_v1": 0.179,
+      "corr_visco_v1": 0.6447,
+      "ppv05_ppv1_visco_v1": 0.16,
+      "dex_razao": -0.049
+    },
+    {
+      "estacao": "UM10456",
+      "corr_elast_v1": 0.7474,
+      "ppv05_ppv1_elast_v1": 0.266,
+      "corr_visco_v1": 0.8839,
+      "ppv05_ppv1_visco_v1": 0.306,
+      "dex_razao": 0.061
+    },
+    {
+      "estacao": "UM10382",
+      "corr_elast_v1": 0.6203,
+      "ppv05_ppv1_elast_v1": 0.278,
+      "corr_visco_v1": 0.5688,
+      "ppv05_ppv1_visco_v1": 0.248,
+      "dex_razao": -0.05
+    }
+  ],
+  "linha_densa": {
+    "med_abs_dex_ppv_elast": 0.63,
+    "med_abs_dex_ppv_visco": 0.623,
+    "max_abs_dex_ppv": 0.879,
+    "med_abs_dex_razao": 0.035,
+    "max_abs_dex_razao": 0.201
+  }
+}

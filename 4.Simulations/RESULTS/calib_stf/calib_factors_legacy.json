@@ -1,0 +1,18 @@
+{
+  "factors": {
+    "1": 1.0,
+    "10": 12.380957980678566,
+    "25": 217.5336419535779,
+    "50": 1872.9577068519352
+  },
+  "iqr_over_median": {
+    "1": 0.0,
+    "10": 7.383721030015639e-07,
+    "25": 0.035643093531163544,
+    "50": 0.2764565277969425
+  },
+  "exponent": 3.1190473080948515,
+  "prefactor": 0.009435918212147341,
+  "valid_gate_spread_lt_20pct": false,
+  "note": "divide the dx-run amplitudes by factors[dx] to bring them to the 1-m baseline scale"
+}
