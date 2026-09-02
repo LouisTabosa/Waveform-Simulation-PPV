@@ -2,8 +2,7 @@
 
 Code, field data and reference results for the article
 
-> **An experiment design for physics-based, full-waveform modelling of
-> blast-induced ground vibration in an open-pit mine**
+> **Physics-based full-waveform modelling of blast-induced ground vibration in an open-pit mine: a held-out evaluation**
 > L. D. G. Tabosa, J. J. de Figueiredo, V. F. N. Torres, S. S. Martins
 > (submitted to *Rock Mechanics and Rock Engineering*, 2026)
 
