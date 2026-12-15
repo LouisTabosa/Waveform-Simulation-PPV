@@ -4,7 +4,8 @@
 held-out evaluation with the physics calibrated per fold
 
 With the global calibration the viscoelastic synthetic of EVERY pair comes
-from a single run per event, with alpha and F0 calibrated on all of B-D.
+from a single run per event, with one alpha (distance slope of t* over all
+77 pairs, area A included) and one F0 (median centroid of B-D).
 Here each area K is evaluated with the synthetic computed with the alpha
 and F0 of the fold that excludes it (03.calibrate_alpha_per_fold.py), in
 training AND in test:

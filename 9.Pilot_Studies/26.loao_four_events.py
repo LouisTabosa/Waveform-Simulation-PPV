@@ -12,9 +12,9 @@ reference event of each area, for 3 predictors:
   visco = PPV_m,visco · refit site law
 Error factor per pair = exp|ln(pred/obs)|; median per held-out area;
 pooled B–D (A flagged: in-sample source, as in the whole dataset).
-Note: α was calibrated on the far pairs of B–D (global calibration), so
-there is a slight leakage of attenuation between areas; the evaluation
-without it is 8.Viscoelastic_Analysis/07.heldout_per_fold.py.
+Note: α is the global calibration (distance slope of t* over all 77
+pairs), so the attenuation is not held out per area; the evaluation in
+which it is held out is 8.Viscoelastic_Analysis/07.heldout_per_fold.py.
 
 Inputs: RESULTS/data/field_ppv.json + events.json.
 Output: RESULTS/data/loao_four_events.json
