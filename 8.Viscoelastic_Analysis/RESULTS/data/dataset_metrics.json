@@ -1,0 +1,410 @@
+{
+  "_comment": "Viscoelastic tier at corpus scale: one standard chain, two tiers over the same pairs. elast = 1-m elastic reference (rec_model); visco = dat_visco_vm1 (SLS attenuation under the true free surface).",
+  "n_pares": 77,
+  "n_eventos": 14,
+  "sanidade_elast": {
+    "n": 77,
+    "max_dcorr": 0.0,
+    "max_dscale_rel": 0.0003,
+    "ok": true
+  },
+  "q1_waveform": {
+    "elast": {
+      "mediana": 0.245,
+      "media": 0.271,
+      "p25": 0.158,
+      "p75": 0.338
+    },
+    "visco": {
+      "mediana": 0.359,
+      "media": 0.366,
+      "p25": 0.224,
+      "p75": 0.476
+    },
+    "pareada_visco_menos_elast": {
+      "med_delta": 0.068,
+      "n_melhor": 61,
+      "n": 77,
+      "sinal": {
+        "a_ganha": 61,
+        "n_sem_empate": 77,
+        "n_empates": 0,
+        "p": 2.4e-07
+      }
+    },
+    "referencia_artigo": {
+      "corr_1m": 0.239,
+      "corr_1m_futterman_lei": 0.234,
+      "corr_1m_futterman_in_sample": 0.239,
+      "corr_modelo_medio_L25": 0.374
+    },
+    "por_evento": {
+      "2": {
+        "n": 7,
+        "elast": 0.382,
+        "visco": 0.413,
+        "visco_ganha": 4
+      },
+      "1911_F05": {
+        "n": 1,
+        "elast": 0.221,
+        "visco": 0.167,
+        "visco_ganha": 0
+      },
+      "1911_F06": {
+        "n": 7,
+        "elast": 0.28,
+        "visco": 0.308,
+        "visco_ganha": 5
+      },
+      "1911_F07": {
+        "n": 5,
+        "elast": 0.269,
+        "visco": 0.373,
+        "visco_ganha": 4
+      },
+      "1911_F08": {
+        "n": 7,
+        "elast": 0.252,
+        "visco": 0.378,
+        "visco_ganha": 6
+      },
+      "1911_F09": {
+        "n": 4,
+        "elast": 0.266,
+        "visco": 0.452,
+        "visco_ganha": 4
+      },
+      "1911_F10": {
+        "n": 7,
+        "elast": 0.22,
+        "visco": 0.412,
+        "visco_ganha": 7
+      },
+      "2023_F1": {
+        "n": 5,
+        "elast": 0.113,
+        "visco": 0.369,
+        "visco_ganha": 5
+      },
+      "2023_F2": {
+        "n": 5,
+        "elast": 0.247,
+        "visco": 0.179,
+        "visco_ganha": 2
+      },
+      "2023_F3": {
+        "n": 5,
+        "elast": 0.173,
+        "visco": 0.372,
+        "visco_ganha": 5
+      },
+      "2023_F4": {
+        "n": 6,
+        "elast": 0.391,
+        "visco": 0.397,
+        "visco_ganha": 4
+      },
+      "2023_F5": {
+        "n": 6,
+        "elast": 0.189,
+        "visco": 0.301,
+        "visco_ganha": 6
+      },
+      "2023_F6": {
+        "n": 6,
+        "elast": 0.245,
+        "visco": 0.2,
+        "visco_ganha": 4
+      },
+      "2023_F8": {
+        "n": 6,
+        "elast": 0.16,
+        "visco": 0.238,
+        "visco_ganha": 5
+      }
+    }
+  },
+  "q2_espectro": {
+    "campo_mediana": 12.35,
+    "elast": {
+      "mediana": 13.66,
+      "vies_med": 1.38,
+      "n_acima": 51
+    },
+    "visco": {
+      "mediana": 12.8,
+      "vies_med": 0.82,
+      "n_acima": 46
+    }
+  },
+  "q3_ranking": {
+    "por_evento": {
+      "2": {
+        "n": 7,
+        "usbm": 0.964,
+        "elast": 0.857,
+        "visco": 0.929,
+        "pvs_elast": 0.857,
+        "pvs_visco": 0.929
+      },
+      "1911_F06": {
+        "n": 7,
+        "usbm": 0.714,
+        "elast": 0.25,
+        "visco": 0.786,
+        "pvs_elast": 0.036,
+        "pvs_visco": 0.821
+      },
+      "1911_F07": {
+        "n": 5,
+        "usbm": 0.7,
+        "elast": -0.4,
+        "visco": 0.9,
+        "pvs_elast": -0.2,
+        "pvs_visco": 1.0
+      },
+      "1911_F08": {
+        "n": 7,
+        "usbm": 0.643,
+        "elast": 0.536,
+        "visco": 0.607,
+        "pvs_elast": 0.571,
+        "pvs_visco": 0.643
+      },
+      "1911_F09": {
+        "n": 4,
+        "usbm": 0.8,
+        "elast": 0.4,
+        "visco": 1.0,
+        "pvs_elast": 0.4,
+        "pvs_visco": 0.8
+      },
+      "1911_F10": {
+        "n": 7,
+        "usbm": 0.321,
+        "elast": 0.286,
+        "visco": 0.393,
+        "pvs_elast": 0.393,
+        "pvs_visco": 0.75
+      },
+      "2023_F1": {
+        "n": 5,
+        "usbm": 1.0,
+        "elast": 0.3,
+        "visco": 0.7,
+        "pvs_elast": 0.3,
+        "pvs_visco": 0.9
+      },
+      "2023_F2": {
+        "n": 5,
+        "usbm": 1.0,
+        "elast": 0.1,
+        "visco": 0.9,
+        "pvs_elast": 0.3,
+        "pvs_visco": 0.9
+      },
+      "2023_F3": {
+        "n": 5,
+        "usbm": 0.9,
+        "elast": -0.3,
+        "visco": 0.7,
+        "pvs_elast": -0.3,
+        "pvs_visco": 0.9
+      },
+      "2023_F4": {
+        "n": 6,
+        "usbm": 1.0,
+        "elast": 0.371,
+        "visco": 1.0,
+        "pvs_elast": 0.257,
+        "pvs_visco": 0.943
+      },
+      "2023_F5": {
+        "n": 6,
+        "usbm": 0.771,
+        "elast": -0.086,
+        "visco": 0.771,
+        "pvs_elast": 0.2,
+        "pvs_visco": 0.829
+      },
+      "2023_F6": {
+        "n": 6,
+        "usbm": 0.829,
+        "elast": -0.086,
+        "visco": 0.771,
+        "pvs_elast": 0.143,
+        "pvs_visco": 0.771
+      },
+      "2023_F8": {
+        "n": 6,
+        "usbm": 0.943,
+        "elast": 0.086,
+        "visco": 0.829,
+        "pvs_elast": 0.143,
+        "pvs_visco": 0.943
+      }
+    },
+    "mediana_elast": 0.25,
+    "n_pos_elast": 9,
+    "mediana_visco": 0.786,
+    "n_pos_visco": 13,
+    "mediana_usbm": 0.829,
+    "n_pos_usbm": 13,
+    "mediana_pvs_elast": 0.257,
+    "n_pos_pvs_elast": 11,
+    "mediana_pvs_visco": 0.9,
+    "n_pos_pvs_visco": 13,
+    "n_eventos": 13,
+    "visco_melhor_que_elast": 13,
+    "sinal": {
+      "visco_vs_elast": {
+        "a_ganha": 13,
+        "n_sem_empate": 13,
+        "n_empates": 0,
+        "p": 0.00024
+      },
+      "visco_vs_usbm": {
+        "a_ganha": 4,
+        "n_sem_empate": 11,
+        "n_empates": 2,
+        "p": 0.55
+      },
+      "pvs_visco_vs_usbm": {
+        "a_ganha": 4,
+        "n_sem_empate": 9,
+        "n_empates": 4,
+        "p": 1.0
+      }
+    }
+  },
+  "q4_ppv_loao": {
+    "usbm": {
+      "near": {
+        "med": 0.251,
+        "factor": 1.78,
+        "n": 11,
+        "med_signed": -0.199,
+        "frac_over": 0.45
+      },
+      "far": {
+        "med": 0.242,
+        "factor": 1.75,
+        "n": 59,
+        "med_signed": 0.025,
+        "frac_over": 0.54
+      },
+      "pooled_bd_factor": 1.75,
+      "por_area": {
+        "A": 2.15,
+        "B": 1.87,
+        "C": 1.74,
+        "D": 1.48
+      }
+    },
+    "n_areas": {
+      "A": {
+        "teste": 7,
+        "treino": 70
+      },
+      "B": {
+        "teste": 31,
+        "treino": 46
+      },
+      "C": {
+        "teste": 27,
+        "treino": 50
+      },
+      "D": {
+        "teste": 12,
+        "treino": 65
+      }
+    },
+    "elast": {
+      "n": 77,
+      "lei_sitio": {
+        "a": 12.841,
+        "b": -0.856,
+        "c": 0.691
+      },
+      "near": {
+        "med": 0.407,
+        "factor": 2.55,
+        "n": 11,
+        "med_signed": -0.407,
+        "frac_over": 0.09
+      },
+      "far": {
+        "med": 0.68,
+        "factor": 4.78,
+        "n": 59,
+        "med_signed": -0.68,
+        "frac_over": 0.03
+      },
+      "pooled_bd_factor": 4.69,
+      "por_area": {
+        "A": 4.45,
+        "B": 3.79,
+        "C": 5.08,
+        "D": 7.35
+      }
+    },
+    "visco": {
+      "n": 77,
+      "lei_sitio": {
+        "a": 10.202,
+        "b": -0.341,
+        "c": 0.776
+      },
+      "near": {
+        "med": 0.428,
+        "factor": 2.68,
+        "n": 11,
+        "med_signed": -0.428,
+        "frac_over": 0.09
+      },
+      "far": {
+        "med": 0.447,
+        "factor": 2.8,
+        "n": 59,
+        "med_signed": -0.441,
+        "frac_over": 0.05
+      },
+      "pooled_bd_factor": 2.78,
+      "por_area": {
+        "A": 1.84,
+        "B": 2.63,
+        "C": 2.73,
+        "D": 6.15
+      }
+    },
+    "pareada_visco_menos_elast": {
+      "near_sd": {
+        "med_dex": -0.057,
+        "factor": 0.88,
+        "n": 11,
+        "n_melhor": 7
+      },
+      "far_sd": {
+        "med_dex": -0.198,
+        "factor": 0.63,
+        "n": 59,
+        "n_melhor": 46
+      }
+    },
+    "sinal_bd": {
+      "elast_pior_que_visco": {
+        "a_ganha": 53,
+        "n_sem_empate": 70,
+        "n_empates": 0,
+        "p": 1.9e-05
+      },
+      "visco_pior_que_usbm": {
+        "a_ganha": 50,
+        "n_sem_empate": 70,
+        "n_empates": 0,
+        "p": 0.00044
+      }
+    }
+  }
+}

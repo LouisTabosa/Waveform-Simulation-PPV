@@ -1,0 +1,43 @@
+{
+  "_comment": "The dt*/dd slope the one-mechanism SLS tier actually delivers, measured with the SAME estimator used for the calibration, on existing synthetics.",
+  "alvo_campo_s_per_m": 4.375e-05,
+  "F0_hz": 12.3,
+  "Q_F0": 12.2,
+  "teoria": {
+    "razao_entregue_nominal": 0.646,
+    "Qf": {
+      "4": 19.4,
+      "8": 12.9,
+      "12.3": 12.2,
+      "20": 14.2,
+      "30": 18.4,
+      "40": 18.4
+    }
+  },
+  "f8_linha_densa": {
+    "vm0": {
+      "n": 132,
+      "slope": 3.91e-05,
+      "slope_far_ge200": 7.44e-05,
+      "intercept_ms": 2.7,
+      "d_min": 4.0,
+      "d_max": 581.0
+    },
+    "vm1": {
+      "n": 132,
+      "slope": 2.67e-05,
+      "slope_far_ge200": 3.53e-05,
+      "intercept_ms": 11.5,
+      "d_min": 4.0,
+      "d_max": 581.0
+    }
+  },
+  "corpus": {
+    "n": 93,
+    "slope": 8.82e-06,
+    "slope_far_bd": 3.73e-06,
+    "n_far_bd": 75,
+    "intercept_ms": 11.7
+  },
+  "razao_medida_alvo": 1.701
+}

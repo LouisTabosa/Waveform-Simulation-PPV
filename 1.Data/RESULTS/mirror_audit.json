@@ -2911,18 +2911,18 @@
       }
     ],
     "verdicts": {
-      "BE20521_20230326151558.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "BE20521_20230326162833.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10382_20230326152022.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10382_20230326163257.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10456_20230326152036.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10456_20230326163310.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10457_20230326152019.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10457_20230326163253.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10458_20230326152013.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10458_20230326163248.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10460_20230326152019.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10460_20230326163254.csv": "IDENTIDADE (ordem da planilha = ordem no registro)"
+      "BE20521_20230326151558.csv": "IDENTITY (spreadsheet order = record order)",
+      "BE20521_20230326162833.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10382_20230326152022.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10382_20230326163257.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10456_20230326152036.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10456_20230326163310.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10457_20230326152019.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10457_20230326163253.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10458_20230326152013.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10458_20230326163248.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10460_20230326152019.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10460_20230326163254.csv": "IDENTITY (spreadsheet order = record order)"
     },
     "n_ok": 30,
     "n_high_cost": 0,
@@ -3112,11 +3112,11 @@
       }
     ],
     "verdicts": {
-      "UM10382_20230329121008.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10456_20230329121021.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10457_20230329121005.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10458_20230329120959.csv": "IDENTIDADE (ordem da planilha = ordem no registro)",
-      "UM10460_20230329121004.csv": "IDENTIDADE (ordem da planilha = ordem no registro)"
+      "UM10382_20230329121008.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10456_20230329121021.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10457_20230329121005.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10458_20230329120959.csv": "IDENTITY (spreadsheet order = record order)",
+      "UM10460_20230329121004.csv": "IDENTITY (spreadsheet order = record order)"
     },
     "n_ok": 12,
     "n_high_cost": 0,

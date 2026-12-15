@@ -1,0 +1,5 @@
+# 8.Viscoelastic_Analysis/02.residual_learner.py only. The versions below
+# reproduce the shipped reference outputs digit by digit (Python 3.14).
+numpy==2.4.6
+scikit-learn==1.9.0
+xgboost==3.2.0

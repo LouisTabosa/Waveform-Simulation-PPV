@@ -1,0 +1,510 @@
+{
+ "faixas_m": [
+  [
+   0.0,
+   100.0
+  ],
+  [
+   100.0,
+   200.0
+  ],
+  [
+   200.0,
+   320.0
+  ]
+ ],
+ "corridas": [
+  {
+   "run": "camada_dx1_e150",
+   "caso": "camada",
+   "tag": "vm1",
+   "G": 46.6,
+   "faixas": [
+    {
+     "n": 4,
+     "pm": 0.053,
+     "pico_pct": 5.1
+    },
+    {
+     "n": 6,
+     "pm": 0.039,
+     "pico_pct": 5.6
+    },
+    {
+     "n": 4,
+     "pm": 0.098,
+     "pico_pct": 6.8
+    }
+   ]
+  },
+  {
+   "run": "camada_dx1_e150",
+   "caso": "camada",
+   "tag": "visco_vm1",
+   "G": 46.6,
+   "faixas": [
+    {
+     "n": 4,
+     "pm": 0.017,
+     "pico_pct": 4.8
+    },
+    {
+     "n": 6,
+     "pm": 0.037,
+     "pico_pct": 5.9
+    },
+    {
+     "n": 4,
+     "pm": 0.084,
+     "pico_pct": 8.3
+    }
+   ]
+  },
+  {
+   "run": "camada_dx2_e150",
+   "caso": "camada",
+   "tag": "vm1",
+   "G": 23.3,
+   "faixas": [
+    {
+     "n": 4,
+     "pm": 0.079,
+     "pico_pct": 9.5
+    },
+    {
+     "n": 6,
+     "pm": 0.088,
+     "pico_pct": 7.5
+    },
+    {
+     "n": 4,
+     "pm": 0.195,
+     "pico_pct": 12.9
+    }
+   ]
+  },
+  {
+   "run": "camada_dx2_e150",
+   "caso": "camada",
+   "tag": "visco_vm1",
+   "G": 23.3,
+   "faixas": [
+    {
+     "n": 4,
+     "pm": 0.032,
+     "pico_pct": 8.7
+    },
+    {
+     "n": 6,
+     "pm": 0.081,
+     "pico_pct": 8.3
+    },
+    {
+     "n": 4,
+     "pm": 0.162,
+     "pico_pct": 5.0
+    }
+   ]
+  },
+  {
+   "run": "camada_dx5_m250",
+   "caso": "camada",
+   "tag": "vm1",
+   "G": 9.3,
+   "faixas": [
+    {
+     "n": 4,
+     "pm": 0.134,
+     "pico_pct": 5.0
+    },
+    {
+     "n": 6,
+     "pm": 0.245,
+     "pico_pct": 12.5
+    },
+    {
+     "n": 4,
+     "pm": 0.361,
+     "pico_pct": 28.7
+    }
+   ]
+  },
+  {
+   "run": "camada_dx5_m250",
+   "caso": "camada",
+   "tag": "visco_vm1",
+   "G": 9.3,
+   "faixas": [
+    {
+     "n": 4,
+     "pm": 0.11,
+     "pico_pct": 3.4
+    },
+    {
+     "n": 6,
+     "pm": 0.223,
+     "pico_pct": 9.5
+    },
+    {
+     "n": 4,
+     "pm": 0.32,
+     "pico_pct": 27.7
+    }
+   ]
+  },
+  {
+   "run": "incl_dx1_e150",
+   "caso": "incl",
+   "tag": "vm1",
+   "G": 46.6,
+   "faixas": [
+    {
+     "n": 6,
+     "pm": 0.043,
+     "pico_pct": 6.6
+    },
+    {
+     "n": 6,
+     "pm": 0.046,
+     "pico_pct": 5.1
+    },
+    null
+   ]
+  },
+  {
+   "run": "incl_dx2_e150",
+   "caso": "incl",
+   "tag": "vm1",
+   "G": 23.3,
+   "faixas": [
+    {
+     "n": 6,
+     "pm": 0.053,
+     "pico_pct": 9.3
+    },
+    {
+     "n": 6,
+     "pm": 0.096,
+     "pico_pct": 8.1
+    },
+    null
+   ]
+  },
+  {
+   "run": "incl_dx5",
+   "caso": "incl",
+   "tag": "vm1",
+   "G": 9.3,
+   "faixas": [
+    {
+     "n": 2,
+     "pm": 0.083,
+     "pico_pct": 6.8
+    },
+    null,
+    null
+   ]
+  },
+  {
+   "run": "incl_dx5_m250",
+   "caso": "incl",
+   "tag": "vm1",
+   "G": 9.3,
+   "faixas": [
+    {
+     "n": 6,
+     "pm": 0.121,
+     "pico_pct": 13.3
+    },
+    {
+     "n": 6,
+     "pm": 0.192,
+     "pico_pct": 14.1
+    },
+    null
+   ]
+  },
+  {
+   "run": "lamb_dx1_e150",
+   "caso": "lamb",
+   "tag": "vm1",
+   "G": 46.6,
+   "faixas": [
+    {
+     "n": 4,
+     "pm": 0.049,
+     "pico_pct": 4.8
+    },
+    {
+     "n": 6,
+     "pm": 0.029,
+     "pico_pct": 5.9
+    },
+    {
+     "n": 4,
+     "pm": 0.072,
+     "pico_pct": 8.3
+    }
+   ]
+  },
+  {
+   "run": "lamb_dx2_e150",
+   "caso": "lamb",
+   "tag": "vm1",
+   "G": 23.3,
+   "faixas": [
+    {
+     "n": 4,
+     "pm": 0.066,
+     "pico_pct": 8.3
+    },
+    {
+     "n": 6,
+     "pm": 0.062,
+     "pico_pct": 10.0
+    },
+    {
+     "n": 4,
+     "pm": 0.137,
+     "pico_pct": 8.4
+    }
+   ]
+  },
+  {
+   "run": "lamb_dx5_m250",
+   "caso": "lamb",
+   "tag": "vm1",
+   "G": 9.3,
+   "faixas": [
+    {
+     "n": 4,
+     "pm": 0.102,
+     "pico_pct": 4.6
+    },
+    {
+     "n": 6,
+     "pm": 0.192,
+     "pico_pct": 4.7
+    },
+    {
+     "n": 4,
+     "pm": 0.322,
+     "pico_pct": 21.3
+    }
+   ]
+  },
+  {
+   "run": "lamb_fundo_dx1_e150",
+   "caso": "lamb_fundo",
+   "tag": "vm1",
+   "G": 46.6,
+   "faixas": [
+    {
+     "n": 4,
+     "pm": 0.011,
+     "pico_pct": 1.7
+    },
+    {
+     "n": 6,
+     "pm": 0.027,
+     "pico_pct": 1.3
+    },
+    {
+     "n": 4,
+     "pm": 0.05,
+     "pico_pct": 2.0
+    }
+   ]
+  },
+  {
+   "run": "lamb_fundo_dx2_e150",
+   "caso": "lamb_fundo",
+   "tag": "vm1",
+   "G": 23.3,
+   "faixas": [
+    {
+     "n": 2,
+     "pm": 0.016,
+     "pico_pct": 0.7
+    },
+    {
+     "n": 8,
+     "pm": 0.031,
+     "pico_pct": 0.8
+    },
+    {
+     "n": 4,
+     "pm": 0.074,
+     "pico_pct": 5.9
+    }
+   ]
+  },
+  {
+   "run": "lamb_fundo_dx5_m250",
+   "caso": "lamb_fundo",
+   "tag": "vm1",
+   "G": 9.3,
+   "faixas": [
+    {
+     "n": 4,
+     "pm": 0.037,
+     "pico_pct": 7.2
+    },
+    {
+     "n": 6,
+     "pm": 0.064,
+     "pico_pct": 7.8
+    },
+    {
+     "n": 4,
+     "pm": 0.141,
+     "pico_pct": 28.5
+    }
+   ]
+  }
+ ],
+ "dist_max_m": 312.4,
+ "resumo_por_G": {
+  "9.3": [
+   {
+    "faixa": [
+     0.0,
+     100.0
+    ],
+    "n_corridas": 6,
+    "pm": [
+     0.037,
+     0.134
+    ],
+    "pico_pct": [
+     3.4,
+     13.3
+    ]
+   },
+   {
+    "faixa": [
+     100.0,
+     200.0
+    ],
+    "n_corridas": 5,
+    "pm": [
+     0.064,
+     0.245
+    ],
+    "pico_pct": [
+     4.7,
+     14.1
+    ]
+   },
+   {
+    "faixa": [
+     200.0,
+     320.0
+    ],
+    "n_corridas": 4,
+    "pm": [
+     0.141,
+     0.361
+    ],
+    "pico_pct": [
+     21.3,
+     28.7
+    ]
+   }
+  ],
+  "23.3": [
+   {
+    "faixa": [
+     0.0,
+     100.0
+    ],
+    "n_corridas": 5,
+    "pm": [
+     0.016,
+     0.079
+    ],
+    "pico_pct": [
+     0.7,
+     9.5
+    ]
+   },
+   {
+    "faixa": [
+     100.0,
+     200.0
+    ],
+    "n_corridas": 5,
+    "pm": [
+     0.031,
+     0.096
+    ],
+    "pico_pct": [
+     0.8,
+     10.0
+    ]
+   },
+   {
+    "faixa": [
+     200.0,
+     320.0
+    ],
+    "n_corridas": 4,
+    "pm": [
+     0.074,
+     0.195
+    ],
+    "pico_pct": [
+     5.0,
+     12.9
+    ]
+   }
+  ],
+  "46.6": [
+   {
+    "faixa": [
+     0.0,
+     100.0
+    ],
+    "n_corridas": 5,
+    "pm": [
+     0.011,
+     0.053
+    ],
+    "pico_pct": [
+     1.7,
+     6.6
+    ]
+   },
+   {
+    "faixa": [
+     100.0,
+     200.0
+    ],
+    "n_corridas": 5,
+    "pm": [
+     0.027,
+     0.046
+    ],
+    "pico_pct": [
+     1.3,
+     5.9
+    ]
+   },
+   {
+    "faixa": [
+     200.0,
+     320.0
+    ],
+    "n_corridas": 4,
+    "pm": [
+     0.05,
+     0.098
+    ],
+    "pico_pct": [
+     2.0,
+     8.3
+    ]
+   }
+  ]
+ }
+}

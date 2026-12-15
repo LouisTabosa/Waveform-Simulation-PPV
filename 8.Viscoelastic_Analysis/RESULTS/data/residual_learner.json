@@ -1,0 +1,317 @@
+{
+ "_comment": "Calibration target and residual learner on the physical baseline, under the LOAO protocol of the article. Learner features: only quantities computed by the model before the blast (corr, lag_s and scale are forbidden).",
+ "ablacao": {
+  "aprendiz_fis": 1.98,
+  "aprendiz_fis_d": 1.72,
+  "aprendiz_fis_d_m": 1.76,
+  "aprendiz_logd": 1.65,
+  "pico_mais_aprendiz": 1.96,
+  "stack_linear": 1.8,
+  "stack_media": 1.87,
+  "stack_sd": 1.86
+ },
+ "benchmark": {
+  "fatores": {
+   "HistGB": 1.91,
+   "Lasso": 1.76,
+   "MLP": 1.88,
+   "OLS linear": 1.72,
+   "Poly2+Lasso": 1.8,
+   "Random Forest": 1.84,
+   "Ridge": 1.76,
+   "SVR (RBF)": 1.72,
+   "XGBoost": 2.13
+  },
+  "features": [
+   "logsyn",
+   "fc_syn",
+   "part",
+   "logd"
+  ],
+  "melhor": "OLS linear",
+  "melhor_fator": 1.72,
+  "n_abaixo_da_lei": 2,
+  "pior": "XGBoost",
+  "pior_fator": 2.13
+ },
+ "cadeias": {
+  "fisica_escala": {
+   "factor_bd": 2.78,
+   "far": {
+    "factor": 2.8,
+    "frac_over": 0.05,
+    "med": 0.447,
+    "med_signed": -0.441,
+    "n": 59
+   },
+   "n_bd": 70,
+   "near": {
+    "factor": 2.68,
+    "frac_over": 0.09,
+    "med": 0.428,
+    "med_signed": -0.428,
+    "n": 11
+   },
+   "pooled_bd": 0.444,
+   "por_area": {
+    "A": 1.84,
+    "B": 2.63,
+    "C": 2.73,
+    "D": 6.15
+   },
+   "por_area_dex": {
+    "A": 0.26,
+    "B": 0.42,
+    "C": 0.44,
+    "D": 0.79
+   }
+  },
+  "fisica_pico": {
+   "factor_bd": 1.65,
+   "far": {
+    "factor": 1.61,
+    "frac_over": 0.56,
+    "med": 0.206,
+    "med_signed": 0.049,
+    "n": 59
+   },
+   "n_bd": 70,
+   "near": {
+    "factor": 2.62,
+    "frac_over": 0.64,
+    "med": 0.419,
+    "med_signed": 0.035,
+    "n": 11
+   },
+   "pooled_bd": 0.219,
+   "por_area": {
+    "A": 1.59,
+    "B": 1.52,
+    "C": 1.72,
+    "D": 2.03
+   },
+   "por_area_dex": {
+    "A": 0.2,
+    "B": 0.18,
+    "C": 0.24,
+    "D": 0.31
+   }
+  },
+  "hibrido": {
+   "factor_bd": 1.72,
+   "far": {
+    "factor": 1.68,
+    "frac_over": 0.64,
+    "med": 0.225,
+    "med_signed": 0.124,
+    "n": 59
+   },
+   "n_bd": 70,
+   "near": {
+    "factor": 2.07,
+    "frac_over": 0.55,
+    "med": 0.316,
+    "med_signed": 0.039,
+    "n": 11
+   },
+   "pooled_bd": 0.235,
+   "por_area": {
+    "A": 1.85,
+    "B": 1.63,
+    "C": 2.07,
+    "D": 1.89
+   },
+   "por_area_dex": {
+    "A": 0.27,
+    "B": 0.21,
+    "C": 0.32,
+    "D": 0.28
+   }
+  },
+  "lei_dm": {
+   "factor_bd": 1.75,
+   "far": {
+    "factor": 1.69,
+    "frac_over": 0.53,
+    "med": 0.228,
+    "med_signed": 0.027,
+    "n": 59
+   },
+   "n_bd": 70,
+   "near": {
+    "factor": 1.88,
+    "frac_over": 0.45,
+    "med": 0.274,
+    "med_signed": -0.084,
+    "n": 11
+   },
+   "pooled_bd": 0.244,
+   "por_area": {
+    "A": 1.89,
+    "B": 1.88,
+    "C": 1.6,
+    "D": 1.47
+   },
+   "por_area_dex": {
+    "A": 0.28,
+    "B": 0.27,
+    "C": 0.2,
+    "D": 0.17
+   }
+  },
+  "usbm": {
+   "factor_bd": 1.75,
+   "far": {
+    "factor": 1.75,
+    "frac_over": 0.54,
+    "med": 0.242,
+    "med_signed": 0.025,
+    "n": 59
+   },
+   "n_bd": 70,
+   "near": {
+    "factor": 1.78,
+    "frac_over": 0.45,
+    "med": 0.251,
+    "med_signed": -0.199,
+    "n": 11
+   },
+   "pooled_bd": 0.243,
+   "por_area": {
+    "A": 2.15,
+    "B": 1.87,
+    "C": 1.74,
+    "D": 1.48
+   },
+   "por_area_dex": {
+    "A": 0.33,
+    "B": 0.27,
+    "C": 0.24,
+    "D": 0.17
+   }
+  }
+ },
+ "expoentes": {
+  "escala": {
+   "d": -0.34,
+   "m": 0.78
+  },
+  "pico": {
+   "d": -0.29,
+   "m": 0.54
+  }
+ },
+ "loeo": {
+  "fisica_escala": 2.99,
+  "fisica_pico": 1.68,
+  "hibrido": 1.53,
+  "lei_dm": 1.69,
+  "usbm": 1.68
+ },
+ "n_pares": 77,
+ "protocolo": {
+  "alvo_pico": "site law fitted on log(field_PPV/pico_sintetico)",
+  "features_proibidas": [
+   "corr",
+   "lag_s",
+   "scale"
+  ],
+  "residuos_treino": "out-of-fold (inner LOAO over the 3 training areas)",
+  "validacao": "leave-one-area-out (A-D), pooled B-D"
+ },
+ "sanidade": {
+  "obtido": {
+   "usbm": {
+    "A": 2.15,
+    "B": 1.87,
+    "C": 1.74,
+    "D": 1.48
+   },
+   "visco": {
+    "A": 1.84,
+    "B": 2.63,
+    "C": 2.73,
+    "D": 6.15
+   }
+  },
+  "ok": true,
+  "tabela9": {
+   "usbm": {
+    "A": 2.15,
+    "B": 1.87,
+    "C": 1.74,
+    "D": 1.48,
+    "bd": 1.75
+   },
+   "visco": {
+    "A": 1.84,
+    "B": 2.63,
+    "C": 2.73,
+    "D": 6.15,
+    "bd": 2.78
+   }
+  }
+ },
+ "sinal": {
+  "hibrido_vs_escala": {
+   "a_ganha": 54,
+   "n": 70,
+   "n_sem_empate": 70,
+   "p": 5.9e-06
+  },
+  "hibrido_vs_pico": {
+   "a_ganha": 29,
+   "n": 70,
+   "n_sem_empate": 70,
+   "p": 0.19
+  },
+  "hibrido_vs_usbm": {
+   "a_ganha": 40,
+   "n": 70,
+   "n_sem_empate": 70,
+   "p": 0.28
+  },
+  "leidm_vs_usbm": {
+   "a_ganha": 43,
+   "n": 70,
+   "n_sem_empate": 70,
+   "p": 0.072
+  },
+  "pico_vs_escala": {
+   "a_ganha": 59,
+   "n": 70,
+   "n_sem_empate": 70,
+   "p": 4.5e-09
+  },
+  "pico_vs_leidm": {
+   "a_ganha": 34,
+   "n": 70,
+   "n_sem_empate": 70,
+   "p": 0.9
+  },
+  "pico_vs_leidm_far": {
+   "a_ganha": 28,
+   "n": 59,
+   "n_sem_empate": 59,
+   "p": 0.79
+  },
+  "pico_vs_usbm": {
+   "a_ganha": 38,
+   "n": 70,
+   "n_sem_empate": 70,
+   "p": 0.55
+  },
+  "pico_vs_usbm_far": {
+   "a_ganha": 32,
+   "n": 59,
+   "n_sem_empate": 59,
+   "p": 0.6
+  },
+  "pico_vs_usbm_near": {
+   "a_ganha": 6,
+   "n": 11,
+   "n_sem_empate": 11,
+   "p": 1.0
+  }
+ }
+}

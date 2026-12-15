@@ -3,35 +3,37 @@ message: >-
   If you use this repository, please cite the article below (preferred)
   and/or this repository.
 type: software
+version: "2.0"
 title: >-
-  Reproduction package: An experiment design for physics-based,
-  full-waveform modelling of blast-induced ground vibration in an
-  open-pit mine
+  Reproduction package: Physics-based full-waveform modelling of
+  blast-induced ground vibration in an open-pit mine: a held-out
+  evaluation
 authors:
   - family-names: Tabosa
     given-names: Louis D. G.
     email: louis.tabosa@unifesspa.edu.br
   - family-names: de Figueiredo
-    given-names: José J.
+    given-names: José J. S.
   - family-names: Torres
     given-names: Vidal F. N.
   - family-names: Martins
     given-names: Saulo S.
 license: GPL-2.0-or-later
+repository-code: "https://github.com/LouisTabosa/Waveform-Simulation-PPV"
 preferred-citation:
   type: article
   title: >-
-    An experiment design for physics-based, full-waveform modelling of
-    blast-induced ground vibration in an open-pit mine
+    Physics-based full-waveform modelling of blast-induced ground
+    vibration in an open-pit mine: a held-out evaluation
   authors:
     - family-names: Tabosa
       given-names: Louis D. G.
     - family-names: de Figueiredo
-      given-names: José J.
+      given-names: José J. S.
     - family-names: Torres
       given-names: Vidal F. N.
     - family-names: Martins
       given-names: Saulo S.
   journal: Rock Mechanics and Rock Engineering
   year: 2026
-  notes: submitted
+  notes: under review

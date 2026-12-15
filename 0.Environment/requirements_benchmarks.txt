@@ -1,0 +1,10 @@
+# 6.Solver_Verification/02.install_fk_reference.py and
+# 05.compute_references.py only (Python 3.11 and a C compiler). The results
+# pack already ships the reference solutions.
+setuptools
+Cython==0.29.37
+cysignals==1.12.5
+numpy==1.26.4
+scipy==1.17.1
+obspy==1.5.2
+pyfk==0.3.0

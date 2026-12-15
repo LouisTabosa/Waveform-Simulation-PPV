@@ -1,0 +1,219 @@
+{
+ "_doc": "\nis the dataset sufficient, and do the two multi-hole events matter?\n\nTwo events detonated adjacent holes simultaneously: 2023_F4 (2 holes,\n120 kg) and 2023_F8 (3 holes, 180 kg), both in area C.\n\n  1. Main results WITH and WITHOUT F4/F8 (removed from training and test):\n     held-out PPV pooled over B-D and per area (USBM, elastic,\n     viscoelastic), paired tests (per pair and per event), median\n     waveform correlation, per-event Spearman ranking.\n  2. Are the residuals of the two events atypical? (their errors against\n     those of the other events of area C)\n  3. Sufficiency: pairs and events per area; leave-one-event-out\n     jackknife of the pooled factors; smallest number of event wins that\n     a sign test with 13 (or 11) events can declare significant.\n\nGate: the full set reproduces dataset_metrics.json (pooled factors\n1.75 / 4.69 / 2.78 and per area) and the median rankings.\n",
+ "portao_ok": true,
+ "completo": {
+  "n_pares": 77,
+  "n_eventos": 14,
+  "fator_bd_usbm": 1.75,
+  "por_area_usbm": {
+   "A": 2.15,
+   "B": 1.87,
+   "C": 1.74,
+   "D": 1.48
+  },
+  "fator_bd_elast": 4.69,
+  "por_area_elast": {
+   "A": 4.45,
+   "B": 3.79,
+   "C": 5.08,
+   "D": 7.35
+  },
+  "fator_bd_visco": 2.78,
+  "por_area_visco": {
+   "A": 1.84,
+   "B": 2.63,
+   "C": 2.73,
+   "D": 6.15
+  },
+  "visco_menor_elast": {
+   "pares": "53/70",
+   "p_pares": 1.919969240032143e-05,
+   "eventos": "12/13",
+   "p_eventos_sinal": 0.00341796875,
+   "p_eventos_wilcoxon": 0.000732421875,
+   "ic95_evento_fator": [
+    0.5709840849303558,
+    0.7307743960034768
+   ]
+  },
+  "usbm_menor_visco": {
+   "pares": "50/70",
+   "p_pares": 0.00044028500651396835,
+   "eventos": "9/13",
+   "p_eventos_sinal": 0.266845703125,
+   "p_eventos_wilcoxon": 0.09423828125,
+   "ic95_evento_fator": [
+    0.3325010186412228,
+    0.8160920233544826
+   ]
+  },
+  "corr_mediana": {
+   "elast": 0.245,
+   "visco": 0.359
+  },
+  "ranking": {
+   "usbm": 0.829,
+   "elast": 0.25,
+   "visco": 0.786
+  },
+  "ranking_n_eventos": 13,
+  "ranking_visco_maior_elast": "13/13"
+ },
+ "sem_F4_F8": {
+  "n_pares": 65,
+  "n_eventos": 12,
+  "fator_bd_usbm": 1.78,
+  "por_area_usbm": {
+   "A": 2.12,
+   "B": 2.11,
+   "C": 1.62,
+   "D": 1.5
+  },
+  "fator_bd_elast": 4.86,
+  "por_area_elast": {
+   "A": 5.51,
+   "B": 3.49,
+   "C": 8.05,
+   "D": 6.98
+  },
+  "fator_bd_visco": 2.91,
+  "por_area_visco": {
+   "A": 1.75,
+   "B": 2.52,
+   "C": 2.71,
+   "D": 6.16
+  },
+  "visco_menor_elast": {
+   "pares": "43/58",
+   "p_pares": 0.0003069470155465659,
+   "eventos": "10/11",
+   "p_eventos_sinal": 0.01171875,
+   "p_eventos_wilcoxon": 0.001953125,
+   "ic95_evento_fator": [
+    0.5667362946317757,
+    0.7570246842487389
+   ]
+  },
+  "usbm_menor_visco": {
+   "pares": "40/58",
+   "p_pares": 0.005354859650800292,
+   "eventos": "8/11",
+   "p_eventos_sinal": 0.2265625,
+   "p_eventos_wilcoxon": 0.1474609375,
+   "ic95_evento_fator": [
+    0.2718231565012785,
+    0.9751526768908982
+   ]
+  },
+  "corr_mediana": {
+   "elast": 0.246,
+   "visco": 0.372
+  },
+  "ranking": {
+   "usbm": 0.8,
+   "elast": 0.25,
+   "visco": 0.771
+  },
+  "ranking_n_eventos": 11,
+  "ranking_visco_maior_elast": "11/11"
+ },
+ "residuos_area_C": {
+  "usbm": {
+   "2023_F1": {
+    "n": 5,
+    "vies_mediano_dex": -0.268,
+    "erro_mediano_fator": 1.85
+   },
+   "2023_F2": {
+    "n": 5,
+    "vies_mediano_dex": -0.199,
+    "erro_mediano_fator": 1.58
+   },
+   "2023_F3": {
+    "n": 5,
+    "vies_mediano_dex": -0.111,
+    "erro_mediano_fator": 1.29
+   },
+   "2023_F4": {
+    "n": 6,
+    "vies_mediano_dex": 0.243,
+    "erro_mediano_fator": 1.75
+   },
+   "2023_F8": {
+    "n": 6,
+    "vies_mediano_dex": -0.354,
+    "erro_mediano_fator": 2.26
+   }
+  },
+  "visco": {
+   "2023_F1": {
+    "n": 5,
+    "vies_mediano_dex": 0.128,
+    "erro_mediano_fator": 1.46
+   },
+   "2023_F2": {
+    "n": 5,
+    "vies_mediano_dex": -0.51,
+    "erro_mediano_fator": 3.24
+   },
+   "2023_F3": {
+    "n": 5,
+    "vies_mediano_dex": -0.326,
+    "erro_mediano_fator": 2.12
+   },
+   "2023_F4": {
+    "n": 6,
+    "vies_mediano_dex": -0.266,
+    "erro_mediano_fator": 1.84
+   },
+   "2023_F8": {
+    "n": 6,
+    "vies_mediano_dex": -0.782,
+    "erro_mediano_fator": 6.05
+   }
+  }
+ },
+ "n_por_area": {
+  "A": {
+   "eventos": 1,
+   "pares": 7
+  },
+  "B": {
+   "eventos": 6,
+   "pares": 31
+  },
+  "C": {
+   "eventos": 5,
+   "pares": 27
+  },
+  "D": {
+   "eventos": 2,
+   "pares": 12
+  }
+ },
+ "jackknife_evento": {
+  "usbm": {
+   "min": 1.73,
+   "max": 1.87,
+   "evento_min": "1911_F07",
+   "evento_max": "2023_F4"
+  },
+  "elast": {
+   "min": 4.32,
+   "max": 5.01,
+   "evento_min": "2023_F5",
+   "evento_max": "1911_F06"
+  },
+  "visco": {
+   "min": 2.71,
+   "max": 3.13,
+   "evento_min": "2023_F6",
+   "evento_max": "2023_F5"
+  }
+ },
+ "sinal_minimo": {
+  "9": 8,
+  "11": 10,
+  "13": 11
+ }
+}

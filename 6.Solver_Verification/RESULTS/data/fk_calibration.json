@@ -1,0 +1,134 @@
+{
+  "descricao": "05.compute_references.py --calibra: pyfk (SLS copy) against the analytic Green function of the whole space; source at 1 km; elastic force/dc and SLS with the exact modulus",
+  "linhas": [
+    {
+      "tipo": "forca",
+      "x_m": 400.0,
+      "z_m": 300.0,
+      "comp": "z",
+      "corr": 1.0,
+      "razao_pico": 0.9998
+    },
+    {
+      "tipo": "forca",
+      "x_m": 400.0,
+      "z_m": 300.0,
+      "comp": "r",
+      "corr": 0.99997,
+      "razao_pico": 1.0006
+    },
+    {
+      "tipo": "dc",
+      "x_m": 400.0,
+      "z_m": 300.0,
+      "comp": "z",
+      "corr": 1.0,
+      "razao_pico": 0.9999
+    },
+    {
+      "tipo": "dc",
+      "x_m": 400.0,
+      "z_m": 300.0,
+      "comp": "r",
+      "corr": 0.9999,
+      "razao_pico": 1.0012
+    },
+    {
+      "tipo": "forca",
+      "x_m": 300.0,
+      "z_m": 150.0,
+      "comp": "z",
+      "corr": 1.0,
+      "razao_pico": 1.0001
+    },
+    {
+      "tipo": "forca",
+      "x_m": 300.0,
+      "z_m": 150.0,
+      "comp": "r",
+      "corr": 0.99997,
+      "razao_pico": 1.0002
+    },
+    {
+      "tipo": "dc",
+      "x_m": 300.0,
+      "z_m": 150.0,
+      "comp": "z",
+      "corr": 1.0,
+      "razao_pico": 0.9997
+    },
+    {
+      "tipo": "dc",
+      "x_m": 300.0,
+      "z_m": 150.0,
+      "comp": "r",
+      "corr": 0.99989,
+      "razao_pico": 1.0011
+    },
+    {
+      "tipo": "forca",
+      "x_m": 150.0,
+      "z_m": 200.0,
+      "comp": "z",
+      "corr": 0.99983,
+      "razao_pico": 1.0003
+    },
+    {
+      "tipo": "forca",
+      "x_m": 150.0,
+      "z_m": 200.0,
+      "comp": "r",
+      "corr": 0.99997,
+      "razao_pico": 1.0014
+    },
+    {
+      "tipo": "dc",
+      "x_m": 150.0,
+      "z_m": 200.0,
+      "comp": "z",
+      "corr": 0.99996,
+      "razao_pico": 1.0002
+    },
+    {
+      "tipo": "dc",
+      "x_m": 150.0,
+      "z_m": 200.0,
+      "comp": "r",
+      "corr": 0.99999,
+      "razao_pico": 0.9984
+    },
+    {
+      "tipo": "sls",
+      "x_m": 300.0,
+      "z_m": 150.0,
+      "comp": "z",
+      "corr": 1.0,
+      "razao_pico": 0.9997
+    },
+    {
+      "tipo": "sls",
+      "x_m": 300.0,
+      "z_m": 150.0,
+      "comp": "r",
+      "corr": 1.0,
+      "razao_pico": 0.9996
+    },
+    {
+      "tipo": "sls",
+      "x_m": 100.0,
+      "z_m": 50.0,
+      "comp": "z",
+      "corr": 0.99999,
+      "razao_pico": 0.9972
+    },
+    {
+      "tipo": "sls",
+      "x_m": 100.0,
+      "z_m": 50.0,
+      "comp": "r",
+      "corr": 1.0,
+      "razao_pico": 0.9995
+    }
+  ],
+  "status": "OK"
+}

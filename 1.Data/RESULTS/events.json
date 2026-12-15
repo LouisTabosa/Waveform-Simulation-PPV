@@ -1,5 +1,5 @@
 {
-  "_comment": "Geometria exata extraida dos SConstructs Evento01/02/03 (fonte da verdade da baseline 1 m). Coordenadas em metros. A ordem dos receptores e a MESMA da baseline de cada evento (o casamento na analise e feito por coordenada, nao por indice).",
+  "_comment": "Geometry of the simulated events. Coordinates in metres. The analysis matches receivers by coordinate, not by index.",
   "rec_depth_m": 2.0,
   "events": {
     "1": {

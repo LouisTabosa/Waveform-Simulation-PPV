@@ -1547,5 +1547,5 @@
    "fc_filt": 8.91
   }
  ],
- "_comment": "fc apos filtro Futterman da lei global t*(d); receita de centroide identica ao qef_filtro"
+ "_comment": "centroid frequency after the Futterman filter of the global t*(d) law; same centroid recipe as qef_filter"
 }

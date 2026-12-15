@@ -1,0 +1,373 @@
+{
+ "_doc": "\nrobustness of the per-fold evaluation\n\nThree checks on the predictors of 07.heldout_per_fold.py (variant\nestrito_com_A): usbm, lei_dm, elast_escala, visco_escala, visco_pico and\nhibrido.\n\n  1. leave-one-event-out jackknife (14 events): the event leaves training\n     and test in every fold; range of the pooled B-D factor per predictor\n     and number of replicates that keep the order (usbm < visco_escala <\n     elast_escala);\n  2. without the two multi-hole events (2023_F4, 2023_F8): factors and\n     comparisons per event (visco < elastic, usbm < visco, peak < usbm);\n  3. broadband target: the field PPV of each pair (training and test) is\n     replaced by the unfiltered vertical peak of the whole record\n     (frequency_pairs.csv, column ppv_larga).\n\nGATES (abort):\n  G1 without exclusion and with the band target, estrito_com_A reproduces\n     heldout_per_fold.json (six factors, |diff| <= 0.005);\n  G2 broadband target, global calibration: usbm and visco_escala match\n     band_sensitivity.json['loao_alvo']['l_V'] (|diff| <= 0.02);\n  G3 consistency: the band peak of the whole segment is never smaller\n     than that of the analysis window, which is part of it (absolute\n     tolerance of 6e-4 mm/s, because the CSV keeps 3 decimals).\n",
+ "portoes": {
+  "G1": 0.0,
+  "G2": {
+   "usbm": 1.94,
+   "visco": 3.01,
+   "r4_7_usbm": 1.94,
+   "r4_7_visco": 3.02
+  },
+  "G3": -0.000482229689739877,
+  "ok": true
+ },
+ "completo": {
+  "usbm": 1.75,
+  "lei_dm": 1.75,
+  "elast_escala": 4.69,
+  "visco_escala": 3.0,
+  "visco_pico": 1.6,
+  "hibrido": 1.85
+ },
+ "comparacoes_completo": {
+  "visco_vs_elast": {
+   "n_pares": 70,
+   "med_dif_dex": -0.143,
+   "pares": {
+    "a_ganha": 50,
+    "n_sem_empate": 70,
+    "n_empates": 0,
+    "p": 0.00044
+   },
+   "eventos": {
+    "a_ganha": 12,
+    "n_sem_empate": 13,
+    "n_empates": 0,
+    "p": 0.0034
+   },
+   "n_eventos": 13,
+   "wilcoxon_eventos_p": 0.00049
+  },
+  "usbm_vs_visco": {
+   "n_pares": 70,
+   "med_dif_dex": -0.288,
+   "pares": {
+    "a_ganha": 55,
+    "n_sem_empate": 70,
+    "n_empates": 0,
+    "p": 1.7e-06
+   },
+   "eventos": {
+    "a_ganha": 9,
+    "n_sem_empate": 13,
+    "n_empates": 0,
+    "p": 0.27
+   },
+   "n_eventos": 13,
+   "wilcoxon_eventos_p": 0.08
+  },
+  "pico_vs_usbm": {
+   "n_pares": 70,
+   "med_dif_dex": -0.023,
+   "pares": {
+    "a_ganha": 38,
+    "n_sem_empate": 70,
+    "n_empates": 0,
+    "p": 0.55
+   },
+   "eventos": {
+    "a_ganha": 8,
+    "n_sem_empate": 13,
+    "n_empates": 0,
+    "p": 0.58
+   },
+   "n_eventos": 13,
+   "wilcoxon_eventos_p": 0.59
+  }
+ },
+ "jackknife": {
+  "por_evento": {
+   "1911_F05": {
+    "usbm": 1.76,
+    "lei_dm": 1.74,
+    "elast_escala": 4.63,
+    "visco_escala": 2.95,
+    "visco_pico": 1.58,
+    "hibrido": 1.84
+   },
+   "1911_F06": {
+    "usbm": 1.75,
+    "lei_dm": 1.69,
+    "elast_escala": 5.01,
+    "visco_escala": 2.95,
+    "visco_pico": 1.67,
+    "hibrido": 1.95
+   },
+   "1911_F07": {
+    "usbm": 1.73,
+    "lei_dm": 1.75,
+    "elast_escala": 4.6,
+    "visco_escala": 3.01,
+    "visco_pico": 1.57,
+    "hibrido": 1.89
+   },
+   "1911_F08": {
+    "usbm": 1.8,
+    "lei_dm": 1.74,
+    "elast_escala": 4.76,
+    "visco_escala": 2.97,
+    "visco_pico": 1.67,
+    "hibrido": 1.98
+   },
+   "1911_F09": {
+    "usbm": 1.74,
+    "lei_dm": 1.72,
+    "elast_escala": 4.57,
+    "visco_escala": 3.03,
+    "visco_pico": 1.57,
+    "hibrido": 1.91
+   },
+   "1911_F10": {
+    "usbm": 1.83,
+    "lei_dm": 1.76,
+    "elast_escala": 4.76,
+    "visco_escala": 3.06,
+    "visco_pico": 1.67,
+    "hibrido": 1.83
+   },
+   "2": {
+    "usbm": 1.93,
+    "lei_dm": 1.73,
+    "elast_escala": 5.8,
+    "visco_escala": 3.23,
+    "visco_pico": 1.7,
+    "hibrido": 7.12
+   },
+   "2023_F1": {
+    "usbm": 1.75,
+    "lei_dm": 1.76,
+    "elast_escala": 4.55,
+    "visco_escala": 2.78,
+    "visco_pico": 1.55,
+    "hibrido": 1.81
+   },
+   "2023_F2": {
+    "usbm": 1.78,
+    "lei_dm": 1.76,
+    "elast_escala": 4.73,
+    "visco_escala": 3.03,
+    "visco_pico": 1.69,
+    "hibrido": 1.88
+   },
+   "2023_F3": {
+    "usbm": 1.76,
+    "lei_dm": 1.77,
+    "elast_escala": 4.6,
+    "visco_escala": 3.01,
+    "visco_pico": 1.66,
+    "hibrido": 1.79
+   },
+   "2023_F4": {
+    "usbm": 1.87,
+    "lei_dm": 1.86,
+    "elast_escala": 4.93,
+    "visco_escala": 3.03,
+    "visco_pico": 1.7,
+    "hibrido": 2.4
+   },
+   "2023_F5": {
+    "usbm": 1.78,
+    "lei_dm": 1.79,
+    "elast_escala": 4.32,
+    "visco_escala": 3.26,
+    "visco_pico": 1.46,
+    "hibrido": 1.7
+   },
+   "2023_F6": {
+    "usbm": 1.82,
+    "lei_dm": 1.78,
+    "elast_escala": 4.61,
+    "visco_escala": 2.87,
+    "visco_pico": 1.58,
+    "hibrido": 1.95
+   },
+   "2023_F8": {
+    "usbm": 1.76,
+    "lei_dm": 1.55,
+    "elast_escala": 4.59,
+    "visco_escala": 3.03,
+    "visco_pico": 1.42,
+    "hibrido": 1.81
+   }
+  },
+  "faixa": {
+   "usbm": [
+    1.73,
+    1.93
+   ],
+   "lei_dm": [
+    1.55,
+    1.86
+   ],
+   "elast_escala": [
+    4.32,
+    5.8
+   ],
+   "visco_escala": [
+    2.78,
+    3.26
+   ],
+   "visco_pico": [
+    1.42,
+    1.7
+   ],
+   "hibrido": [
+    1.7,
+    7.12
+   ]
+  },
+  "desvio_rel_max": {
+   "usbm": 0.103,
+   "lei_dm": 0.114,
+   "elast_escala": 0.237,
+   "visco_escala": 0.087,
+   "visco_pico": 0.113,
+   "hibrido": 2.849
+  },
+  "ordem": {
+   "usbm_menor_que_visco": 14,
+   "visco_menor_que_elast": 14,
+   "n": 14
+  }
+ },
+ "sem_multifuro": {
+  "fatores": {
+   "usbm": 1.78,
+   "lei_dm": 1.67,
+   "elast_escala": 4.86,
+   "visco_escala": 3.0,
+   "visco_pico": 1.52,
+   "hibrido": 2.78
+  },
+  "comparacoes": {
+   "visco_vs_elast": {
+    "n_pares": 58,
+    "med_dif_dex": -0.156,
+    "pares": {
+     "a_ganha": 40,
+     "n_sem_empate": 58,
+     "n_empates": 0,
+     "p": 0.0054
+    },
+    "eventos": {
+     "a_ganha": 11,
+     "n_sem_empate": 11,
+     "n_empates": 0,
+     "p": 0.00098
+    },
+    "n_eventos": 11,
+    "wilcoxon_eventos_p": 0.00098
+   },
+   "usbm_vs_visco": {
+    "n_pares": 58,
+    "med_dif_dex": -0.262,
+    "pares": {
+     "a_ganha": 44,
+     "n_sem_empate": 58,
+     "n_empates": 0,
+     "p": 0.0001
+    },
+    "eventos": {
+     "a_ganha": 8,
+     "n_sem_empate": 11,
+     "n_empates": 0,
+     "p": 0.23
+    },
+    "n_eventos": 11,
+    "wilcoxon_eventos_p": 0.15
+   },
+   "pico_vs_usbm": {
+    "n_pares": 58,
+    "med_dif_dex": -0.061,
+    "pares": {
+     "a_ganha": 33,
+     "n_sem_empate": 58,
+     "n_empates": 0,
+     "p": 0.36
+    },
+    "eventos": {
+     "a_ganha": 7,
+     "n_sem_empate": 11,
+     "n_empates": 0,
+     "p": 0.55
+    },
+    "n_eventos": 11,
+    "wilcoxon_eventos_p": 0.21
+   }
+  }
+ },
+ "banda_larga": {
+  "estrito": {
+   "usbm": 1.94,
+   "lei_dm": 1.75,
+   "elast_escala": 4.95,
+   "visco_escala": 3.16,
+   "visco_pico": 1.68,
+   "hibrido": 1.99
+  },
+  "publicado": {
+   "usbm": 1.94,
+   "lei_dm": 1.75,
+   "elast_escala": 4.95,
+   "visco_escala": 3.01,
+   "visco_pico": 1.74,
+   "hibrido": 1.85
+  },
+  "comparacoes": {
+   "visco_vs_elast": {
+    "n_pares": 70,
+    "med_dif_dex": -0.169,
+    "pares": {
+     "a_ganha": 51,
+     "n_sem_empate": 70,
+     "n_empates": 0,
+     "p": 0.00017
+    },
+    "eventos": {
+     "a_ganha": 12,
+     "n_sem_empate": 13,
+     "n_empates": 0,
+     "p": 0.0034
+    },
+    "n_eventos": 13,
+    "wilcoxon_eventos_p": 0.00049
+   },
+   "usbm_vs_visco": {
+    "n_pares": 70,
+    "med_dif_dex": -0.292,
+    "pares": {
+     "a_ganha": 57,
+     "n_sem_empate": 70,
+     "n_empates": 0,
+     "p": 1e-07
+    },
+    "eventos": {
+     "a_ganha": 10,
+     "n_sem_empate": 13,
+     "n_empates": 0,
+     "p": 0.092
+    },
+    "n_eventos": 13,
+    "wilcoxon_eventos_p": 0.11
+   },
+   "pico_vs_usbm": {
+    "n_pares": 70,
+    "med_dif_dex": -0.034,
+    "pares": {
+     "a_ganha": 36,
+     "n_sem_empate": 70,
+     "n_empates": 0,
+     "p": 0.9
+    },
+    "eventos": {
+     "a_ganha": 8,
+     "n_sem_empate": 13,
+     "n_empates": 0,
+     "p": 0.58
+    },
+    "n_eventos": 13,
+    "wilcoxon_eventos_p": 0.64
+   }
+  }
+ }
+}

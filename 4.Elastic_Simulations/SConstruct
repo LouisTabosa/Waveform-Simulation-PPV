@@ -1,0 +1,434 @@
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""
+============================================================================
+3D ELASTIC MODELING — events 1-3 on the cropped model (4.Elastic_Simulations)
+============================================================================
+
+SINGLE SConstruct, parameterized by event, run from inside the event's
+subdirectory:
+
+    cd 4.Elastic_Simulations/RESULTS/signature_variants/<run>
+    scons -f ../../../SConstruct EVENT=2 rec_model.rsf wfl_model.rsf
+
+Arguments (ARGUMENTS):
+    EVENT=1|2|3   event (geometry in ../events.json)
+    RES=1         resolution in m (decimation of the 1 m model; default 1)
+    NB=<cells>    override of the absorbing sponge (default: 30 m / dx)
+
+Inputs:    2.Build_Models/RESULTS/Model3D/ by default, or MODELDIR=
+           (01.build_model123.py — crop, 1 m, X,Y,Z axes
+           in meters with global coordinates)
+Outputs:   ./RSFDATA/, rec_model.rsf (receivers), wfl_model.rsf
+           (snapshots), geometry_effective.json, sim_time.json
+
+Operator: sfewefd3d_vac — custom version of Mewefdm.c (CWP/ahay), with
+the air layer replaced by VACUUM (ρ<rhomin → zero stresses → natural
+free surface at the topography). Displacement, staggered grid, 2nd
+order in time / 8th in space.
+============================================================================
+"""
+import os, sys, re, json, time, datetime, shutil
+
+ROOT_DIR = os.path.abspath('.')                     # the run directory
+RSFDATA = os.path.join(ROOT_DIR, 'RSFDATA')
+os.makedirs(RSFDATA, exist_ok=True)
+os.environ['DATAPATH'] = RSFDATA + os.sep           # before rsf.proj
+
+MODEL_DIR = os.path.abspath(os.path.join(ROOT_DIR, '..', '..', '..', '..',
+                                         '2.Build_Models', 'RESULTS',
+                                         'Model3D'))
+EVENTOS_JSON = os.path.abspath(os.path.join(ROOT_DIR, '..', 'events.json'))
+
+from rsf.proj import *
+import numpy as np
+
+# Alternative model via MODELDIR= (e.g.: the stochastic realization);
+# without the argument, uses Model3D.
+_MODELDIR_ARG = ARGUMENTS.get('MODELDIR', '')
+if _MODELDIR_ARG:
+    MODEL_DIR = os.path.abspath(_MODELDIR_ARG)
+
+# ============================================================================
+# 1. INPUT MODEL — dimensions read from the header (any crop)
+# ============================================================================
+
+def parse_rsf_header(path):
+    txt = open(path).read()
+    g = lambda k: float(re.search(r'\b%s=([-\d.eE+]+)' % k, txt).group(1))
+    return dict((k, g(k)) for k in
+                ('n1', 'd1', 'o1', 'n2', 'd2', 'o2', 'n3', 'd3', 'o3'))
+
+hdr_path = os.path.join(MODEL_DIR, 'model3d_vel.rsf')
+if not os.path.exists(hdr_path):
+    print("ERROR: model not found at %s — run build_model123.py" % MODEL_DIR)
+    sys.exit(1)
+hdr = parse_rsf_header(hdr_path)
+
+NX_orig = int(hdr['n1']); dx_orig = hdr['d1']; X_MIN = hdr['o1']
+NY_orig = int(hdr['n2']); dy_orig = hdr['d2']; Y_MIN = hdr['o2']
+NZ_orig = int(hdr['n3']); dz_orig = hdr['d3']; z_topo_modelo = hdr['o3']
+X_MAX = X_MIN + (NX_orig - 1) * dx_orig
+Y_MAX = Y_MIN + (NY_orig - 1) * dy_orig
+Z_BASE = z_topo_modelo + (NZ_orig - 1) * dz_orig
+
+# Topography = top of L04 (top layer; neutral alias)
+topo_top = np.fromfile(os.path.join(MODEL_DIR, 'topo_L04.rsf@'),
+                       dtype=np.float32).reshape((NX_orig, NY_orig), order='F')
+
+# ============================================================================
+# 2. PARAMETERS
+# ============================================================================
+
+EVENT = ARGUMENTS.get('EVENT', '1')
+# RES default = the model's OWN step (1 for the fine crops;
+# the dx of the header for the coarse models).
+RESOLUTION = int(ARGUMENTS.get('RES', str(int(round(dx_orig)))))
+DECIM = int(round(RESOLUTION / dx_orig))
+assert DECIM >= 1 and abs(DECIM * dx_orig - RESOLUTION) < 1e-6, \
+    "RES=%d incompatible with model dx (%g m)" % (RESOLUTION, dx_orig)
+
+dx_m = float(RESOLUTION)
+dy_m = float(RESOLUTION)
+dz_m = dz_orig * DECIM if DECIM > 1 else dz_orig
+nx = (NX_orig - 1) // DECIM + 1
+ny = (NY_orig - 1) // DECIM + 1
+nz = (NZ_orig - 1) // DECIM + 1
+
+dx_km = dx_m / 1000.0
+dy_km = dy_m / 1000.0
+dz_km = dz_m / 1000.0
+ox_km = X_MIN / 1000.0
+oy_km = Y_MIN / 1000.0
+oz_km = z_topo_modelo / 1000.0
+
+# Absorbing sponge: 30 m in grid cells (30 to 1 m), with NB= override
+NB_ARG = ARGUMENTS.get('NB', '')
+nb_cells = int(NB_ARG) if NB_ARG else max(3, int(round(30.0 / dx_m)))
+
+# Ricker peak frequency (Hz): override via FREQ=; default 20.
+FREQ_ARG = ARGUMENTS.get('FREQ', '')
+f_ricker = float(FREQ_ARG) if FREQ_ARG else 20
+
+# ARBITRARY wavelet via WAV=<1D RSF header in the event dir> (Berlage or
+# empirical STF). The file must have n1=nt and d1=dt; it replaces the
+# spike|ricker1 (FREQ/kt are then ignored).
+WAV_ARG = ARGUMENTS.get('WAV', '')
+
+# Model sensitivity via VSSCALE=: scales the ENTIRE Vs on read
+# (e.g.: 0.9/1.1). Default 1.
+VSSCALE = float(ARGUMENTS.get('VSSCALE', '1'))
+
+# ISOTROPIC source via ISO=y: injects the SAME wavelet into the 3 stress
+# channels (σzz=σxx=σyy). Without ISO the source is uniaxial (σzz):
+# channels 2 and 3 are zero (pad).
+ISO_ARG = ARGUMENTS.get('ISO', '')
+
+par = dict(
+    nz=nz, nx=nx, ny=ny,
+    dz=dz_km, dx=dx_km, dy=dy_km,
+    oz=oz_km, ox=ox_km, oy=oy_km,
+    # time step: override via DT= (perturbed models require a smaller dt —
+    # the REAL limit of the 8th-order operator is ~1.35x stricter than the
+    # classic CFL dx/(Vp*sqrt(3))); default 0.0001.
+    dt=float(ARGUMENTS.get('DT', '0.0001')),
+    # recording samples: override via NT= (e.g.: NT=15001 = 1.5 s);
+    # default 10001 = 1.0 s
+    nt=int(ARGUMENTS.get('NT', '10001')),
+    f=f_ricker,    # Ricker (Hz); default 20, override FREQ=
+    # snapshots: override via JSNAP= (e.g.: 5000 = ~3 snapshots
+    # in 1.5 s); default 1000
+    jsnap=int(ARGUMENTS.get('JSNAP', '1000')),
+    jdata=1,
+    nb=nb_cells,
+    nbell=5,
+)
+par['kt'] = int(1.2 / (par['dt'] * par['f']))   # 600 samples = 60 ms
+
+print("=" * 70)
+print("  ELASTIC MODELING — EVENT %s | RES=%d m | model %s" %
+      (EVENT, RESOLUTION, MODEL_DIR))
+print("  Grid: %d x %d x %d (X,Y,Z) | X=[%.0f,%.0f] Y=[%.0f,%.0f] Z=[%.0f,%.0f] m"
+      % (nx, ny, nz, X_MIN, X_MAX, Y_MIN, Y_MAX, z_topo_modelo, Z_BASE))
+print("  nb=%d cells (%.0f m), nbell=%d, dt=%g s, nt=%d, Ricker %g Hz kt=%d"
+      % (par['nb'], par['nb'] * dx_m, par['nbell'], par['dt'], par['nt'],
+         par['f'], par['kt']))
+if WAV_ARG:
+    _wav_hdr = parse_rsf_header(os.path.join(ROOT_DIR, WAV_ARG))
+    assert int(_wav_hdr['n1']) == par['nt'] and abs(_wav_hdr['d1'] - par['dt']) < 1e-9, \
+        "WAV=%s: needs n1=%d and d1=%g (has n1=%d d1=%g)" % \
+        (WAV_ARG, par['nt'], par['dt'], int(_wav_hdr['n1']), _wav_hdr['d1'])
+    print("  CUSTOM WAVELET: %s (FREQ/kt ignored)" % WAV_ARG)
+if VSSCALE != 1:
+    print("  SCALED VS: x%g (model sensitivity)" % VSSCALE)
+if ISO_ARG == 'y':
+    print("  ISOTROPIC SOURCE: same wavelet in σzz, σxx, σyy")
+print("=" * 70)
+
+# --- CFL ---
+vp_max_km = 3.348
+dt_cfl = dx_km / (vp_max_km * np.sqrt(3.0))
+assert par['dt'] < dt_cfl, "dt=%g >= dt_CFL=%g — UNSTABLE" % (par['dt'], dt_cfl)
+print("  CFL ok: dt=%g s < dt_CFL=%.6f s" % (par['dt'], dt_cfl))
+
+# ============================================================================
+# 3. MODEL PREPARATION
+#    (X,Y,Z) m → (Z,X,Y) km, km/s, g/cm³; light smoothing; vacuum restored
+# ============================================================================
+
+def write_local_rsf_header(local_name, bin_filename):
+    bin_abs = os.path.join(MODEL_DIR, bin_filename)
+    if not os.path.exists(bin_abs):
+        print("ERROR: binary '%s' not found!" % bin_abs)
+        sys.exit(1)
+    with open(local_name, 'w') as f:
+        f.write('in="%s"\n' % bin_abs)
+        f.write('data_format="native_float"\nesize=4\ntype="float"\n')
+        f.write('n1=%d\nd1=%g\no1=%g\nlabel1="X"\nunit1="m"\n'
+                % (NX_orig, dx_orig, X_MIN))
+        f.write('n2=%d\nd2=%g\no2=%g\nlabel2="Y"\nunit2="m"\n'
+                % (NY_orig, dy_orig, Y_MIN))
+        f.write('n3=%d\nd3=%g\no3=%g\nlabel3="Z"\nunit3="m"\n'
+                % (NZ_orig, dz_orig, z_topo_modelo))
+
+write_local_rsf_header('lid_input.rsf', 'model3d_id.rsf@')
+write_local_rsf_header('vp_input.rsf',  'model3d_vel.rsf@')
+write_local_rsf_header('vs_input.rsf',  'model3d_vs.rsf@')
+write_local_rsf_header('den_input.rsf', 'model3d_rho.rsf@')
+
+decim_cmd = ''
+if DECIM > 1:
+    decim_cmd = '| window j1=%d j2=%d j3=%d' % (DECIM, DECIM, DECIM)
+
+transp_cmd = '''
+    put d1=%g d2=%g d3=%g o1=%g o2=%g o3=%g
+        label1=X unit1=km label2=Y unit2=km label3=Z unit3=km |
+    transp plane=13 memsize=4096 |
+    transp plane=23 memsize=4096
+    %s |
+    put label1=Z unit1=km label2=X unit2=km label3=Y unit3=km
+        o1=%g d1=%g o2=%g d2=%g o3=%g d3=%g
+    ''' % (dx_orig / 1000.0, dy_orig / 1000.0, dz_orig / 1000.0,
+           ox_km, oy_km, oz_km,
+           decim_cmd,
+           oz_km, dz_km, ox_km, dx_km, oy_km, dy_km)
+
+Flow('lid', 'lid_input.rsf', transp_cmd)
+Flow('vp_model', 'vp_input.rsf', 'scale dscale=0.001 |' + transp_cmd)
+Flow('vs_model', 'vs_input.rsf',
+     'scale dscale=%g |' % (0.001 * VSSCALE) + transp_cmd)
+Flow('den_model', 'den_input.rsf', 'scale dscale=0.001 |' + transp_cmd)
+
+Flow('mask_ar', 'lid', 'mask max=0.5 | dd type=float')
+
+smooth_rect = max(1, int(round(3.0 / dx_m)))
+if smooth_rect > 1:
+    for prop in ['vp', 'vs', 'den']:
+        Flow(prop + '_smooth', prop + '_model',
+             'smooth rect1=%d rect2=%d rect3=%d repeat=2'
+             % (smooth_rect, smooth_rect, smooth_rect))
+else:
+    for prop in ['vp', 'vs', 'den']:
+        Flow(prop + '_smooth', prop + '_model', 'cp')
+
+# Reapply VACUUM where the original ID is 0 (air)
+for prop in ['vp', 'vs', 'den']:
+    Flow(prop + '_final', [prop + '_smooth', 'mask_ar'],
+         'math ar=${SOURCES[1]} output="(1-ar)*input"')
+
+# --- Isotropic elastic tensor (9 components) ---
+Flow('c11', ['den_final', 'vp_final'],
+     'math vp=${SOURCES[1]} output="input*vp*vp"')
+Flow('c22', 'c11', 'cp')
+Flow('c33', 'c11', 'cp')
+Flow('c44', ['den_final', 'vs_final'],
+     'math vs=${SOURCES[1]} output="input*vs*vs"')
+Flow('c55', 'c44', 'cp')
+Flow('c66', 'c44', 'cp')
+Flow('c12', ['c11', 'c44'], 'math c44=${SOURCES[1]} output="input-2*c44"')
+Flow('c13', 'c12', 'cp')
+Flow('c23', 'c12', 'cp')
+Flow('ccc', ['c11', 'c22', 'c33', 'c44', 'c55', 'c66', 'c12', 'c13', 'c23'],
+     'cat axis=4 ${SOURCES[1:9]}')
+
+# ============================================================================
+# 4. WAVELET — Ricker 20 Hz, stress injection (ssou=y)
+# ============================================================================
+# pad n2=3 zeroes components 2 and 3: with ssou=y the operator injects
+# ww[0]→σzz, ww[1]→σxx, ww[2]→σyy ⇒ effective source = UNIAXIAL VERTICAL
+# STRESS (σzz), not isotropic explosion.
+
+if WAV_ARG:
+    # supplied wavelet (1D, n1=nt, d1=dt)
+    Flow('wav_s1', WAV_ARG, 'cp')
+else:
+    Flow('wav_s1', None,
+         'spike n1=%d d1=%g o1=0 k1=%d | ricker1 frequency=%g'
+         % (par['nt'], par['dt'], par['kt'], par['f']))
+if ISO_ARG == 'y':
+    # isotropic source: wavelet replicated into σzz, σxx, σyy (cat on axis 2)
+    Flow('wav_c1', 'wav_s1', 'put n2=1 n3=1 | transp plane=13')
+    Flow('wavelet', ['wav_c1', 'wav_c1', 'wav_c1'],
+         'cat axis=2 ${SOURCES[1:3]}')
+else:
+    Flow('wavelet', 'wav_s1', 'put n2=1 n3=1 | transp plane=13 | pad n2=3')
+
+# ============================================================================
+# 5. GEOMETRY — event source and receivers (../events.json)
+# ============================================================================
+
+with open(EVENTOS_JSON) as f:
+    ev_cfg = json.load(f)
+ev = ev_cfg['events'][EVENT]
+REC_DEPTH = float(ev_cfg.get('rec_depth_m', 2.0))
+SRC_DEPTH = float(ev['src_depth_m'])
+
+def topo_at(x_m, y_m):
+    ix = min(max(int(round((x_m - X_MIN) / dx_orig)), 0), NX_orig - 1)
+    iy = min(max(int(round((y_m - Y_MIN) / dy_orig)), 0), NY_orig - 1)
+    return float(topo_top[ix, iy])
+
+# PLACE=rock (COARSE multi-res models): in the upscaled dirs the
+# topo_L04.rsf@ holds the TOP FACE of the 1st rock cell per column; the
+# nominal point (face+depth) may fall inside an air cell -> push it
+# downward in dx/2 steps until the cell and its 8 trilinear neighbors are
+# rock. Without PLACE=, the nominal position is used (recorded as 'legacy'
+# in geometry_effective.json).
+PLACE = ARGUMENTS.get('PLACE', '')
+_lid_arr = None
+if PLACE == 'rock':
+    _lid_arr = np.fromfile(os.path.join(MODEL_DIR, 'model3d_id.rsf@'),
+                           dtype=np.float32).reshape(
+        (NX_orig, NY_orig, NZ_orig), order='F')
+
+def _in_rock(x_m, y_m, z_m):
+    fx = (x_m - X_MIN) / dx_orig
+    fy = (y_m - Y_MIN) / dy_orig
+    fz = (z_m - z_topo_modelo) / dz_orig
+    if not (0 <= fx <= NX_orig - 1 and 0 <= fy <= NY_orig - 1
+            and 0 <= fz <= NZ_orig - 1):
+        return False
+    for cx in (int(np.floor(fx)), int(np.ceil(fx))):
+        for cy in (int(np.floor(fy)), int(np.ceil(fy))):
+            for cz in (int(np.floor(fz)), int(np.ceil(fz))):
+                if _lid_arr[min(cx, NX_orig - 1), min(cy, NY_orig - 1),
+                            min(cz, NZ_orig - 1)] <= 0.5:
+                    return False
+    return True
+
+def place_z(tag, x_m, y_m, depth_m):
+    """(z_effective, z_nominal, push) of the point at (x,y)."""
+    z_nom = topo_at(x_m, y_m) + depth_m
+    if PLACE != 'rock':
+        return z_nom, z_nom, 0.0
+    z = z_nom
+    steps = 0
+    while not _in_rock(x_m, y_m, z) and steps < 40:
+        z += dx_orig / 2.0
+        steps += 1
+    assert steps < 40, "%s: no rock under (%.1f, %.1f)" % (tag, x_m, y_m)
+    return z, z_nom, z - z_nom
+
+def check_inside(tag, x_m, y_m, z_m):
+    assert X_MIN <= x_m <= X_MAX, "%s: x=%.2f outside [%.0f,%.0f]" % (tag, x_m, X_MIN, X_MAX)
+    assert Y_MIN <= y_m <= Y_MAX, "%s: y=%.2f outside [%.0f,%.0f]" % (tag, y_m, Y_MIN, Y_MAX)
+    assert z_topo_modelo <= z_m <= Z_BASE, "%s: z=%.2f outside [%.0f,%.0f]" % (tag, z_m, z_topo_modelo, Z_BASE)
+
+sx_m, sy_m = ev['source_xy_m']
+sz_m, sz_nom, s_push = place_z('source', sx_m, sy_m, SRC_DEPTH)
+check_inside('source', sx_m, sy_m, sz_m)
+bell_m = par['nbell'] * dx_m
+bell_crosses = bool(sz_m - topo_at(sx_m, sy_m) < bell_m)
+print("\n  SOURCE E%s: x=%.2f, y=%.2f, z=%.2f m (topo L04 = %.2f + %.2f%s)%s"
+      % (EVENT, sx_m, sy_m, sz_m, topo_at(sx_m, sy_m), SRC_DEPTH,
+         (", push %.1f" % s_push) if s_push else "",
+         "  << BELL CROSSES THE SURFACE (nbell=%d x %g m)"
+         % (par['nbell'], dx_m) if bell_crosses else ""))
+
+Flow('source', None, 'spike n1=3 nsp=3 k1=1,2,3 mag=%g,%g,%g'
+     % (sx_m / 1000.0, sy_m / 1000.0, sz_m / 1000.0))
+
+geometry = {'event': EVENT, 'res_m': RESOLUTION, 'nb_cells': par['nb'],
+            'place': PLACE or 'legacy',
+            'bell_crosses_surface': bell_crosses,
+            'source': {'x_m': sx_m, 'y_m': sy_m, 'z_m': sz_m,
+                       'z_nominal_m': sz_nom, 'pushed_m': round(s_push, 2),
+                       'topo_m': topo_at(sx_m, sy_m),
+                       'src_depth_m': SRC_DEPTH},
+            'receivers': []}
+
+print("  RECEIVERS: %d (event baseline order)" % len(ev['receivers_xy_m']))
+recs = []
+for i, (rx_m, ry_m) in enumerate(ev['receivers_xy_m']):
+    rz_m, rz_nom, r_push = place_z('R%02d' % i, rx_m, ry_m, REC_DEPTH)
+    check_inside('R%02d' % i, rx_m, ry_m, rz_m)
+    dist = float(np.sqrt((rx_m - sx_m) ** 2 + (ry_m - sy_m) ** 2 +
+                         (rz_m - sz_m) ** 2))
+    print("    R%02d: x=%.2f, y=%.2f, z=%.2f m (topo=%.2f, dist 3D=%.1f m)%s"
+          % (i, rx_m, ry_m, rz_m, topo_at(rx_m, ry_m), dist,
+             ("  push %.1f m" % r_push) if r_push else ""))
+    name = 'rec_%03d' % i
+    Flow(name, None, 'spike n1=3 nsp=3 k1=1,2,3 mag=%g,%g,%g'
+         % (rx_m / 1000.0, ry_m / 1000.0, rz_m / 1000.0))
+    recs.append(name)
+    geometry['receivers'].append(
+        {'idx': i, 'x_m': rx_m, 'y_m': ry_m, 'z_m': rz_m,
+         'z_nominal_m': rz_nom, 'pushed_m': round(r_push, 2),
+         'topo_m': topo_at(rx_m, ry_m), 'dist3d_m': round(dist, 2)})
+
+Flow('receivers', recs, 'cat axis=2 ${SOURCES[1:%d]}' % len(recs))
+
+with open(os.path.join(ROOT_DIR, 'geometry_effective.json'), 'w') as f:
+    json.dump(geometry, f, indent=2)
+
+# ============================================================================
+# 6. SIMULATION — sfewefd3d_vac
+# ============================================================================
+
+ewefd3d_vac_bin = shutil.which('sfewefd3d_vac')
+if ewefd3d_vac_bin is None:
+    _candidate = os.path.join(os.environ.get('RSFROOT', '/opt/madagascar'),
+                              'bin', 'sfewefd3d_vac')
+    if os.path.isfile(_candidate):
+        ewefd3d_vac_bin = _candidate
+    else:
+        print('ERROR: sfewefd3d_vac not found.')
+        sys.exit(1)
+
+Flow(['rec_model', 'wfl_model'],
+     ['wavelet', 'den_final', 'receivers', 'source', 'ccc'],
+     '''
+     %(bin)s
+     den=${SOURCES[1]}
+     rec=${SOURCES[2]}
+     sou=${SOURCES[3]}
+     ccc=${SOURCES[4]}
+     wfl=${TARGETS[1]}
+     dabc=y snap=y verb=y
+     jsnap=%(jsnap)d jdata=%(jdata)d
+     nb=%(nb)d nbell=%(nbell)d ssou=y
+     rhomin=0.01
+     ''' % dict(par, bin=ewefd3d_vac_bin))
+
+# --- Timer persisted to sim_time.json ---
+_sim_t0 = [None]
+
+def _sim_start(target, source, env):
+    _sim_t0[0] = time.time()
+    print("\n  SIMULATION STARTED: %s"
+          % datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S'))
+
+def _sim_end(target, source, env):
+    elapsed = time.time() - _sim_t0[0] if _sim_t0[0] else 0
+    info = dict(event=EVENT, res_m=RESOLUTION, nx=nx, ny=ny, nz=nz,
+                nb=par['nb'], nt=par['nt'], dt=par['dt'],
+                elapsed_s=round(elapsed, 1),
+                finished=datetime.datetime.now().isoformat(timespec='seconds'))
+    with open(os.path.join(ROOT_DIR, 'sim_time.json'), 'w') as f:
+        json.dump(info, f, indent=2)
+    print("\n  SIMULATION FINISHED in %.0f s (%.2f h)" % (elapsed, elapsed / 3600))
+
+AddPreAction('rec_model.rsf', Action(_sim_start))
+AddPostAction('rec_model.rsf', Action(_sim_end))
+
+End()

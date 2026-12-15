@@ -1,0 +1,51 @@
+{
+  "_comment": "LOAO on 26 reference stations; factor = exp|ln(pred/obs)|; site law ln s ~ ln d + ln(m/153); USBM ln PPV ~ ln SD; A flagged (source in-sample).",
+  "areas": {
+    "A": {
+      "n_treino": 19,
+      "n_teste": 7,
+      "usbm": 1.64,
+      "elast": 1.63,
+      "visco": 2.14
+    },
+    "B": {
+      "n_treino": 19,
+      "n_teste": 7,
+      "usbm": 2.02,
+      "elast": 1.75,
+      "visco": 1.79
+    },
+    "C": {
+      "n_treino": 20,
+      "n_teste": 6,
+      "usbm": 1.49,
+      "elast": 2.39,
+      "visco": 2.77
+    },
+    "D": {
+      "n_treino": 20,
+      "n_teste": 6,
+      "usbm": 1.98,
+      "elast": 3.97,
+      "visco": 4.49
+    }
+  },
+  "pooled_bd": {
+    "usbm": 1.9,
+    "elast": 2.2,
+    "visco": 2.51,
+    "n": 19
+  },
+  "sign_bd": {
+    "elast": {
+      "usbm_ganha": 13,
+      "n": 19,
+      "p": 0.17
+    },
+    "visco": {
+      "usbm_ganha": 13,
+      "n": 19,
+      "p": 0.17
+    }
+  }
+}

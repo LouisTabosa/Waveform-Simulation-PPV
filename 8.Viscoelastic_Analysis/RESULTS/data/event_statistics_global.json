@@ -1,0 +1,748 @@
+{
+ "_doc": "\npaired comparisons with the event as the unit (global calibration)\n\nRecords of one blast, and of one seismograph, are not independent. For\neach paired comparison (A against B on the same station-event pairs) this\nscript reports side by side:\n  1. wins of A in n pairs and the two-sided sign test (descriptive);\n  2. median of the paired difference (dex of error, or correlation);\n  3. EVENT level: median difference within each event; exact sign test\n     and Wilcoxon over the events (the independent units);\n  4. cluster bootstrap by event (10 000 resamples of events with\n     replacement, with all their pairs): 95 % CI of the median paired\n     difference and fraction of resamples with A better;\n  5. two-way bootstrap, event x station (physical seismograph, by serial\n     number), the \"pigeonhole\" bootstrap of Owen (2007): events and\n     stations resampled independently; a pair enters with weight\n     (draws of its event) x (draws of its station).\n\nErrors per pair come from the modules that produce the published\npredictions: dataset_metrics, resolution_factorial and residual_learner.\n",
+ "n_boot": 10000,
+ "seed": 20261202,
+ "comparacoes": {
+  "corr V: visco > elast": {
+   "n_pares": 77,
+   "a_ganha": 61,
+   "n_sem_empate": 77,
+   "p_sinal_pares": 2.4176312825015983e-07,
+   "mediana_dif": 0.068,
+   "unidade": "corr",
+   "portao": {
+    "publicado": [
+     61,
+     77
+    ],
+    "ok": true
+   },
+   "evento": {
+    "n_eventos": 14,
+    "a_ganha": 12,
+    "n_sem_empate": 14,
+    "p_sinal": 0.012939453125,
+    "p_wilcoxon": 0.0107421875,
+    "mediana_das_medianas": 0.08799999999999998,
+    "por_evento": {
+     "1911_F05": -0.054,
+     "1911_F06": 0.086,
+     "1911_F07": 0.09,
+     "1911_F08": 0.158,
+     "1911_F09": 0.177,
+     "1911_F10": 0.232,
+     "2": 0.005,
+     "2023_F1": 0.17,
+     "2023_F2": -0.105,
+     "2023_F3": 0.174,
+     "2023_F4": 0.0115,
+     "2023_F5": 0.102,
+     "2023_F6": 0.0195,
+     "2023_F8": 0.055
+    }
+   },
+   "boot_evento": {
+    "ic95": [
+     0.030999999999999972,
+     0.13699999999999998
+    ],
+    "frac_A_melhor": 1.0
+   },
+   "boot_evento_estacao": {
+    "n_estacoes": 9,
+    "n_validas": 10000,
+    "ic95": [
+     0.02800000000000001,
+     0.174
+    ],
+    "frac_A_melhor": 0.9995
+   }
+  },
+  "LOAO PPV: visco < elast (B–D)": {
+   "n_pares": 70,
+   "a_ganha": 53,
+   "n_sem_empate": 70,
+   "p_sinal_pares": 1.919969240032143e-05,
+   "mediana_dif": 0.18993873374706238,
+   "unidade": "dex",
+   "fator_mediano_A_sobre_B": 0.6457453183927775,
+   "portao": {
+    "publicado": [
+     53,
+     70
+    ],
+    "ok": true
+   },
+   "evento": {
+    "n_eventos": 13,
+    "a_ganha": 12,
+    "n_sem_empate": 13,
+    "p_sinal": 0.00341796875,
+    "p_wilcoxon": 0.000732421875,
+    "mediana_das_medianas": 0.17732594772418475,
+    "por_evento": {
+     "1911_F05": 0.1773,
+     "1911_F06": 0.198,
+     "1911_F07": 0.136,
+     "1911_F08": 0.2456,
+     "1911_F09": 0.1991,
+     "1911_F10": 0.109,
+     "2023_F1": 0.7363,
+     "2023_F2": 0.1957,
+     "2023_F3": 0.5062,
+     "2023_F4": 0.15,
+     "2023_F5": 0.0394,
+     "2023_F6": -0.0397,
+     "2023_F8": 0.0686
+    }
+   },
+   "boot_evento": {
+    "ic95": [
+     0.13596994123052722,
+     0.24287641230680235
+    ],
+    "frac_A_melhor": 1.0,
+    "ic95_fator_A_sobre_B": [
+     0.5716412861634504,
+     0.7311896894723187
+    ]
+   },
+   "boot_evento_estacao": {
+    "n_estacoes": 9,
+    "n_validas": 10000,
+    "ic95": [
+     0.057343662958018904,
+     0.26518964347545726
+    ],
+    "frac_A_melhor": 0.9824,
+    "ic95_fator_A_sobre_B": [
+     0.5430131620262256,
+     0.8763071133200936
+    ]
+   }
+  },
+  "LOAO PPV: visco < elast, far": {
+   "n_pares": 59,
+   "a_ganha": 46,
+   "n_sem_empate": 59,
+   "p_sinal_pares": 1.9167786796225883e-05,
+   "mediana_dif": 0.19795105882579966,
+   "unidade": "dex",
+   "fator_mediano_A_sobre_B": 0.6339411468318406,
+   "portao": {
+    "publicado": [
+     46,
+     59
+    ],
+    "ok": true
+   },
+   "evento": {
+    "n_eventos": 13,
+    "a_ganha": 13,
+    "n_sem_empate": 13,
+    "p_sinal": 0.000244140625,
+    "p_wilcoxon": 0.000244140625,
+    "mediana_das_medianas": 0.19325589228283646,
+    "por_evento": {
+     "1911_F05": 0.1773,
+     "1911_F06": 0.198,
+     "1911_F07": 0.136,
+     "1911_F08": 0.2492,
+     "1911_F09": 0.2399,
+     "1911_F10": 0.1518,
+     "2023_F1": 0.8715,
+     "2023_F2": 0.2378,
+     "2023_F3": 0.5062,
+     "2023_F4": 0.1779,
+     "2023_F5": 0.1933,
+     "2023_F6": 0.1582,
+     "2023_F8": 0.0686
+    }
+   },
+   "boot_evento": {
+    "ic95": [
+     0.1582137074103327,
+     0.25378286705631414
+    ],
+    "frac_A_melhor": 1.0,
+    "ic95_fator_A_sobre_B": [
+     0.5574643931141218,
+     0.6946823945055592
+    ]
+   },
+   "boot_evento_estacao": {
+    "n_estacoes": 9,
+    "n_validas": 10000,
+    "ic95": [
+     0.08713546998734234,
+     0.3456162550342784
+    ],
+    "frac_A_melhor": 0.99,
+    "ic95_fator_A_sobre_B": [
+     0.451215224674295,
+     0.8182095232676428
+    ]
+   }
+  },
+  "LOAO PPV: USBM < visco (B–D)": {
+   "n_pares": 70,
+   "a_ganha": 50,
+   "n_sem_empate": 70,
+   "p_sinal_pares": 0.00044028500651396835,
+   "mediana_dif": 0.2894970465443991,
+   "unidade": "dex",
+   "fator_mediano_A_sobre_B": 0.513455669288907,
+   "portao": {
+    "publicado": [
+     50,
+     70
+    ],
+    "ok": true
+   },
+   "evento": {
+    "n_eventos": 13,
+    "a_ganha": 9,
+    "n_sem_empate": 13,
+    "p_sinal": 0.266845703125,
+    "p_wilcoxon": 0.09423828125,
+    "mediana_das_medianas": 0.20886324523095504,
+    "por_evento": {
+     "1911_F05": -0.8397,
+     "1911_F06": 0.1695,
+     "1911_F07": -0.0085,
+     "1911_F08": 0.4581,
+     "1911_F09": -0.1409,
+     "1911_F10": 0.3649,
+     "2023_F1": -0.1132,
+     "2023_F2": 0.3257,
+     "2023_F3": 0.2089,
+     "2023_F4": 0.0411,
+     "2023_F5": 0.7068,
+     "2023_F6": 0.6472,
+     "2023_F8": 0.4459
+    }
+   },
+   "boot_evento": {
+    "ic95": [
+     0.0883472545343989,
+     0.47973626892036875
+    ],
+    "frac_A_melhor": 0.9971,
+    "ic95_fator_A_sobre_B": [
+     0.331332266312183,
+     0.8159297068474862
+    ]
+   },
+   "boot_evento_estacao": {
+    "n_estacoes": 9,
+    "n_validas": 10000,
+    "ic95": [
+     -0.0011384402714613717,
+     0.5394022490101325
+    ],
+    "frac_A_melhor": 0.9696,
+    "ic95_fator_A_sobre_B": [
+     0.28880037378405266,
+     1.0026247943549957
+    ]
+   }
+  },
+  "LOAO PPV: USBM < visco, near": {
+   "n_pares": 11,
+   "a_ganha": 8,
+   "n_sem_empate": 11,
+   "p_sinal_pares": 0.2265625,
+   "mediana_dif": 0.17641182809304284,
+   "unidade": "dex",
+   "fator_mediano_A_sobre_B": 0.666174756579836,
+   "portao": {
+    "publicado": [
+     8,
+     11
+    ],
+    "ok": true
+   },
+   "evento": {
+    "n_eventos": 9,
+    "a_ganha": 7,
+    "n_sem_empate": 9,
+    "p_sinal": 0.1796875,
+    "p_wilcoxon": 0.1640625,
+    "mediana_das_medianas": 0.17641182809304284,
+    "por_evento": {
+     "1911_F08": 0.0364,
+     "1911_F09": -0.6602,
+     "1911_F10": 0.1764,
+     "2023_F1": -0.1132,
+     "2023_F2": 0.3109,
+     "2023_F4": 0.0411,
+     "2023_F5": 0.6612,
+     "2023_F6": 0.698,
+     "2023_F8": 0.4858
+    }
+   },
+   "boot_evento": {
+    "ic95": [
+     -0.02374003166017377,
+     0.5394022490101325
+    ],
+    "frac_A_melhor": 0.9651,
+    "ic95_fator_A_sobre_B": [
+     0.28880037378405266,
+     1.0561850883749988
+    ]
+   },
+   "boot_evento_estacao": {
+    "n_estacoes": 2,
+    "n_validas": 9999,
+    "ic95": [
+     -0.6601724548769053,
+     0.6611695434624006
+    ],
+    "frac_A_melhor": 0.8640864086408641,
+    "ic95_fator_A_sobre_B": [
+     0.21818779660400103,
+     4.572697317334975
+    ]
+   }
+  },
+  "LOAO PPV: L25dx25 < USBM, near": {
+   "n_pares": 11,
+   "a_ganha": 5,
+   "n_sem_empate": 11,
+   "p_sinal_pares": 1.0,
+   "mediana_dif": -0.027063064371632584,
+   "unidade": "dex",
+   "fator_mediano_A_sobre_B": 1.064297554803357,
+   "portao": {
+    "publicado": [
+     5,
+     11
+    ],
+    "ok": true
+   },
+   "evento": {
+    "n_eventos": 9,
+    "a_ganha": 4,
+    "n_sem_empate": 9,
+    "p_sinal": 1.0,
+    "p_wilcoxon": 0.91015625,
+    "mediana_das_medianas": -0.027063064371632584,
+    "por_evento": {
+     "1911_F08": -0.0271,
+     "1911_F09": 0.6657,
+     "1911_F10": -0.1852,
+     "2023_F1": 0.1354,
+     "2023_F2": 0.1928,
+     "2023_F4": 0.033,
+     "2023_F5": -0.5903,
+     "2023_F6": -0.4394,
+     "2023_F8": -0.0586
+    }
+   },
+   "boot_evento": {
+    "ic95": [
+     -0.1851644632941108,
+     0.13542378029779573
+    ],
+    "frac_A_melhor": 0.3217,
+    "ic95_fator_A_sobre_B": [
+     0.7321097989158153,
+     1.5316673801075502
+    ]
+   },
+   "boot_evento_estacao": {
+    "n_estacoes": 2,
+    "n_validas": 9999,
+    "ic95": [
+     -0.43936151118980904,
+     0.13542378029779573
+    ],
+    "frac_A_melhor": 0.30663066306630665,
+    "ic95_fator_A_sobre_B": [
+     0.7321097989158153,
+     2.7501824807160395
+    ]
+   }
+  },
+  "LOAO PPV: L25dx25 < USBM, far": {
+   "n_pares": 59,
+   "a_ganha": 21,
+   "n_sem_empate": 59,
+   "p_sinal_pares": 0.036343179957053884,
+   "mediana_dif": -0.17786012827501485,
+   "unidade": "dex",
+   "fator_mediano_A_sobre_B": 1.5061219165778374,
+   "portao": {
+    "publicado": [
+     21,
+     59
+    ],
+    "ok": true
+   },
+   "evento": {
+    "n_eventos": 13,
+    "a_ganha": 3,
+    "n_sem_empate": 13,
+    "p_sinal": 0.09228515625,
+    "p_wilcoxon": 0.080322265625,
+    "mediana_das_medianas": -0.17786012827501485,
+    "por_evento": {
+     "1911_F05": 0.7546,
+     "1911_F06": -0.1614,
+     "1911_F07": 0.0418,
+     "1911_F08": -0.4161,
+     "1911_F09": 0.0816,
+     "1911_F10": -0.3307,
+     "2023_F1": -0.3056,
+     "2023_F2": -0.4384,
+     "2023_F3": -0.416,
+     "2023_F4": -0.0065,
+     "2023_F5": -0.1779,
+     "2023_F6": -0.0177,
+     "2023_F8": -0.573
+    }
+   },
+   "boot_evento": {
+    "ic95": [
+     -0.40622142583077636,
+     -0.017741907945243076
+    ],
+    "frac_A_melhor": 0.002,
+    "ic95_fator_A_sobre_B": [
+     1.0416981861390826,
+     2.5481290896963875
+    ]
+   },
+   "boot_evento_estacao": {
+    "n_estacoes": 9,
+    "n_validas": 10000,
+    "ic95": [
+     -0.42605081991178795,
+     0.04155637225685627
+    ],
+    "frac_A_melhor": 0.1133,
+    "ic95_fator_A_sobre_B": [
+     0.9087483341326978,
+     2.667170751038071
+    ]
+   }
+  },
+  "Hybrid: peak < scale": {
+   "n_pares": 70,
+   "a_ganha": 59,
+   "n_sem_empate": 70,
+   "p_sinal_pares": 4.466174729063311e-09,
+   "mediana_dif": 0.29870418285087846,
+   "unidade": "dex",
+   "fator_mediano_A_sobre_B": 0.5026848738016988,
+   "portao": {
+    "publicado": [
+     59,
+     70
+    ],
+    "ok": true
+   },
+   "evento": {
+    "n_eventos": 13,
+    "a_ganha": 10,
+    "n_sem_empate": 13,
+    "p_sinal": 0.09228515625,
+    "p_wilcoxon": 0.080322265625,
+    "mediana_das_medianas": 0.23705639321900213,
+    "por_evento": {
+     "1911_F05": -0.4499,
+     "1911_F06": 0.3229,
+     "1911_F07": 0.0198,
+     "1911_F08": 0.5569,
+     "1911_F09": -0.0148,
+     "1911_F10": 0.5651,
+     "2023_F1": -0.5576,
+     "2023_F2": 0.4713,
+     "2023_F3": 0.1362,
+     "2023_F4": 0.1854,
+     "2023_F5": 0.4668,
+     "2023_F6": 0.4806,
+     "2023_F8": 0.2371
+    }
+   },
+   "boot_evento": {
+    "ic95": [
+     0.20376450261755852,
+     0.4309531099785715
+    ],
+    "frac_A_melhor": 0.9996,
+    "ic95_fator_A_sobre_B": [
+     0.37072074569735286,
+     0.6255117863241237
+    ]
+   },
+   "boot_evento_estacao": {
+    "n_estacoes": 9,
+    "n_validas": 10000,
+    "ic95": [
+     0.1258839139828935,
+     0.47451392873936116
+    ],
+    "frac_A_melhor": 0.9981,
+    "ic95_fator_A_sobre_B": [
+     0.33534054919990747,
+     0.7483695114018543
+    ]
+   }
+  },
+  "Hybrid: peak < USBM": {
+   "n_pares": 70,
+   "a_ganha": 38,
+   "n_sem_empate": 70,
+   "p_sinal_pares": 0.5504125118224712,
+   "mediana_dif": 0.023025189145627394,
+   "unidade": "dex",
+   "fator_mediano_A_sobre_B": 0.9483634564818166,
+   "portao": {
+    "publicado": [
+     38,
+     70
+    ],
+    "ok": true
+   },
+   "evento": {
+    "n_eventos": 13,
+    "a_ganha": 8,
+    "n_sem_empate": 13,
+    "p_sinal": 0.5810546875,
+    "p_wilcoxon": 1.0,
+    "mediana_das_medianas": 0.06603674370557594,
+    "por_evento": {
+     "1911_F05": 0.3898,
+     "1911_F06": 0.1001,
+     "1911_F07": 0.066,
+     "1911_F08": 0.0989,
+     "1911_F09": 0.1262,
+     "1911_F10": 0.1965,
+     "2023_F1": -0.5309,
+     "2023_F2": 0.058,
+     "2023_F3": -0.0794,
+     "2023_F4": 0.1208,
+     "2023_F5": -0.2291,
+     "2023_F6": -0.1612,
+     "2023_F8": -0.2286
+    }
+   },
+   "boot_evento": {
+    "ic95": [
+     -0.1526484967136505,
+     0.10330188015038547
+    ],
+    "frac_A_melhor": 0.6871,
+    "ic95_fator_A_sobre_B": [
+     0.7883119677490724,
+     1.4211780679778485
+    ]
+   },
+   "boot_evento_estacao": {
+    "n_estacoes": 9,
+    "n_validas": 10000,
+    "ic95": [
+     -0.17061735833893962,
+     0.12085420414334783
+    ],
+    "frac_A_melhor": 0.6406,
+    "ic95_fator_A_sobre_B": [
+     0.7570870120508686,
+     1.4812124656242052
+    ]
+   }
+  },
+  "Hybrid: peak < law d,m": {
+   "n_pares": 70,
+   "a_ganha": 34,
+   "n_sem_empate": 70,
+   "p_sinal_pares": 0.9049745264594623,
+   "mediana_dif": -0.007404745251775924,
+   "unidade": "dex",
+   "fator_mediano_A_sobre_B": 1.0171962378605426,
+   "portao": {
+    "publicado": [
+     34,
+     70
+    ],
+    "ok": true
+   },
+   "evento": {
+    "n_eventos": 13,
+    "a_ganha": 8,
+    "n_sem_empate": 13,
+    "p_sinal": 0.5810546875,
+    "p_wilcoxon": 0.946044921875,
+    "mediana_das_medianas": 0.022280540545173505,
+    "por_evento": {
+     "1911_F05": 0.3962,
+     "1911_F06": 0.083,
+     "1911_F07": 0.0223,
+     "1911_F08": 0.0752,
+     "1911_F09": 0.097,
+     "1911_F10": 0.1928,
+     "2023_F1": -0.6887,
+     "2023_F2": 0.0052,
+     "2023_F3": -0.1404,
+     "2023_F4": 0.0703,
+     "2023_F5": -0.2408,
+     "2023_F6": -0.163,
+     "2023_F8": -0.0895
+    }
+   },
+   "boot_evento": {
+    "ic95": [
+     -0.0900527979110389,
+     0.0691077232600974
+    ],
+    "frac_A_melhor": 0.4323,
+    "ic95_fator_A_sobre_B": [
+     0.8528885356234996,
+     1.230418345749122
+    ]
+   },
+   "boot_evento_estacao": {
+    "n_estacoes": 9,
+    "n_validas": 10000,
+    "ic95": [
+     -0.11734832132186762,
+     0.08295784381443344
+    ],
+    "frac_A_melhor": 0.4382,
+    "ic95_fator_A_sobre_B": [
+     0.8261181354894508,
+     1.3102323597820589
+    ]
+   }
+  },
+  "Hybrid: learner < scale": {
+   "n_pares": 70,
+   "a_ganha": 54,
+   "n_sem_empate": 70,
+   "p_sinal_pares": 5.85395552938811e-06,
+   "mediana_dif": 0.298241736204346,
+   "unidade": "dex",
+   "fator_mediano_A_sobre_B": 0.5032204291788943,
+   "portao": {
+    "publicado": [
+     54,
+     70
+    ],
+    "ok": true
+   },
+   "evento": {
+    "n_eventos": 13,
+    "a_ganha": 10,
+    "n_sem_empate": 13,
+    "p_sinal": 0.09228515625,
+    "p_wilcoxon": 0.10986328125,
+    "mediana_das_medianas": 0.23966502366777337,
+    "por_evento": {
+     "1911_F05": -0.6011,
+     "1911_F06": 0.2397,
+     "1911_F07": 0.1635,
+     "1911_F08": 0.4642,
+     "1911_F09": -0.0371,
+     "1911_F10": 0.2976,
+     "2023_F1": -0.5753,
+     "2023_F2": 0.4709,
+     "2023_F3": 0.1428,
+     "2023_F4": 0.0737,
+     "2023_F5": 0.6013,
+     "2023_F6": 0.5635,
+     "2023_F8": 0.6128
+    }
+   },
+   "boot_evento": {
+    "ic95": [
+     0.1429496814461398,
+     0.4675378898043374
+    ],
+    "frac_A_melhor": 0.9982,
+    "ic95_fator_A_sobre_B": [
+     0.34077059314387076,
+     0.7195323401714204
+    ]
+   },
+   "boot_evento_estacao": {
+    "n_estacoes": 9,
+    "n_validas": 10000,
+    "ic95": [
+     0.07039610430275312,
+     0.5169039323710521
+    ],
+    "frac_A_melhor": 0.9938,
+    "ic95_fator_A_sobre_B": [
+     0.3041557755676523,
+     0.8503620998619354
+    ]
+   }
+  },
+  "Hybrid: learner < USBM": {
+   "n_pares": 70,
+   "a_ganha": 40,
+   "n_sem_empate": 70,
+   "p_sinal_pares": 0.2819789217936561,
+   "mediana_dif": 0.03696548484786208,
+   "unidade": "dex",
+   "fator_mediano_A_sobre_B": 0.9184055830172709,
+   "portao": {
+    "publicado": [
+     40,
+     70
+    ],
+    "ok": true
+   },
+   "evento": {
+    "n_eventos": 13,
+    "a_ganha": 8,
+    "n_sem_empate": 13,
+    "p_sinal": 0.5810546875,
+    "p_wilcoxon": 0.339599609375,
+    "mediana_das_medianas": 0.048171238217127155,
+    "por_evento": {
+     "1911_F05": 0.2386,
+     "1911_F06": 0.0698,
+     "1911_F07": 0.1479,
+     "1911_F08": 0.0589,
+     "1911_F09": 0.111,
+     "1911_F10": -0.0144,
+     "2023_F1": -0.7055,
+     "2023_F2": 0.0482,
+     "2023_F3": -0.0728,
+     "2023_F4": 0.0041,
+     "2023_F5": -0.0338,
+     "2023_F6": -0.0561,
+     "2023_F8": 0.1229
+    }
+   },
+   "boot_evento": {
+    "ic95": [
+     -0.015510671792340197,
+     0.08078685128796637
+    ],
+    "frac_A_melhor": 0.9,
+    "ic95_fator_A_sobre_B": [
+     0.8302581524637722,
+     1.0363600702935778
+    ]
+   },
+   "boot_evento_estacao": {
+    "n_estacoes": 9,
+    "n_validas": 10000,
+    "ic95": [
+     -0.09563770398318376,
+     0.10012532056158327
+    ],
+    "frac_A_melhor": 0.7835,
+    "ic95_fator_A_sobre_B": [
+     0.7940990554381625,
+     1.24634335911952
+    ]
+   }
+  }
+ },
+ "portao_ok": true
+}

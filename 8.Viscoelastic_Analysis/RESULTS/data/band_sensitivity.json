@@ -1,0 +1,251 @@
+{
+ "_doc": "\nband-limited versus broadband PPV\n\nPer record (77 station-event pairs), over the whole field segment:\n  - fraction of the peak that survives the 2-40 Hz band, per component\n    (V, L, T), on the largest component and on the PVS;\n  - zero-crossing frequency of the peak (fzc) of the largest component,\n    broadband and in the band;\n  - check against the curve of ABNT NBR 9653:2018 (15 mm/s at 4 Hz to\n    20 mm/s at 15 Hz; 20 to 50 mm/s from 15 to 40 Hz; 50 mm/s above),\n    with (PPV, fzc) of the largest component, broadband and in the band:\n    ratio PPV/limit and number of records above the limit;\n  - held-out error (LOAO, B-D) of the USBM law and of the viscoelastic\n    model when the target is the broadband PPV (the law is refitted on it;\n    the physics does not change).\nDistance ranges: 0-100, 100-300 and 300-800 m.\n\nGate: the vertical component reproduces heldout_baseline.json.\n",
+ "portao_ok": true,
+ "sobrevivencia": {
+  "V": {
+   "global_": {
+    "n": 77,
+    "med": 0.969,
+    "minimo": 0.386,
+    "p10": 0.879
+   },
+   "faixas": {
+    "0-100": {
+     "n": 13,
+     "med": 0.938,
+     "minimo": 0.386,
+     "p10": 0.467
+    },
+    "100-300": {
+     "n": 32,
+     "med": 0.97,
+     "minimo": 0.739,
+     "p10": 0.918
+    },
+    "300-800": {
+     "n": 32,
+     "med": 0.973,
+     "minimo": 0.787,
+     "p10": 0.921
+    }
+   }
+  },
+  "Lg": {
+   "global_": {
+    "n": 77,
+    "med": 0.921,
+    "minimo": 0.299,
+    "p10": 0.676
+   },
+   "faixas": {
+    "0-100": {
+     "n": 13,
+     "med": 0.747,
+     "minimo": 0.299,
+     "p10": 0.404
+    },
+    "100-300": {
+     "n": 32,
+     "med": 0.921,
+     "minimo": 0.554,
+     "p10": 0.779
+    },
+    "300-800": {
+     "n": 32,
+     "med": 0.945,
+     "minimo": 0.769,
+     "p10": 0.871
+    }
+   }
+  },
+  "Tr": {
+   "global_": {
+    "n": 77,
+    "med": 0.943,
+    "minimo": 0.319,
+    "p10": 0.556
+   },
+   "faixas": {
+    "0-100": {
+     "n": 13,
+     "med": 0.551,
+     "minimo": 0.319,
+     "p10": 0.352
+    },
+    "100-300": {
+     "n": 32,
+     "med": 0.951,
+     "minimo": 0.532,
+     "p10": 0.804
+    },
+    "300-800": {
+     "n": 32,
+     "med": 0.953,
+     "minimo": 0.757,
+     "p10": 0.88
+    }
+   }
+  },
+  "max": {
+   "global_": {
+    "n": 77,
+    "med": 0.963,
+    "minimo": 0.299,
+    "p10": 0.749
+   },
+   "faixas": {
+    "0-100": {
+     "n": 13,
+     "med": 0.791,
+     "minimo": 0.299,
+     "p10": 0.334
+    },
+    "100-300": {
+     "n": 32,
+     "med": 0.957,
+     "minimo": 0.554,
+     "p10": 0.768
+    },
+    "300-800": {
+     "n": 32,
+     "med": 0.975,
+     "minimo": 0.834,
+     "p10": 0.892
+    }
+   }
+  },
+  "PVS": {
+   "global_": {
+    "n": 77,
+    "med": 0.954,
+    "minimo": 0.319,
+    "p10": 0.746
+   },
+   "faixas": {
+    "0-100": {
+     "n": 13,
+     "med": 0.837,
+     "minimo": 0.319,
+     "p10": 0.367
+    },
+    "100-300": {
+     "n": 32,
+     "med": 0.946,
+     "minimo": 0.544,
+     "p10": 0.781
+    },
+    "300-800": {
+     "n": 32,
+     "med": 0.974,
+     "minimo": 0.834,
+     "p10": 0.908
+    }
+   }
+  }
+ },
+ "nbr9653": {
+  "acima_larga": 3,
+  "acima_banda": 1,
+  "razao_max_larga": 4.701,
+  "razao_max_banda": 2.425,
+  "faixas": {
+   "0-100": {
+    "razao_med_larga": 0.627,
+    "razao_med_banda": 0.544
+   },
+   "100-300": {
+    "razao_med_larga": 0.077,
+    "razao_med_banda": 0.076
+   },
+   "300-800": {
+    "razao_med_larga": 0.042,
+    "razao_med_banda": 0.039
+   }
+  },
+  "comp_max_larga": {
+   "V": 54,
+   "Lg": 14,
+   "Tr": 9
+  },
+  "fzc_larga_med": 11.98,
+  "fzc_banda_med": 12.73
+ },
+ "loao_alvo": {
+  "ppv_janela": {
+   "usbm": {
+    "fator_bd": 1.75,
+    "vies_bd_dex": 0.021,
+    "near": {
+     "med": 0.251,
+     "factor": 1.78,
+     "n": 11,
+     "med_signed": -0.199,
+     "frac_over": 0.45
+    },
+    "far": {
+     "med": 0.242,
+     "factor": 1.75,
+     "n": 59,
+     "med_signed": 0.025,
+     "frac_over": 0.54
+    }
+   },
+   "visco": {
+    "fator_bd": 2.78,
+    "vies_bd_dex": -0.439,
+    "near": {
+     "med": 0.428,
+     "factor": 2.68,
+     "n": 11,
+     "med_signed": -0.428,
+     "frac_over": 0.09
+    },
+    "far": {
+     "med": 0.447,
+     "factor": 2.8,
+     "n": 59,
+     "med_signed": -0.441,
+     "frac_over": 0.05
+    }
+   }
+  },
+  "l_V": {
+   "usbm": {
+    "fator_bd": 1.94,
+    "vies_bd_dex": 0.031,
+    "near": {
+     "med": 0.322,
+     "factor": 2.1,
+     "n": 11,
+     "med_signed": -0.133,
+     "frac_over": 0.45
+    },
+    "far": {
+     "med": 0.249,
+     "factor": 1.78,
+     "n": 59,
+     "med_signed": 0.035,
+     "frac_over": 0.54
+    }
+   },
+   "visco": {
+    "fator_bd": 3.02,
+    "vies_bd_dex": -0.48,
+    "near": {
+     "med": 0.51,
+     "factor": 3.23,
+     "n": 11,
+     "med_signed": -0.51,
+     "frac_over": 0.0
+    },
+    "far": {
+     "med": 0.479,
+     "factor": 3.02,
+     "n": 59,
+     "med_signed": -0.479,
+     "frac_over": 0.05
+    }
+   }
+  }
+ }
+}

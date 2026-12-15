@@ -1,0 +1,367 @@
+{
+ "_comment": "Robustness of the near/far split (variant estrito_com_A; elastic = published, which does not depend on alpha)",
+ "cadeias": {
+  "usbm": {
+   "variante": "estrito_com_A",
+   "sd10": {
+    "near": 1.781,
+    "far": 1.745,
+    "n_near": 11,
+    "n_far": 59
+   },
+   "d100": {
+    "near": 1.783,
+    "far": 1.747,
+    "n_near": 10,
+    "n_far": 60
+   },
+   "pares_mudam_d100": 3,
+   "sweep": {
+    "8": {
+     "near": 1.743,
+     "far": 1.753,
+     "n_near": 5,
+     "n_far": 65
+    },
+    "9": {
+     "near": 1.762,
+     "far": 1.751,
+     "n_near": 6,
+     "n_far": 64
+    },
+    "10": {
+     "near": 1.781,
+     "far": 1.745,
+     "n_near": 11,
+     "n_far": 59
+    },
+    "11": {
+     "near": 1.786,
+     "far": 1.741,
+     "n_near": 13,
+     "n_far": 57
+    },
+    "12": {
+     "near": 1.967,
+     "far": 1.728,
+     "n_near": 14,
+     "n_far": 56
+    }
+   },
+   "near_faixa": [
+    1.74,
+    1.97
+   ],
+   "far_faixa": [
+    1.73,
+    1.75
+   ]
+  },
+  "lei_dm": {
+   "variante": "estrito_com_A",
+   "sd10": {
+    "near": 1.879,
+    "far": 1.69,
+    "n_near": 11,
+    "n_far": 59
+   },
+   "d100": {
+    "near": 1.891,
+    "far": 1.679,
+    "n_near": 10,
+    "n_far": 60
+   },
+   "pares_mudam_d100": 3,
+   "sweep": {
+    "8": {
+     "near": 1.759,
+     "far": 1.749,
+     "n_near": 5,
+     "n_far": 65
+    },
+    "9": {
+     "near": 1.818,
+     "far": 1.719,
+     "n_near": 6,
+     "n_far": 64
+    },
+    "10": {
+     "near": 1.879,
+     "far": 1.69,
+     "n_near": 11,
+     "n_far": 59
+    },
+    "11": {
+     "near": 1.903,
+     "far": 1.669,
+     "n_near": 13,
+     "n_far": 57
+    },
+    "12": {
+     "near": 2.054,
+     "far": 1.662,
+     "n_near": 14,
+     "n_far": 56
+    }
+   },
+   "near_faixa": [
+    1.76,
+    2.05
+   ],
+   "far_faixa": [
+    1.66,
+    1.75
+   ]
+  },
+  "elast_escala": {
+   "variante": "publicado",
+   "sd10": {
+    "near": 2.555,
+    "far": 4.783,
+    "n_near": 11,
+    "n_far": 59
+   },
+   "d100": {
+    "near": 2.459,
+    "far": 5.168,
+    "n_near": 10,
+    "n_far": 60
+   },
+   "pares_mudam_d100": 3,
+   "sweep": {
+    "8": {
+     "near": 2.424,
+     "far": 4.778,
+     "n_near": 5,
+     "n_far": 65
+    },
+    "9": {
+     "near": 2.459,
+     "far": 4.767,
+     "n_near": 6,
+     "n_far": 64
+    },
+    "10": {
+     "near": 2.555,
+     "far": 4.783,
+     "n_near": 11,
+     "n_far": 59
+    },
+    "11": {
+     "near": 2.494,
+     "far": 5.582,
+     "n_near": 13,
+     "n_far": 57
+    },
+    "12": {
+     "near": 2.459,
+     "far": 5.726,
+     "n_near": 14,
+     "n_far": 56
+    }
+   },
+   "near_faixa": [
+    2.42,
+    2.56
+   ],
+   "far_faixa": [
+    4.77,
+    5.73
+   ]
+  },
+  "visco_escala": {
+   "variante": "estrito_com_A",
+   "sd10": {
+    "near": 2.953,
+    "far": 3.027,
+    "n_near": 11,
+    "n_far": 59
+   },
+   "d100": {
+    "near": 2.837,
+    "far": 3.032,
+    "n_near": 10,
+    "n_far": 60
+   },
+   "pares_mudam_d100": 3,
+   "sweep": {
+    "8": {
+     "near": 6.035,
+     "far": 2.979,
+     "n_near": 5,
+     "n_far": 65
+    },
+    "9": {
+     "near": 7.09,
+     "far": 2.966,
+     "n_near": 6,
+     "n_far": 64
+    },
+    "10": {
+     "near": 2.953,
+     "far": 3.027,
+     "n_near": 11,
+     "n_far": 59
+    },
+    "11": {
+     "near": 2.725,
+     "far": 3.037,
+     "n_near": 13,
+     "n_far": 57
+    },
+    "12": {
+     "near": 2.725,
+     "far": 3.059,
+     "n_near": 14,
+     "n_far": 56
+    }
+   },
+   "near_faixa": [
+    2.73,
+    7.09
+   ],
+   "far_faixa": [
+    2.97,
+    3.06
+   ]
+  },
+  "visco_pico": {
+   "variante": "estrito_com_A",
+   "sd10": {
+    "near": 2.128,
+    "far": 1.59,
+    "n_near": 11,
+    "n_far": 59
+   },
+   "d100": {
+    "near": 2.232,
+    "far": 1.583,
+    "n_near": 10,
+    "n_far": 60
+   },
+   "pares_mudam_d100": 3,
+   "sweep": {
+    "8": {
+     "near": 4.271,
+     "far": 1.576,
+     "n_near": 5,
+     "n_far": 65
+    },
+    "9": {
+     "near": 4.313,
+     "far": 1.561,
+     "n_near": 6,
+     "n_far": 64
+    },
+    "10": {
+     "near": 2.128,
+     "far": 1.59,
+     "n_near": 11,
+     "n_far": 59
+    },
+    "11": {
+     "near": 2.128,
+     "far": 1.59,
+     "n_near": 13,
+     "n_far": 57
+    },
+    "12": {
+     "near": 2.232,
+     "far": 1.583,
+     "n_near": 14,
+     "n_far": 56
+    }
+   },
+   "near_faixa": [
+    2.13,
+    4.31
+   ],
+   "far_faixa": [
+    1.56,
+    1.59
+   ]
+  },
+  "hibrido": {
+   "variante": "estrito_com_A",
+   "sd10": {
+    "near": 1.811,
+    "far": 1.888,
+    "n_near": 11,
+    "n_far": 59
+   },
+   "d100": {
+    "near": 2.981,
+    "far": 1.81,
+    "n_near": 10,
+    "n_far": 60
+   },
+   "pares_mudam_d100": 3,
+   "sweep": {
+    "8": {
+     "near": 3.321,
+     "far": 1.808,
+     "n_near": 5,
+     "n_far": 65
+    },
+    "9": {
+     "near": 2.981,
+     "far": 1.81,
+     "n_near": 6,
+     "n_far": 64
+    },
+    "10": {
+     "near": 1.811,
+     "far": 1.888,
+     "n_near": 11,
+     "n_far": 59
+    },
+    "11": {
+     "near": 1.811,
+     "far": 1.888,
+     "n_near": 13,
+     "n_far": 57
+    },
+    "12": {
+     "near": 2.201,
+     "far": 1.848,
+     "n_near": 14,
+     "n_far": 56
+    }
+   },
+   "near_faixa": [
+    1.81,
+    3.32
+   ],
+   "far_faixa": [
+    1.81,
+    1.89
+   ]
+  }
+ },
+ "usbm_vs_visco": {
+  "sd10": {
+   "near": {
+    "a_melhor": 7,
+    "n": 9,
+    "p_sinal": 0.1796875
+   },
+   "far": {
+    "a_melhor": 9,
+    "n": 13,
+    "p_sinal": 0.266845703125
+   }
+  },
+  "d100": {
+   "near": {
+    "a_melhor": 7,
+    "n": 10,
+    "p_sinal": 0.34375
+   },
+   "far": {
+    "a_melhor": 10,
+    "n": 13,
+    "p_sinal": 0.09228515625
+   }
+  }
+ }
+}

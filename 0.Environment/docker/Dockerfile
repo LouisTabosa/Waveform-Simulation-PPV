@@ -7,7 +7,7 @@
 #       --build-arg GID=$(id -g) -t madagascar:1.0 0.Environment/docker/
 #
 # The Madagascar source is pinned to the exact commit contained in the
-# image used for all published runs (image built 2026-05-11); override
+# image used for all published runs; override
 # with --build-arg MADAGASCAR_COMMIT=<sha> if you want a newer tree.
 # =================================================================
 FROM ubuntu:24.04

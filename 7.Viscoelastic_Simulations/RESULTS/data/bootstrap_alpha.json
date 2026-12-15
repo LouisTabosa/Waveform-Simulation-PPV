@@ -1,0 +1,66 @@
+{
+  "definicao": "bootstrap over events of the far training pairs (10000 resamples, seed 20261213); alpha = median(S/L)/(dt*/dd); slope <= 0 -> QS infinito",
+  "folds": {
+    "sem_B": {
+      "treino": [
+        "C",
+        "D"
+      ],
+      "n_eventos": 7,
+      "alfa": 0.008425742374088767,
+      "Qs_L04": 15.72,
+      "Qs_L04_ic95": [
+        8.53,
+        null
+      ],
+      "Qs_L04_mediana_boot": 16.29,
+      "frac_sem_atenuacao": 0.0605
+    },
+    "sem_C": {
+      "treino": [
+        "B",
+        "D"
+      ],
+      "n_eventos": 8,
+      "alfa": 0.004164393838180173,
+      "Qs_L04": 7.77,
+      "Qs_L04_ic95": [
+        5.61,
+        85.05
+      ],
+      "Qs_L04_mediana_boot": 7.88,
+      "frac_sem_atenuacao": 0.0159
+    },
+    "sem_D": {
+      "treino": [
+        "B",
+        "C"
+      ],
+      "n_eventos": 11,
+      "alfa": 0.030893932432087396,
+      "Qs_L04": 57.65,
+      "Qs_L04_ic95": [
+        11.28,
+        null
+      ],
+      "Qs_L04_mediana_boot": 61.83,
+      "frac_sem_atenuacao": 0.3155
+    },
+    "BD": {
+      "treino": [
+        "B",
+        "C",
+        "D"
+      ],
+      "n_eventos": 13,
+      "alfa": 0.007154606532873016,
+      "Qs_L04": 13.35,
+      "Qs_L04_ic95": [
+        7.72,
+        null
+      ],
+      "Qs_L04_mediana_boot": 13.71,
+      "frac_sem_atenuacao": 0.0393
+    }
+  }
+}

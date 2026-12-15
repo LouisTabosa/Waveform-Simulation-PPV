@@ -9,25 +9,33 @@ run_scons.log
 release/
 results_pack.tar.gz
 
-# generated models (rebuilt in ~2 min — see 2.Build_Models/)
+# generated models (rebuilt in ~2 min, see 2.Build_Models/)
 2.Build_Models/RESULTS/Model3D/
 2.Build_Models/RESULTS/Model3D_*/
 2.Build_Models/RESULTS/upscaled/
+2.Build_Models/RESULTS/shifted/
 
-# simulation run dirs and pack-delivered results (see unpack_results.sh)
-4.Simulations/batch_1m/runs/
-4.Simulations/batch_1m/results_1m.tar.gz
-4.Simulations/RESULTS/multires/
-4.Simulations/RESULTS/signature_variants/
-4.Simulations/RESULTS/calib_stf/runs/
-6.Viscoelastic_Analysis/bin/
-6.Viscoelastic_Analysis/RESULTS/stage3/runs/
-6.Viscoelastic_Analysis/RESULTS/stage2/section_F8/
-6.Viscoelastic_Analysis/RESULTS/stage2/section_F8_dx05/
-6.Viscoelastic_Analysis/RESULTS/stage1/slices/
-6.Viscoelastic_Analysis/RESULTS/stage1/rsf_valida*/
-6.Viscoelastic_Analysis/RESULTS/stage2/rsf_valida*/
-6.Viscoelastic_Analysis/RESULTS/stage3/rsf_valida*/
+# simulation runs (delivered by results_pack.tar.gz)
+4.Elastic_Simulations/batch_1m/runs/
+4.Elastic_Simulations/batch_1m/results_1m.tar.gz
+4.Elastic_Simulations/RESULTS/multires/
+4.Elastic_Simulations/RESULTS/signature_variants/
+4.Elastic_Simulations/RESULTS/calib_stf/runs/
+6.Solver_Verification/bin/
+6.Solver_Verification/_pyfk_sls/
+6.Solver_Verification/RESULTS/runs/
+6.Solver_Verification/RESULTS/refs/
+6.Solver_Verification/RESULTS/refs_mzz/
+6.Solver_Verification/RESULTS/rsf_valida*/
+7.Viscoelastic_Simulations/RESULTS/runs/
+7.Viscoelastic_Simulations/RESULTS/run_all.log
+9.Pilot_Studies/RESULTS/section_F8/
+9.Pilot_Studies/RESULTS/section_F8_dx05/
+9.Pilot_Studies/RESULTS/slices/
+9.Pilot_Studies/RESULTS/rsf_*/
+
+# logs of 04.run_analyses.sh
+0.Environment/logs/
 
 # heavy wavefield snapshots
 wfl_*.rsf
@@ -35,3 +43,6 @@ wfl_*.rsf@
 
 # regenerable figures
 **/RESULTS/figs/
+
+# backup written by 1.Data/03.make_events_json.py
+*.bak

@@ -1,0 +1,150 @@
+{
+  "_comment": "Question: once the path physics (Q + the\ntraction-free surface) enters the synthetic Green function, does the\nimplicit source correction G_i(f) = |Field_i|/|Synt_i| at the anchor\nevent E2 become SMALLER and MORE CONSISTENT across stations? If so,\nthe paper's empirical STF was absorbing path — and the visco chain\nimproves the estimate of the source itself.",
+  "estacoes": [
+    {
+      "serial": "UM10382",
+      "idx": 1,
+      "dist": 164.04
+    },
+    {
+      "serial": "UM10389",
+      "idx": 0,
+      "dist": 114.67
+    },
+    {
+      "serial": "UM10456",
+      "idx": 2,
+      "dist": 50.58
+    },
+    {
+      "serial": "UM10457",
+      "idx": 3,
+      "dist": 314.0
+    },
+    {
+      "serial": "UM10458",
+      "idx": 4,
+      "dist": 412.86
+    },
+    {
+      "serial": "UM10459",
+      "idx": 5,
+      "dist": 62.96
+    },
+    {
+      "serial": "UM10460",
+      "idx": 6,
+      "dist": 76.1
+    }
+  ],
+  "criterios": {
+    "C1_consistencia": false,
+    "C2_magnitude": true,
+    "C3_oos": false,
+    "veredicto": "INCONCLUSIVO/NEGATIVO"
+  },
+  "elast": {
+    "cv_lnG_2_30": 0.84,
+    "boost_3_8_vs_10_20": 2.31,
+    "corr_med_antes": 0.407,
+    "corr_med_G": 0.442
+  },
+  "visco": {
+    "cv_lnG_2_30": 0.866,
+    "boost_3_8_vs_10_20": 1.56,
+    "corr_med_antes": 0.542,
+    "corr_med_G": 0.341
+  },
+  "elast_v1": {
+    "cv_lnG_2_30": 0.963,
+    "boost_3_8_vs_10_20": 2.01,
+    "corr_med_antes": 0.316,
+    "corr_med_G": 0.208
+  },
+  "oos_f8": {
+    "elast": {
+      "casos": [
+        {
+          "estacao": "BE20521",
+          "corr": 0.295,
+          "corr_G_E2": 0.454,
+          "dcorr": 0.16
+        },
+        {
+          "estacao": "UM10457",
+          "corr": 0.103,
+          "corr_G_E2": 0.08,
+          "dcorr": -0.023
+        },
+        {
+          "estacao": "UM10460",
+          "corr": 0.142,
+          "corr_G_E2": 0.171,
+          "dcorr": 0.03
+        },
+        {
+          "estacao": "UM10458",
+          "corr": 0.178,
+          "corr_G_E2": 0.203,
+          "dcorr": 0.025
+        },
+        {
+          "estacao": "UM10456",
+          "corr": 0.24,
+          "corr_G_E2": 0.18,
+          "dcorr": -0.059
+        },
+        {
+          "estacao": "UM10382",
+          "corr": 0.085,
+          "corr_G_E2": 0.117,
+          "dcorr": 0.032
+        }
+      ],
+      "dcorr_med": 0.028,
+      "n_melhora": 4
+    },
+    "visco": {
+      "casos": [
+        {
+          "estacao": "BE20521",
+          "corr": 0.392,
+          "corr_G_E2": 0.472,
+          "dcorr": 0.079
+        },
+        {
+          "estacao": "UM10457",
+          "corr": 0.16,
+          "corr_G_E2": 0.17,
+          "dcorr": 0.01
+        },
+        {
+          "estacao": "UM10460",
+          "corr": 0.257,
+          "corr_G_E2": 0.334,
+          "dcorr": 0.076
+        },
+        {
+          "estacao": "UM10458",
+          "corr": 0.221,
+          "corr_G_E2": 0.223,
+          "dcorr": 0.002
+        },
+        {
+          "estacao": "UM10456",
+          "corr": 0.292,
+          "corr_G_E2": 0.232,
+          "dcorr": -0.06
+        },
+        {
+          "estacao": "UM10382",
+          "corr": 0.283,
+          "corr_G_E2": 0.311,
+          "dcorr": 0.027
+        }
+      ],
+      "dcorr_med": 0.018,
+      "n_melhora": 5
+    }
+  }
+}

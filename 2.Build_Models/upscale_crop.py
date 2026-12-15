@@ -3,11 +3,11 @@
 """
 ============================================================================
 upscale_crop.py — box moving average (air-masked) + block decimation
-                  for the batch CROPS (port of an earlier internal tool)
+                  for the 1-m models
 ============================================================================
 
 Input   : Model3D_*/model3d_{vel,vs,rho,id}.rsf(+@) — (X,Y,Z), meters,
-          m/s and kg/m³ (convention from build_model_crop.py).
+          m/s and kg/m³ (convention from 02.build_model_crop.py).
 Output  : upscaled/<crop>/L{W}dx{G}[_backus]/ with the SAME file names
           as the fine model (model3d_*.rsf) — SConstruct points to it via
           MODELDIR= — plus topo_L04.rsf(+@) = upper FACE of the 1st rock
@@ -24,7 +24,7 @@ Definitions (documented in the paper):
   * origin of the coarse grid = block centers: o_c = o_fine + (G-1)/2.
 
 Operators (--operator):
-  box    : masked arithmetic average of Vp, Vs and ρ (default; = MultiRes).
+  box    : masked arithmetic average of Vp, Vs and ρ (default).
   backus : ρ* = arithmetic average; moduli M=ρVp², µ=ρVs² by HARMONIC
            average within the window (Backus style, isotropic
            projection); Vp* = sqrt(M*/ρ*), Vs* = sqrt(µ*/ρ*). A/B in
@@ -39,8 +39,12 @@ import argparse, json, os, time
 
 os.environ.setdefault('MPLCONFIGDIR', '/tmp/mpl')
 import numpy as np
+import sys
 
-DEV = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'common'))
+import repo_paths as RP  # noqa: E402
+
 LITHO = {0: 'AR', 1: 'L01', 2: 'L02', 3: 'L03', 4: 'L04'}
 
 
@@ -79,9 +83,9 @@ def box_sums(S, xlo, xhi, ylo, yhi, zlo, zhi):
 
 def axis_bounds(N, G, W):
     # ceil: the last PARTIAL block becomes a coarse cell (window clipped
-    # at the edge by the clipping below). With floor, coverage shrank by
-    # up to G-1 cells at the +x/+y edge and stations within the 50 m
-    # margin ended up OUTSIDE the coarse grid in L50dx50 (place_z bug).
+    # at the edge by the clipping below). With floor, coverage would
+    # shrink by up to G-1 cells at the +x/+y edge and stations within the
+    # 50 m margin would fall OUTSIDE the coarse grid in L50dx50.
     n_c = -(-N // G)
     lo_ext = (W - G) // 2
     hi_ext = (W - G) - lo_ext
@@ -97,10 +101,10 @@ def main():
                     help='name of the fine crop directory (e.g., Model3D_1911)')
     ap.add_argument('--combos', default='10x10,25x25,50x50,25x10,50x10')
     ap.add_argument('--operator', default='box', choices=['box', 'backus'])
-    ap.add_argument('--outroot', default=os.path.join(DEV, 'upscaled'))
+    ap.add_argument('--outroot', default=RP.UPSCALED)
     args = ap.parse_args()
 
-    mdir = os.path.join(DEV, args.model)
+    mdir = os.path.join(RP.MODELS, args.model)
     hdr = parse_hdr(os.path.join(mdir, 'model3d_vel.rsf'))
     NX, NY, NZ = int(hdr['n1']), int(hdr['n2']), int(hdr['n3'])
     OX, OY, OZ = hdr['o1'], hdr['o2'], hdr['o3']

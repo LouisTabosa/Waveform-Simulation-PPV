@@ -1,5 +1,5 @@
 {
-  "_comment": "Exact geometry extracted from the Event01/02/03 SConstructs (source of truth of the 1-m baseline). Coordinates in metres. The receiver order is the SAME as each event baseline (the analysis matches by coordinate, not by index).",
+  "_comment": "Geometry of the three shots of the calibration campaign. Coordinates in metres. The analysis matches receivers by coordinate, not by index.",
   "rec_depth_m": 2.0,
   "events": {
     "1": {
